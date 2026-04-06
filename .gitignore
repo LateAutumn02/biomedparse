@@ -1,6 +1,9 @@
 dataset/
 reproduction/cache/
 BiomedParse_runtime/
+Medical-SAM3_runtime/
+medsam_agent_runtime/
+*_runtime/
 outputs/
 __pycache__/
 *.pyc
