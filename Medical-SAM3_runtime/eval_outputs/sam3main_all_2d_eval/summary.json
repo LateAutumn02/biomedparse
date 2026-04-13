@@ -1,0 +1,494 @@
+[
+  {
+    "dataset": "ADAM2020",
+    "prompt": "aneurysm, treated aneurysm",
+    "labels": {
+      "0": "background",
+      "1": "aneurysm",
+      "2": "treated_aneurysm"
+    },
+    "box_prompt": {
+      "dice": 0.7968304158633724,
+      "iou": 0.6923362056187011,
+      "n_samples": 73
+    },
+    "text_prompt": {
+      "dice": 0.2647254241358282,
+      "iou": 0.21148978580332864,
+      "n_samples": 73
+    }
+  },
+  {
+    "dataset": "AMOS2022_CT",
+    "prompt": "all annotated anatomical structures",
+    "labels": {
+      "0": "background",
+      "1": "spleen",
+      "2": "kidney_right",
+      "3": "kidney_left",
+      "4": "gallbladder",
+      "5": "esophagus",
+      "6": "liver",
+      "7": "stomach",
+      "8": "aorta",
+      "9": "inferior_vena_cava",
+      "10": "pancreas",
+      "11": "adrenal_gland_right",
+      "12": "adrenal_gland_left",
+      "13": "duodenum",
+      "14": "bladder",
+      "15": "prostate_and_uterus"
+    },
+    "box_prompt": {
+      "dice": 0.7154253566599643,
+      "iou": 0.6108413335830286,
+      "n_samples": 2774
+    },
+    "text_prompt": {
+      "dice": 0.00570803103671049,
+      "iou": 0.0031031408756603185,
+      "n_samples": 2774
+    }
+  },
+  {
+    "dataset": "AMOS2022_MR",
+    "prompt": "all annotated anatomical structures",
+    "labels": {
+      "0": "background",
+      "1": "spleen",
+      "2": "kidney_right",
+      "3": "kidney_left",
+      "4": "gallbladder",
+      "5": "esophagus",
+      "6": "liver",
+      "7": "stomach",
+      "8": "aorta",
+      "9": "inferior_vena_cava",
+      "10": "pancreas",
+      "11": "adrenal_gland_right",
+      "12": "adrenal_gland_left",
+      "13": "duodenum",
+      "14": "bladder",
+      "15": "prostate_and_uterus"
+    },
+    "box_prompt": {
+      "dice": 0.5553165544105485,
+      "iou": 0.4554654004097516,
+      "n_samples": 422
+    },
+    "text_prompt": {
+      "dice": 0.019732463898680865,
+      "iou": 0.010586160475032068,
+      "n_samples": 422
+    }
+  },
+  {
+    "dataset": "ATLAS2023",
+    "prompt": "liver, liver tumor",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "liver_tumor"
+    },
+    "box_prompt": {
+      "dice": 0.8876467329963965,
+      "iou": 0.8127896411412513,
+      "n_samples": 284
+    },
+    "text_prompt": {
+      "dice": 0.06547385002335418,
+      "iou": 0.047873972665015425,
+      "n_samples": 284
+    }
+  },
+  {
+    "dataset": "BraTS2021",
+    "prompt": "necrotic tumor core, peritumoral edema, enhancing tumor",
+    "labels": {
+      "0": "background",
+      "1": "necrotic_tumor_core",
+      "2": "peritumoral_edema",
+      "3": "enhancing_tumor"
+    },
+    "box_prompt": {
+      "dice": 0.7987943657212984,
+      "iou": 0.6891440482024119,
+      "n_samples": 7441
+    },
+    "text_prompt": {
+      "dice": 0.6663810745448152,
+      "iou": 0.5487685472131284,
+      "n_samples": 7441
+    }
+  },
+  {
+    "dataset": "Colorectal_Liver_Metastases",
+    "prompt": "liver, liver tumor",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "liver_tumor"
+    },
+    "box_prompt": {
+      "dice": 0.9371340575247148,
+      "iou": 0.887410020498684,
+      "n_samples": 1596
+    },
+    "text_prompt": {
+      "dice": 2.7478974462689873e-07,
+      "iou": 1.3742500717358537e-07,
+      "n_samples": 1596
+    }
+  },
+  {
+    "dataset": "FLARE22",
+    "prompt": "all annotated anatomical structures",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "kidney_left",
+      "3": "spleen",
+      "4": "pancreas",
+      "5": "aorta",
+      "6": "inferior_vena_cava",
+      "7": "adrenal_gland_right",
+      "8": "adrenal_gland_left",
+      "9": "gallbladder",
+      "10": "esophagus",
+      "11": "stomach",
+      "12": "duodenum",
+      "13": "kidney_right"
+    },
+    "box_prompt": {
+      "dice": 0.6596866082258754,
+      "iou": 0.5310133892906825,
+      "n_samples": 426
+    },
+    "text_prompt": {
+      "dice": 0.0043660087070258695,
+      "iou": 0.002300048450996157,
+      "n_samples": 426
+    }
+  },
+  {
+    "dataset": "HCC-TACE-Seg",
+    "prompt": "liver, liver tumor, portal vein, aorta",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "liver_tumor",
+      "3": "portal_vein",
+      "4": "aorta"
+    },
+    "box_prompt": {
+      "dice": 0.8281779510952628,
+      "iou": 0.7509451420879254,
+      "n_samples": 1507
+    },
+    "text_prompt": {
+      "dice": 0.006149019958894452,
+      "iou": 0.0038096683886057188,
+      "n_samples": 1507
+    }
+  },
+  {
+    "dataset": "KiTS2023",
+    "prompt": "kidney, kidney tumor, kidney cyst",
+    "labels": {
+      "0": "background",
+      "1": "kidney",
+      "2": "kidney_tumor",
+      "3": "kidney_cyst"
+    },
+    "box_prompt": {
+      "dice": 0.9156483002789295,
+      "iou": 0.8537801458243668,
+      "n_samples": 3858
+    },
+    "text_prompt": {
+      "dice": 0.6875666879934625,
+      "iou": 0.584797307467015,
+      "n_samples": 3858
+    }
+  },
+  {
+    "dataset": "MSD_Liver",
+    "prompt": "liver, liver tumor",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "liver_tumor"
+    },
+    "box_prompt": {
+      "dice": 0.9465678261219664,
+      "iou": 0.903262627548879,
+      "n_samples": 6357
+    },
+    "text_prompt": {
+      "dice": 0.0508097526161468,
+      "iou": 0.04423059070283586,
+      "n_samples": 6357
+    }
+  },
+  {
+    "dataset": "MSD_Prostate",
+    "prompt": "prostate peripheral zone, prostate transition zone",
+    "labels": {
+      "0": "background",
+      "1": "prostate_peripheral_zone",
+      "2": "prostate_transition_zone"
+    },
+    "box_prompt": {
+      "dice": 0.9002336187731017,
+      "iou": 0.8224753827397935,
+      "n_samples": 53
+    },
+    "text_prompt": {
+      "dice": 0.04548561957208913,
+      "iou": 0.025091291161019266,
+      "n_samples": 53
+    }
+  },
+  {
+    "dataset": "PROMISE12",
+    "prompt": "prostate",
+    "labels": {
+      "0": "background",
+      "1": "prostate"
+    },
+    "box_prompt": {
+      "dice": 0.9103690795295625,
+      "iou": 0.8379058052749391,
+      "n_samples": 66
+    },
+    "text_prompt": {
+      "dice": 0.5494854710838494,
+      "iou": 0.46580194968339256,
+      "n_samples": 66
+    }
+  },
+  {
+    "dataset": "PROSTATEx-Seg-HiRes",
+    "prompt": "prostate",
+    "labels": {
+      "0": "background",
+      "1": "prostate"
+    },
+    "box_prompt": {
+      "dice": 0.8784244714785264,
+      "iou": 0.7972168106556384,
+      "n_samples": 88
+    },
+    "text_prompt": {
+      "dice": 0.607689663669325,
+      "iou": 0.4999834021039908,
+      "n_samples": 88
+    }
+  },
+  {
+    "dataset": "PROSTATEx-Seg-Zones",
+    "prompt": "prostate peripheral zone, prostate transition zone, prostatic urethra, prostate anterior fibromuscular stroma",
+    "labels": {
+      "0": "background",
+      "1": "prostate_peripheral_zone",
+      "2": "prostate_transition_zone",
+      "3": "prostatic_urethra",
+      "4": "prostate_anterior_fibromuscular_stroma"
+    },
+    "box_prompt": {
+      "dice": 0.8970550337035221,
+      "iou": 0.8192695706418159,
+      "n_samples": 164
+    },
+    "text_prompt": {
+      "dice": 0.013674701291596657,
+      "iou": 0.007193031692199785,
+      "n_samples": 164
+    }
+  },
+  {
+    "dataset": "SegRap2023_ct",
+    "prompt": "all annotated anatomical structures",
+    "labels": {
+      "0": "background",
+      "1": "brain",
+      "2": "brainstem",
+      "3": "optic_chiasm",
+      "4": "cochlea_left",
+      "5": "cochlea_right",
+      "6": "esophagus",
+      "7": "eustachian_tube_left",
+      "8": "eustachian_tube_right",
+      "9": "eye_left",
+      "10": "eye_right",
+      "11": "hippocampus_left",
+      "12": "hippocampus_right",
+      "13": "internal_auditory_canal_left",
+      "14": "internal_auditory_canal_right",
+      "15": "larynx",
+      "16": "larynx_glottic",
+      "17": "larynx_supraglot",
+      "18": "lens_left",
+      "19": "lens_right",
+      "20": "mandible_left",
+      "21": "mandible_right",
+      "22": "mastoid_left",
+      "23": "mastoid_right",
+      "24": "middleear_left",
+      "25": "middleear_right",
+      "26": "optic_nerve_left",
+      "27": "optic_nerve_right",
+      "28": "oral_cavity",
+      "29": "parotid_left",
+      "30": "parotid_right",
+      "31": "pharynx",
+      "32": "pituitary",
+      "33": "spinal_cord",
+      "34": "submandibular_left",
+      "35": "submandibular_right",
+      "36": "temporal_lobe_left",
+      "37": "temporal_lobe_right",
+      "38": "thyroid",
+      "39": "trachea",
+      "40": "tympanic_cavity_left",
+      "41": "temporomandibular_joint_left",
+      "42": "temporomandibular_joint_right",
+      "43": "tympanic_cavity_right",
+      "44": "vestibular_semicircular_canal_left",
+      "45": "vestibular_semicircular_canal_right"
+    },
+    "box_prompt": {
+      "dice": 0.5568009014285656,
+      "iou": 0.44655558108472737,
+      "n_samples": 1435
+    },
+    "text_prompt": {
+      "dice": 0.059719128589356955,
+      "iou": 0.0368957339397618,
+      "n_samples": 1435
+    }
+  },
+  {
+    "dataset": "TDSC-ABUS2023",
+    "prompt": "breast tumor",
+    "labels": {
+      "0": "background",
+      "1": "breast_tumor"
+    },
+    "box_prompt": {
+      "dice": 0.8891161495384776,
+      "iou": 0.8099890919624757,
+      "n_samples": 254
+    },
+    "text_prompt": {
+      "dice": 0.4404627346315963,
+      "iou": 0.3982849389870322,
+      "n_samples": 254
+    }
+  },
+  {
+    "dataset": "VESSEL2012",
+    "prompt": "lung vessel",
+    "labels": {
+      "0": "background",
+      "1": "lung_vessel"
+    },
+    "box_prompt": {
+      "dice": 0.9703129641254613,
+      "iou": 0.945805534922459,
+      "n_samples": 2082
+    },
+    "text_prompt": {
+      "dice": 0.7882835973249401,
+      "iou": 0.6819187412866243,
+      "n_samples": 2082
+    }
+  },
+  {
+    "dataset": "WORD",
+    "prompt": "all annotated anatomical structures",
+    "labels": {
+      "0": "background",
+      "1": "liver",
+      "2": "spleen",
+      "3": "kidney_left",
+      "4": "kidney_right",
+      "5": "stomach",
+      "6": "gallbladder",
+      "7": "esophagus",
+      "8": "pancreas",
+      "9": "duodenum",
+      "10": "colon",
+      "11": "intestine",
+      "12": "adrenal",
+      "13": "rectum",
+      "14": "bladder",
+      "15": "head_of_femur_left",
+      "16": "head_of_femur_right"
+    },
+    "box_prompt": {
+      "dice": 0.6800505091622157,
+      "iou": 0.549935924178372,
+      "n_samples": 1668
+    },
+    "text_prompt": {
+      "dice": 0.08403879673512987,
+      "iou": 0.05354720892112003,
+      "n_samples": 1668
+    }
+  },
+  {
+    "dataset": "finding-lungs-in-ct-data_2d",
+    "prompt": "lung",
+    "labels": {
+      "0": "background",
+      "1": "lung"
+    },
+    "box_prompt": {
+      "dice": 0.869917365614824,
+      "iou": 0.7751118193569132,
+      "n_samples": 54
+    },
+    "text_prompt": {
+      "dice": 0.3434450836303498,
+      "iou": 0.28171447909249303,
+      "n_samples": 54
+    }
+  },
+  {
+    "dataset": "isic2016_task1",
+    "prompt": "skin lesion",
+    "labels": {
+      "0": "background",
+      "1": "skin_lesion"
+    },
+    "box_prompt": {
+      "dice": 0.919117564822316,
+      "iou": 0.8569491105260036,
+      "n_samples": 379
+    },
+    "text_prompt": {
+      "dice": 0.9088105167037674,
+      "iou": 0.8434967534411693,
+      "n_samples": 379
+    }
+  },
+  {
+    "dataset": "kvasir_seg_aliyun",
+    "prompt": "polyp",
+    "labels": {
+      "0": "background",
+      "1": "polyp"
+    },
+    "box_prompt": {
+      "dice": 0.8580007889510619,
+      "iou": 0.8114944629532621,
+      "n_samples": 200
+    },
+    "text_prompt": {
+      "dice": 0.8888865453920163,
+      "iou": 0.8252951546036136,
+      "n_samples": 200
+    }
+  }
+]

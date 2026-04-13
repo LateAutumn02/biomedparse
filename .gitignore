@@ -1,11 +1,50 @@
 dataset/
 reproduction/cache/
-BiomedParse_runtime/
-Medical-SAM3_runtime/
-medsam_agent_runtime/
-*_runtime/
 outputs/
 __pycache__/
 *.pyc
 *.log
 .codex
+
+# Ignore runtime directories by default, then selectively unignore lightweight research assets.
+*_runtime/
+
+# BiomedParse runtime: keep code, notes, and lightweight eval reports/results.
+!BiomedParse_runtime/
+BiomedParse_runtime/*
+!BiomedParse_runtime/tools/
+!BiomedParse_runtime/tools/**
+!BiomedParse_runtime/research/
+!BiomedParse_runtime/research/**
+!BiomedParse_runtime/eval_outputs/
+BiomedParse_runtime/eval_outputs/*
+!BiomedParse_runtime/eval_outputs/*/
+!BiomedParse_runtime/eval_outputs/*/REPORT.md
+!BiomedParse_runtime/eval_outputs/*/RESULT_ANALYSIS.md
+!BiomedParse_runtime/eval_outputs/*/results.json
+!BiomedParse_runtime/eval_outputs/*/metrics.json
+!BiomedParse_runtime/eval_outputs/*/summary.json
+BiomedParse_runtime/.cache/
+BiomedParse_runtime/local_hf/
+BiomedParse_runtime/biomedparse_v2.ckpt
+BiomedParse_runtime/data/
+
+# Medical-SAM3 runtime: keep evaluation scripts and lightweight summaries.
+!Medical-SAM3_runtime/
+Medical-SAM3_runtime/*
+!Medical-SAM3_runtime/eval_*.py
+!Medical-SAM3_runtime/eval_outputs/
+Medical-SAM3_runtime/eval_outputs/*
+!Medical-SAM3_runtime/eval_outputs/*/
+!Medical-SAM3_runtime/eval_outputs/*/REPORT.md
+!Medical-SAM3_runtime/eval_outputs/*/summary.json
+!Medical-SAM3_runtime/eval_outputs/*/metrics.json
+Medical-SAM3_runtime/checkpoints/
+Medical-SAM3_runtime/outputs/
+Medical-SAM3_runtime/datasets/
+Medical-SAM3_runtime/debug/
+Medical-SAM3_runtime/logs/
+Medical-SAM3_runtime/__pycache__/
+
+# MedSAM agent runtime: keep ignored for now unless we decide to track its reports later.
+medsam_agent_runtime/
