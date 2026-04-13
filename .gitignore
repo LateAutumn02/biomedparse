@@ -14,6 +14,8 @@ __pycache__/
 BiomedParse_runtime/*
 !BiomedParse_runtime/tools/
 !BiomedParse_runtime/tools/**
+BiomedParse_runtime/tools/__pycache__/
+BiomedParse_runtime/tools/**/*.pyc
 !BiomedParse_runtime/research/
 !BiomedParse_runtime/research/**
 !BiomedParse_runtime/eval_outputs/

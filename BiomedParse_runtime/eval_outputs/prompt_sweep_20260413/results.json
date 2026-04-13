@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "clinical_specific": {
+      "n_cases": 6,
+      "mean_DSC": NaN,
+      "mean_F1": 0.375,
+      "mean_DSC_TP": 0.5941833333333334
+    },
+    "original": {
+      "n_cases": 6,
+      "mean_DSC": NaN,
+      "mean_F1": 0.44445,
+      "mean_DSC_TP": 0.6043333333333333
+    },
+    "short_generic": {
+      "n_cases": 6,
+      "mean_DSC": NaN,
+      "mean_F1": 0.13888333333333333,
+      "mean_DSC_TP": 0.28273333333333334
+    }
+  },
+  "per_case": [
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_004.npz",
+      "variant": "original",
+      "elapsed_seconds": 27.252,
+      "prompt_map": {
+        "1": "Abdominal CT depiction of adrenocortical carcinoma",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 1.0,
+      "DSC_TP": 0.9613
+    },
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_004.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 24.395,
+      "prompt_map": {
+        "1": "adrenal tumor",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_004.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 24.501,
+      "prompt_map": {
+        "1": "adrenocortical carcinoma in abdominal CT",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 1.0,
+      "DSC_TP": 0.9614
+    },
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_025.npz",
+      "variant": "original",
+      "elapsed_seconds": 22.279,
+      "prompt_map": {
+        "1": "Adrenocortical carcinoma in abdominal CT imaging",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.6667,
+      "DSC_TP": 0.9688
+    },
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_025.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 3.92,
+      "prompt_map": {
+        "1": "adrenal tumor",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "CT_AbdTumor_Adrenal_Ki67_Seg_025.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 20.535,
+      "prompt_map": {
+        "1": "adrenocortical carcinoma in abdominal CT",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.6667,
+      "DSC_TP": 0.9688
+    },
+    {
+      "case": "CT_AbdTumor_HCC_009.npz",
+      "variant": "original",
+      "elapsed_seconds": 34.107,
+      "prompt_map": {
+        "1": "Intra-abdominal hepatic neoplasms assessed with multiphase CT protocols",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.5,
+      "DSC_TP": 0.9482
+    },
+    {
+      "case": "CT_AbdTumor_HCC_009.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 37.548,
+      "prompt_map": {
+        "1": "liver tumor",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.3333,
+      "DSC_TP": 0.9498
+    },
+    {
+      "case": "CT_AbdTumor_HCC_009.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 26.874,
+      "prompt_map": {
+        "1": "hepatocellular carcinoma in multiphase abdominal CT",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.25,
+      "DSC_TP": 0.9461
+    },
+    {
+      "case": "CT_AbdTumor_HCC_064.npz",
+      "variant": "original",
+      "elapsed_seconds": 23.46,
+      "prompt_map": {
+        "1": "Liver tumors detected in abdominal CT imaging",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.5,
+      "DSC_TP": 0.7477
+    },
+    {
+      "case": "CT_AbdTumor_HCC_064.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 22.546,
+      "prompt_map": {
+        "1": "liver tumor",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.5,
+      "DSC_TP": 0.7466
+    },
+    {
+      "case": "CT_AbdTumor_HCC_064.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 23.433,
+      "prompt_map": {
+        "1": "hepatocellular carcinoma in multiphase abdominal CT",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0.3333,
+      "DSC_TP": 0.6888
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00003_0_1_MR.npz",
+      "variant": "original",
+      "elapsed_seconds": 0.906,
+      "prompt_map": {
+        "1": "Segmentation of prostate lesions on pelvic MRI scans",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00003_0_1_MR.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 0.857,
+      "prompt_map": {
+        "1": "prostate lesion",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00003_0_1_MR.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 0.857,
+      "prompt_map": {
+        "1": "clinically significant prostate lesion in pelvic MRI",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00010_0_0_MR.npz",
+      "variant": "original",
+      "elapsed_seconds": 2.574,
+      "prompt_map": {
+        "1": "Prostate lesion delineation in pelvic MR imaging",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00010_0_0_MR.npz",
+      "variant": "short_generic",
+      "elapsed_seconds": 2.593,
+      "prompt_map": {
+        "1": "prostate lesion",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    },
+    {
+      "case": "MR_QIN-PROSTATE-Lesion_PCAMPMRI-00010_0_0_MR.npz",
+      "variant": "clinical_specific",
+      "elapsed_seconds": 3.083,
+      "prompt_map": {
+        "1": "clinically significant prostate lesion in pelvic MRI",
+        "instance_label": 1
+      },
+      "DSC": NaN,
+      "F1": 0,
+      "DSC_TP": 0
+    }
+  ]
+}
