@@ -7,7 +7,7 @@
 当前已经确认的状态：
 
 - 挑战数据集已经就位，主数据目录是 [dataset](/media/data2/wujingming/biomedsegfm_challenge/dataset)
-- 复现代码主目录是 [reproduction/BiomedParse](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse)
+- 主代码目录是 [BiomedParse](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse)
 - 模型权重和本地运行依赖在 [BiomedParse_runtime](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime)
 - 本地 3D 单样本 GPU 推理已经跑通
 - 单样本可视化已经生成
@@ -18,8 +18,11 @@
 - [dataset](/media/data2/wujingming/biomedsegfm_challenge/dataset)
   挑战数据集本体，体量最大，不建议随意移动。
 
-- [reproduction/BiomedParse](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse)
-  当前用于推理、评估和可视化的代码目录。已经删掉了论文作图、示例数据等明显无关的大文件，只保留运行相关内容。
+- [BiomedParse](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse)
+  当前用于推理、评估和可视化的主代码目录。已经删掉了论文作图、示例数据等明显无关的大文件，只保留运行相关内容。
+
+- [reproduction](/media/data2/wujingming/biomedsegfm_challenge/reproduction)
+  预留给后续研究中需要复现、对比或临时接入的外部代码。
 
 - [BiomedParse_runtime](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime)
   运行时目录，包含：
@@ -34,26 +37,26 @@
 
 当前 `.gitignore` 的原则是：
 
-- `reproduction/` 不再整目录忽略，复现代码会被 git 看到
+- `BiomedParse/` 与 `reproduction/` 不再整目录忽略，主代码和后续复现代码都会被 git 看到
 - `dataset/`、`BiomedParse_runtime/`、`outputs/` 默认忽略
 - `reproduction/cache/` 继续忽略
 
 因此现在 git 视角下大致分为两类：
 
-- 会进入 git 视野：`README.md`、`.gitignore`、`reproduction/BiomedParse/` 下的代码改动
+- 会进入 git 视野：`README.md`、`.gitignore`、`BiomedParse/` 下的代码改动，以及 `reproduction/` 中后续新增的复现代码
 - 默认不会进入 git 视野：数据集、运行时权重/缓存、评测输出、可视化产物
 
 如果 IDE 里 Source Control 还只显示 `README.md`，通常不是要重启 IDE，而是下面几种原因之一：
 
 - 文件树或 Source Control 视图还没刷新
-- `reproduction/BiomedParse/` 被折叠成目录变化，没有展开显示
+- `BiomedParse/` 被折叠成目录变化，没有展开显示
 - IDE 仍在使用旧的 git ignore 缓存
 
 命令行里当前 git 实际已经能看到这些未跟踪项：
 
 - `.gitignore`
 - `README.md`
-- `reproduction/BiomedParse/`
+- `BiomedParse/`
 
 ## 3. 数据格式
 
@@ -80,7 +83,7 @@ GT 样本字段示例：
 
 ### 4.1 推理链路修复
 
-已修复 [inference.py](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse/inference.py)：
+已修复 [inference.py](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse/inference.py)：
 
 - 修正 Hydra 配置路径
 - 默认使用 [BiomedParse_runtime/biomedparse_v2.ckpt](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/biomedparse_v2.ckpt)
@@ -88,7 +91,7 @@ GT 样本字段示例：
 
 ### 4.2 离线 tokenizer 适配
 
-已修改 [seem_language_encoder.yaml](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse/configs/model/sem_seg_head/predictor/language_encoder/seem_language_encoder.yaml)：
+已修改 [seem_language_encoder.yaml](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse/configs/model/sem_seg_head/predictor/language_encoder/seem_language_encoder.yaml)：
 
 - 不再依赖根目录 `.hf`
 - 改为使用 [BiomedParse_runtime/local_hf/openai_clip_vit_base_patch32](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/local_hf/openai_clip_vit_base_patch32)
@@ -96,7 +99,7 @@ GT 样本字段示例：
 
 ### 4.3 直接评估脚本
 
-已新增 [eval_cvpr25_direct.py](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse/eval_cvpr25_direct.py)：
+已新增 [eval_cvpr25_direct.py](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse/eval_cvpr25_direct.py)：
 
 - 用现有模型直接对挑战 3D `.npz` 数据做推理和指标汇总
 - 默认把输出写到 `BiomedParse_runtime/eval_outputs/`
@@ -104,13 +107,13 @@ GT 样本字段示例：
 
 ### 4.4 单样本指标脚本
 
-已新增 [calc_metric_onecase.py](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse/calc_metric_onecase.py)：
+已新增 [calc_metric_onecase.py](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse/calc_metric_onecase.py)：
 
 - 用于对单个样本的预测结果计算指标
 
 ### 4.5 可视化脚本
 
-已新增 [visualize_cvpr25_case.py](/media/data2/wujingming/biomedsegfm_challenge/reproduction/BiomedParse/visualize_cvpr25_case.py)：
+已新增 [visualize_cvpr25_case.py](/media/data2/wujingming/biomedsegfm_challenge/BiomedParse/visualize_cvpr25_case.py)：
 
 - 生成代表性切片拼图
 - 生成 overlay GIF
