@@ -37,11 +37,17 @@ def merge_multiclass_masks(masks, ids):
     return class_mask
 
 
-def postprocess(model_outputs, object_existence, threshold=0.5, do_nms=True):
+def postprocess(
+    model_outputs,
+    object_existence,
+    threshold=0.5,
+    do_nms=True,
+    nms_iou_threshold=0.5,
+):
     if do_nms and model_outputs.shape[0] > 1:
         # do non-max suppression for each slice
         return slice_nms(model_outputs.sigmoid(), object_existence.sigmoid(), 
-                                        iou_threshold=0.5, score_threshold=threshold)
+                                        iou_threshold=nms_iou_threshold, score_threshold=threshold)
     mask = (model_outputs.sigmoid()) * (
         object_existence.sigmoid() > threshold
     ).int().unsqueeze(-1).unsqueeze(-1)

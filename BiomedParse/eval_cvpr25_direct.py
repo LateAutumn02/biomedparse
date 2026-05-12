@@ -28,6 +28,16 @@ def _mean(values):
     return float(np.mean(vals)) if vals else float("nan")
 
 
+def maybe_disable_boltzmann(module):
+    changed = 0
+    for child in module.modules():
+        if hasattr(child, "boltzmann_sampling") and isinstance(child.boltzmann_sampling, dict):
+            child.boltzmann_sampling = dict(child.boltzmann_sampling)
+            child.boltzmann_sampling["do_boltzmann"] = False
+            changed += 1
+    return changed
+
+
 def load_model(checkpoint, config_name):
     GlobalHydra.instance().clear()
     hydra.initialize(config_path="configs/model", job_name="cvpr25_direct_eval", version_base=None)
@@ -37,7 +47,16 @@ def load_model(checkpoint, config_name):
     return model.eval()
 
 
-def evaluate_case(model, img_path, gt_path, device, slice_batch_size):
+def evaluate_case(
+    model,
+    img_path,
+    gt_path,
+    device,
+    slice_batch_size,
+    threshold=0.5,
+    do_nms=True,
+    nms_iou_threshold=0.5,
+):
     npz_data = np.load(img_path, allow_pickle=True)
     imgs = npz_data["imgs"]
     text_prompts = npz_data["text_prompts"].item()
@@ -66,7 +85,13 @@ def evaluate_case(model, img_path, gt_path, device, slice_batch_size):
         antialias=True,
     )
 
-    mask_preds = postprocess(mask_preds, output["predictions"]["object_existence"])
+    mask_preds = postprocess(
+        mask_preds,
+        output["predictions"]["object_existence"],
+        threshold=threshold,
+        do_nms=do_nms,
+        nms_iou_threshold=nms_iou_threshold,
+    )
     mask_preds = merge_multiclass_masks(mask_preds, ids)
     mask_preds = process_output(mask_preds, pad_width, padded_size, valid_axis)
 
@@ -88,6 +113,10 @@ def main():
     parser.add_argument("--output-dir", default=DEFAULT_OUT_DIR)
     parser.add_argument("--config-name", default="biomedparse_3D")
     parser.add_argument("--slice-batch-size", type=int, default=4)
+    parser.add_argument("--threshold", type=float, default=0.5)
+    parser.add_argument("--disable-nms", action="store_true")
+    parser.add_argument("--nms-iou-threshold", type=float, default=0.5)
+    parser.add_argument("--disable-boltzmann", action="store_true")
     parser.add_argument("--max-samples", type=int, default=0)
     parser.add_argument("--save-preds", action="store_true")
     parser.add_argument("--progress-every", type=int, default=10)
@@ -104,6 +133,9 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     print(f"Using device: {device}", flush=True)
     model = load_model(args.checkpoint, args.config_name).to(device)
+    if args.disable_boltzmann:
+        changed = maybe_disable_boltzmann(model)
+        print(json.dumps({"disable_boltzmann": True, "patched_modules": changed}, ensure_ascii=True), flush=True)
     print("Checkpoint loaded successfully!", flush=True)
 
     filenames = sorted([f for f in os.listdir(args.img_dir) if f.endswith(".npz")])
@@ -131,6 +163,9 @@ def main():
                 gt_path=gt_path,
                 device=device,
                 slice_batch_size=args.slice_batch_size,
+                threshold=args.threshold,
+                do_nms=not args.disable_nms,
+                nms_iou_threshold=args.nms_iou_threshold,
             )
             elapsed = time.time() - case_start
             row = {"file": filename, "seconds": round(elapsed, 3), **metric}

@@ -351,3 +351,89 @@
 3. LeSAM: https://arxiv.org/abs/2401.16468
 4. DAFT: https://openreview.net/forum?id=YDYO5s3lWV
 5. Few-shot parameter-efficient fine-tuning for volumetric organ segmentation: https://openreview.net/forum?id=nrd4lnuzjW
+
+## 9. 结合当前方向 2 结果后的优先级修正
+
+在 `small lesion / sparse slice` 分支完成一轮较系统探索后，这个方向的优先级进一步上升。
+
+关键原因不是“方向 2 完全失败”，而是：
+
+- 已经知道 `shorter z-window` 是稳定有效的
+- 但 `weighting / robust loss / 当前 adapter` 都没有形成足够稳定的大样本增益
+- 这说明下一步更值得下注的，是一个更干净、更像主方法的 `tumor-aware adaptation recipe`
+
+也就是说：
+
+- 方向 2 更适合写成分析与消融支撑
+- 方向 1 更有希望形成论文主骨架
+
+## 10. 进入方向 1 后最该先做的 3 个实验
+
+### Exp-1：Conservative Tumor-aware Baseline
+
+目的：
+
+- 建一个真正属于方向 1 的干净 baseline
+- 不叠加复杂 trick，只回答“肿瘤专项微调本身有没有价值”
+
+建议配置：
+
+- 训练子集：
+  - 5 个肿瘤域平衡采样
+  - 从 50 volume 起步
+- 冻结策略：
+  - `freeze_backbone`
+  - `freeze_language_encoder`
+- 训练范围：
+  - 只训练 `predictor / decoder head`
+- 数据策略：
+  - 保留当前已证明有效的 `4-slice`
+  - `boundary_sparse` 采样
+- loss：
+  - 先只用基础 `BCE`
+
+### Exp-2：Staged Tumor-aware Fine-tuning
+
+目的：
+
+- 检查“先保守微调，再轻量专项强化”是否比一步到位更稳
+
+建议做法：
+
+1. 第一阶段：
+   - 用上面的 conservative baseline
+2. 第二阶段：
+   - 保持冻结 backbone
+   - 用更小学习率继续适配 decoder 侧参数
+   - 只在第二阶段加轻量 regularization 或 sampling bias
+
+### Exp-3：PEFT as Mainline Adaptation
+
+目的：
+
+- 把 `PEFT` 从方向 2 里的一个辅助尝试，升级为方向 1 的正式路线
+
+注意：
+
+- 这里不再把它当作 `small lesion trick`
+- 而是把它当作 `foundation model tumor adaptation`
+
+建议做法：
+
+- 保留 `decoder adapter` 的轻量思想
+- 但重新围绕：
+  - 学习率
+  - staged schedule
+  - 训练范围
+  - 50 / 100 volume 规模
+  做成一个独立 recipe
+
+## 11. 当前方向 1 的执行结论
+
+如果现在继续推进主论文方向，我建议顺序是：
+
+1. 先做 `Conservative Tumor-aware Baseline`
+2. 再做 `Staged Fine-tuning`
+3. 然后把 `PEFT / adapter` 作为增强分支接进去
+
+这样最符合目前的证据强度，也最像一篇能投 `BSPC` 的主线方法。

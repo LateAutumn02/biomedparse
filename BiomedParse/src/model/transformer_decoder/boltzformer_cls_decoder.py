@@ -13,6 +13,22 @@ from .modules import (
 )
 
 
+class ResidualAdapter(nn.Module):
+    def __init__(self, hidden_dim: int, rank: int = 16, scale: float = 0.1):
+        super().__init__()
+        self.scale = float(scale)
+        self.down_proj = nn.Linear(hidden_dim, rank)
+        self.act = nn.ReLU()
+        self.up_proj = nn.Linear(rank, hidden_dim)
+        nn.init.kaiming_uniform_(self.down_proj.weight, a=5**0.5)
+        nn.init.zeros_(self.down_proj.bias)
+        nn.init.zeros_(self.up_proj.weight)
+        nn.init.zeros_(self.up_proj.bias)
+
+    def forward(self, x):
+        return x + self.up_proj(self.act(self.down_proj(x))) * self.scale
+
+
 class BoltzFormerTextDecoder(nn.Module):
     def __init__(
         self,
@@ -171,6 +187,19 @@ class BoltzFormerTextDecoder(nn.Module):
 
         self.boltzmann_sampling = boltzmann_sampling
         self.pre_self_attention = pre_self_attention
+        self.decoder_adapters = None
+        self.classifier_adapters = None
+
+    def enable_adapters(self, rank: int = 16, scale: float = 0.1, include_classifier: bool = True):
+        self.decoder_adapters = nn.ModuleList(
+            [ResidualAdapter(self.hidden_dim, rank=rank, scale=scale) for _ in range(self.num_layers)]
+        )
+        if self.output_classifier and include_classifier:
+            self.classifier_adapters = nn.ModuleList(
+                [ResidualAdapter(self.hidden_dim, rank=rank, scale=scale) for _ in range(self.num_layers)]
+            )
+        else:
+            self.classifier_adapters = None
 
     def forward(
         self,
@@ -269,6 +298,8 @@ class BoltzFormerTextDecoder(nn.Module):
 
             # FFN Layer
             output = self.transformer_ffn_layers[i](output)
+            if self.decoder_adapters is not None:
+                output = self.decoder_adapters[i](output)
 
             outputs_mask, attn_mask = (
                 self.forward_prediction_heads(
@@ -292,6 +323,8 @@ class BoltzFormerTextDecoder(nn.Module):
             )
             # FFN Layer
             cls_output = self.classifier_ffn_layers[i](cls_output)
+            if self.classifier_adapters is not None:
+                cls_output = self.classifier_adapters[i](cls_output)
 
         out = {
             "pred_gmasks": predictions_mask[-1],
