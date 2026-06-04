@@ -32,6 +32,22 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_worst_cases.tsv
 
 这个结果说明：很多病例的真阳性边界质量并不差，但实例匹配 F1 很低，优先应提高召回和多实例分离能力，而不是先做边界精修。
 
+重要策略更新：
+
+```text
+不要直接把全部肿瘤训练集混在一起训练。
+应从 F1 低的验证/测试病例出发，回到训练集找同源/同类数据强化训练。
+同时加入 preserve set，约束已有高 DSC_TP 病例不退化。
+```
+
+已生成 hard-focused 清单：
+
+| 清单 | 作用 | 数量 |
+|---|---|---:|
+| `tumor_low_f1_val_targets.tsv` | F1<0.5 的目标验证病例 | 396 |
+| `tumor_hard_train_manifest.tsv` | 低 F1 对应训练样本 | 2683 |
+| `tumor_preserve_train_manifest.tsv` | 保持 Dice/DSC_TP 的训练样本 | 1173 |
+
 ## 本项目证据
 
 - `BiomedParse_runtime/eval_outputs/per_label_survey/tumor_summary.tsv` 中多类肿瘤/病灶 DSC_TP 低于器官。
@@ -60,6 +76,15 @@ BiomedParse pretrained weights
 - `CT_LungLesions`：肺病灶，F1 低且与项目肿瘤指标相关。
 - `MR_QIN-PROSTATE-Lesion`：前列腺病灶，当前 F1 接近失效。
 - `MR_WMH`、`MR_ISLES2022`：MRI 小病灶/脑病灶，验证 MRI 病灶泛化。
+
+训练采样建议：
+
+```text
+70% hard_train
+30% preserve_train
+```
+
+其中 hard_train 对应低 F1 测试/验证失败类型，preserve_train 用于防止模型为了提高召回而牺牲已有较高 DSC_TP/Dice。
 
 ### 实验设计
 

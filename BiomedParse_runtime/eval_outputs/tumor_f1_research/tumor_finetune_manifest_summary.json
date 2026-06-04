@@ -1,0 +1,245 @@
+{
+  "total": 9352,
+  "summary": [
+    {
+      "dataset": "CT_AbdTumor",
+      "split": "test",
+      "n": 163
+    },
+    {
+      "dataset": "CT_AbdTumor",
+      "split": "train",
+      "n": 1529
+    },
+    {
+      "dataset": "CT_AbdTumor",
+      "split": "val",
+      "n": 222
+    },
+    {
+      "dataset": "CT_COVID-19-20-CT-SegChallenge",
+      "split": "test",
+      "n": 15
+    },
+    {
+      "dataset": "CT_COVID-19-20-CT-SegChallenge",
+      "split": "train",
+      "n": 143
+    },
+    {
+      "dataset": "CT_COVID-19-20-CT-SegChallenge",
+      "split": "val",
+      "n": 21
+    },
+    {
+      "dataset": "CT_COVID19-CT-Seg-Bench",
+      "split": "test",
+      "n": 3
+    },
+    {
+      "dataset": "CT_COVID19-CT-Seg-Bench",
+      "split": "train",
+      "n": 14
+    },
+    {
+      "dataset": "CT_COVID19-CT-Seg-Bench",
+      "split": "val",
+      "n": 2
+    },
+    {
+      "dataset": "CT_GTVpEnhance",
+      "split": "test",
+      "n": 11
+    },
+    {
+      "dataset": "CT_GTVpEnhance",
+      "split": "train",
+      "n": 89
+    },
+    {
+      "dataset": "CT_GTVpEnhance",
+      "split": "val",
+      "n": 6
+    },
+    {
+      "dataset": "CT_GTVpNCCT",
+      "split": "test",
+      "n": 10
+    },
+    {
+      "dataset": "CT_GTVpNCCT",
+      "split": "train",
+      "n": 92
+    },
+    {
+      "dataset": "CT_GTVpNCCT",
+      "split": "val",
+      "n": 8
+    },
+    {
+      "dataset": "CT_LNQ",
+      "split": "test",
+      "n": 25
+    },
+    {
+      "dataset": "CT_LNQ",
+      "split": "train",
+      "n": 265
+    },
+    {
+      "dataset": "CT_LNQ",
+      "split": "val",
+      "n": 34
+    },
+    {
+      "dataset": "CT_LungLesions",
+      "split": "test",
+      "n": 12
+    },
+    {
+      "dataset": "CT_LungLesions",
+      "split": "train",
+      "n": 102
+    },
+    {
+      "dataset": "CT_LungLesions",
+      "split": "val",
+      "n": 11
+    },
+    {
+      "dataset": "MR_BraTS-T1c",
+      "split": "test",
+      "n": 120
+    },
+    {
+      "dataset": "MR_BraTS-T1c",
+      "split": "train",
+      "n": 952
+    },
+    {
+      "dataset": "MR_BraTS-T1c",
+      "split": "val",
+      "n": 143
+    },
+    {
+      "dataset": "MR_BraTS-T1n",
+      "split": "test",
+      "n": 122
+    },
+    {
+      "dataset": "MR_BraTS-T1n",
+      "split": "train",
+      "n": 964
+    },
+    {
+      "dataset": "MR_BraTS-T1n",
+      "split": "val",
+      "n": 129
+    },
+    {
+      "dataset": "MR_BraTS-T2f",
+      "split": "test",
+      "n": 135
+    },
+    {
+      "dataset": "MR_BraTS-T2f",
+      "split": "train",
+      "n": 947
+    },
+    {
+      "dataset": "MR_BraTS-T2f",
+      "split": "val",
+      "n": 133
+    },
+    {
+      "dataset": "MR_BraTS-T2w",
+      "split": "test",
+      "n": 126
+    },
+    {
+      "dataset": "MR_BraTS-T2w",
+      "split": "train",
+      "n": 958
+    },
+    {
+      "dataset": "MR_BraTS-T2w",
+      "split": "val",
+      "n": 131
+    },
+    {
+      "dataset": "MR_Head",
+      "split": "test",
+      "n": 34
+    },
+    {
+      "dataset": "MR_Head",
+      "split": "train",
+      "n": 239
+    },
+    {
+      "dataset": "MR_Head",
+      "split": "val",
+      "n": 30
+    },
+    {
+      "dataset": "MR_ISLES2022",
+      "split": "test",
+      "n": 26
+    },
+    {
+      "dataset": "MR_ISLES2022",
+      "split": "train",
+      "n": 337
+    },
+    {
+      "dataset": "MR_ISLES2022",
+      "split": "val",
+      "n": 61
+    },
+    {
+      "dataset": "MR_QIN-PROSTATE-Lesion",
+      "split": "test",
+      "n": 3
+    },
+    {
+      "dataset": "MR_QIN-PROSTATE-Lesion",
+      "split": "train",
+      "n": 50
+    },
+    {
+      "dataset": "MR_QIN-PROSTATE-Lesion",
+      "split": "val",
+      "n": 6
+    },
+    {
+      "dataset": "MR_WMH",
+      "split": "test",
+      "n": 31
+    },
+    {
+      "dataset": "MR_WMH",
+      "split": "train",
+      "n": 238
+    },
+    {
+      "dataset": "MR_WMH",
+      "split": "val",
+      "n": 37
+    },
+    {
+      "dataset": "PET_autoPET",
+      "split": "test",
+      "n": 62
+    },
+    {
+      "dataset": "PET_autoPET",
+      "split": "train",
+      "n": 495
+    },
+    {
+      "dataset": "PET_autoPET",
+      "split": "val",
+      "n": 66
+    }
+  ]
+}
