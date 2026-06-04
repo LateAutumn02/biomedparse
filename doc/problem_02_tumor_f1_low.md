@@ -4,11 +4,12 @@
 
 肿瘤问题优先按“检测/召回”处理，不要一上来只优化 Dice。当前结果里肿瘤/病灶类的主要失败是漏检，漏检后边界精修没有意义。
 
-当前推荐路线先不接入 SAM3：
+当前推荐路线先不接入 SAM3，但主线应从“推理技巧”升级为“微调和模型结构改造”：
 
-1. 工程上先做 **prompt ensemble 召回** 和 **候选连通域后处理**。
-2. 数学上做 **召回约束目标函数** 和 **文本-影像-解剖一致性候选评分**。
-3. 实验上必须报告 lesion-level Recall/F1，不只报告 Dice。
+1. 工程上做 **肿瘤/病灶数据监督微调**，先让模型适配多实例 lesion 任务。
+2. 结构上增加 **实例感知分割头** 或 **候选中心/embedding 分离模块**，增强多实例区分能力。
+3. 数学上做 **召回约束损失、实例匹配损失、前景稀疏重加权**。
+4. 实验上必须报告 lesion-level Recall/F1，不只报告 Dice。
 
 本轮已新增问题二诊断输出：
 
@@ -29,7 +30,7 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_worst_cases.tsv
 | F1 >= 0.5 的病例 | 290 |
 | DSC_TP >= 0.75 的病例 | 445 |
 
-这个结果说明：很多病例的真阳性边界质量并不差，但实例匹配 F1 很低，优先应提高召回和实例匹配，而不是先做边界精修。
+这个结果说明：很多病例的真阳性边界质量并不差，但实例匹配 F1 很低，优先应提高召回和多实例分离能力，而不是先做边界精修。
 
 ## 本项目证据
 
@@ -37,7 +38,95 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_worst_cases.tsv
 - `PER_LABEL_REPORT.md` 中肿瘤/实例分割达到 `DSC_TP >= 0.75` 的组只有 18 个。
 - 小病灶、低对比病灶和文本目标不清的病例更容易漏检。
 
-## 工程方向 A：多 prompt 召回，不接 SAM3
+## 工程方向 A：肿瘤/病灶监督微调
+
+### 方案
+
+复用 BiomedParse 权重，但不只做零样本推理。用当前肿瘤/实例类数据建立训练/验证拆分，对模型进行小规模监督微调，使其适配多实例 lesion 分割。
+
+流程：
+
+```text
+BiomedParse pretrained weights
+-> freeze text encoder / image encoder early blocks
+-> fine-tune mask decoder and late fusion layers
+-> lesion-aware loss
+-> instance-level evaluation
+```
+
+优先微调对象：
+
+- `CT_AbdTumor`：腹部多器官肿瘤，当前漏检病例多。
+- `CT_LungLesions`：肺病灶，F1 低且与项目肿瘤指标相关。
+- `MR_QIN-PROSTATE-Lesion`：前列腺病灶，当前 F1 接近失效。
+- `MR_WMH`、`MR_ISLES2022`：MRI 小病灶/脑病灶，验证 MRI 病灶泛化。
+
+### 实验设计
+
+```text
+baseline: BiomedParse zero-shot
+exp1: fine-tune mask decoder only
+exp2: fine-tune late image-text fusion + mask decoder
+exp3: exp2 + lesion recall weighted loss
+```
+
+指标：
+
+```text
+lesion-level Recall, Precision, F1, DSC_TP, FP/case
+```
+
+判定：
+
+- 如果 Recall 和 F1 提升，但 FP 增加，可以继续做候选筛选。
+- 如果 DSC_TP 提升而 F1 不提升，说明仍缺实例分离结构。
+- 如果小病灶仍 F1=0，需要改结构或采样策略，而不是继续调 prompt。
+
+## 工程方向 B：实例感知结构改造
+
+### 方案
+
+当前 BiomedParse 更像文本目标驱动的 mask 输出，对多实例 lesion 的“几个病灶、哪些算同一个实例”不一定建模充分。可以在 mask decoder 后增加实例感知分支：
+
+```text
+image-text fused feature
+-> mask decoder
+-> lesion foreground probability
+-> instance center heatmap
+-> instance embedding / offset
+-> connected component or clustering
+```
+
+可选结构：
+
+1. **中心点热图分支**：预测每个 lesion 的中心，解决多个病灶粘连或漏分问题。
+2. **embedding 分离分支**：同一 lesion 内 embedding 接近，不同 lesion embedding 分开。
+3. **候选 objectness 分支**：预测每个连通域是真 lesion 的概率，减少假阳性。
+
+### 论文和工具依据
+
+- DeepLesion / Universal Lesion Detection 说明多类型病灶检测本身是成熟问题。
+- nnDetection 说明医学目标检测需要显式候选和实例级评价。
+- CenterNet/CenterNet-like 方法说明中心点热图可以用于目标实例定位。
+- Panoptic/instance segmentation 中常用 embedding 或 center-offset 区分实例。
+
+### 项目内实验设计
+
+先不大改主干，只在已有预测头之后接轻量分支：
+
+```text
+冻结 BiomedParse 主干
+训练 lesion foreground + center heatmap
+再解冻 mask decoder 后几层
+```
+
+指标：
+
+```text
+lesion-level Recall, Precision, F1, DSC_TP, FP/case
+```
+
+## 工程方向 C：多 prompt 召回基线，不接 SAM3
 
 ### 方案
 
