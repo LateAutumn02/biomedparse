@@ -4,11 +4,32 @@
 
 肿瘤问题优先按“检测/召回”处理，不要一上来只优化 Dice。当前结果里肿瘤/病灶类的主要失败是漏检，漏检后边界精修没有意义。
 
-推荐路线：
+当前推荐路线先不接入 SAM3：
 
-1. 工程上做 **候选检测器或多 prompt 召回 + SAM3 精分割**。
+1. 工程上先做 **prompt ensemble 召回** 和 **候选连通域后处理**。
 2. 数学上做 **召回约束目标函数** 和 **文本-影像-解剖一致性候选评分**。
 3. 实验上必须报告 lesion-level Recall/F1，不只报告 Dice。
+
+本轮已新增问题二诊断输出：
+
+```text
+BiomedParse_runtime/eval_outputs/tumor_f1_research/TUMOR_F1_DIAGNOSIS.md
+BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_by_dataset.tsv
+BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_by_name.tsv
+BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_worst_cases.tsv
+```
+
+当前基线：
+
+| 指标 | 数量 |
+|---|---:|
+| 肿瘤/实例病例数 | 686 |
+| F1 = 0 的病例 | 108 |
+| F1 < 0.5 的病例 | 396 |
+| F1 >= 0.5 的病例 | 290 |
+| DSC_TP >= 0.75 的病例 | 445 |
+
+这个结果说明：很多病例的真阳性边界质量并不差，但实例匹配 F1 很低，优先应提高召回和实例匹配，而不是先做边界精修。
 
 ## 本项目证据
 
@@ -16,20 +37,21 @@
 - `PER_LABEL_REPORT.md` 中肿瘤/实例分割达到 `DSC_TP >= 0.75` 的组只有 18 个。
 - 小病灶、低对比病灶和文本目标不清的病例更容易漏检。
 
-## 工程方向 A：候选检测器 + SAM3 精分割
+## 工程方向 A：多 prompt 召回，不接 SAM3
 
 ### 方案
 
-先用高召回检测器产生多个肿瘤候选，再用文本和解剖先验筛选，最后送入 SAM3 或 SAM-Med3D 做精分割。
+先不引入外部模型。对同一病例生成多种医学文本 prompt，分别用 BiomedParse 分割，再对预测结果取 union 或按连通域筛选，提高 lesion-level recall。
 
 流程：
 
 ```text
 CT/MRI
--> lesion candidate detector
--> report/text target filtering
--> organ constraint
--> SAM3/SAM-Med3D refinement
+-> original prompt
+-> organ + lesion prompt
+-> disease-specific prompt
+-> small lesion / abnormal signal prompt
+-> union / connected-component filtering
 -> instance mask
 ```
 
@@ -52,14 +74,9 @@ nnDetection 是自配置医学目标检测方法，思路类似 nnU-Net：自动
 - https://arxiv.org/abs/2106.00817
 - https://github.com/MIC-DKFZ/nnDetection
 
-3. **MedSAM / SAM-Med3D**
+3. **BiomedParse 当前失败证据**
 
-MedSAM 证明 box prompt 在医学分割中有效；SAM-Med3D 证明 3D promptable segmentation 是可行方向。肿瘤检测器给出的候选框可以自然作为 SAM prompt。
-
-依据链接：
-
-- MedSAM: https://www.nature.com/articles/s41467-024-44824-z
-- SAM-Med3D: https://arxiv.org/abs/2310.15161
+当前 686 个肿瘤/实例病例中，`F1=0` 有 108 个，`F1<0.5` 有 396 个；但 `DSC_TP>=0.75` 有 445 个。这说明模型一旦命中目标，边界并非完全不可用，优先应提高命中率。
 
 ### 项目内实验设计
 
@@ -74,9 +91,9 @@ MedSAM 证明 box prompt 在医学分割中有效；SAM-Med3D 证明 3D promptab
 
 ```text
 BiomedParse direct text segmentation
-candidate detector -> SAM3
-BiomedParse coarse mask -> box -> SAM3
-candidate detector + BiomedParse prompt filtering -> SAM3
+prompt ensemble best single prompt
+prompt ensemble union
+prompt ensemble union + small-component filtering
 ```
 
 指标：
@@ -240,7 +257,7 @@ S(c) = w1 * P_img(c)
 ## 推荐优先级
 
 1. 先做 prompt ensemble，最快验证 Recall 是否提升。
-2. 再做候选检测器 + SAM3，提高 F1 稳定性。
+2. 再做候选连通域筛选和阈值扫描，提高 F1 稳定性。
 3. 数学方向先做候选评分，不急着训练新 loss。
 
 ## 两周最小计划
@@ -248,14 +265,14 @@ S(c) = w1 * P_img(c)
 1. 建立肿瘤漏检病例清单。
 2. 对每个病例生成 5 个 prompt。
 3. 做 direct prompt vs prompt ensemble。
-4. 对高召回候选生成自动框，送 SAM3。
-5. 输出 Recall/F1/Precision/DSC_TP 表。
+4. 对 union 结果做连通域大小、位置和置信度筛选。
+5. 输出 F1/DSC_TP 表；如果评估函数拆出 TP/FP/FN，再补 Recall/Precision。
 
 ## 可交付结果
 
 - `tumor_recall_cases.tsv`
 - `prompt_ensemble_eval.tsv`
-- `candidate_sam3_eval.tsv`
+- `candidate_filter_eval.tsv`
 - 论文草案题目：
 
 ```text
@@ -273,4 +290,3 @@ Recall-Constrained Text Prompting for Small Tumor Segmentation in 3D Medical Ima
 - SAM-Med3D: https://arxiv.org/abs/2310.15161
 - DescriptorMedSAM: https://pmc.ncbi.nlm.nih.gov/articles/PMC12852884/
 - MedCLIP-SAM: https://openreview.net/pdf/83ce3093f750be10291afaa78539ad0cd0377baf.pdf
-

@@ -1,0 +1,121 @@
+file	dataset	name	F1	DSC_TP	risk	prompt
+CT_AbdTumor_HCC_086.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Liver lesions documented in CT studies of the abdominal region
+CT_AbdTumor_PETCT_0f44cec2e6.npz	CT_AbdTumor	Visualization of the lesion in whole body CT scans	0.000000	0.000000	漏检	Visualization of the lesion in whole body CT scans
+CT_AbdTumor_PETCT_0f4ee9e078.npz	CT_AbdTumor	CT-based localization of the lesion in the whole body	0.000000	0.000000	漏检	CT-based localization of the lesion in the whole body
+CT_AbdTumor_PETCT_1b199d094d.npz	CT_AbdTumor	Detection of lesion via whole body CT	0.000000	0.000000	漏检	Detection of lesion via whole body CT
+CT_AbdTumor_PETCT_223f70f0b0.npz	CT_AbdTumor	CT-based localization of the lesion in the whole body	0.000000	0.000000	漏检	CT-based localization of the lesion in the whole body
+CT_AbdTumor_PETCT_2dc17aaeaf.npz	CT_AbdTumor	Detection of lesion via whole body CT	0.000000	0.000000	漏检	Detection of lesion via whole body CT
+CT_AbdTumor_PETCT_3b1c9155f5.npz	CT_AbdTumor	Lesion  identification in whole body CT imaging	0.000000	0.000000	漏检	Lesion  identification in whole body CT imaging
+CT_AbdTumor_PETCT_3fd361ec14.npz	CT_AbdTumor	Lesion in whole body CT	0.000000	0.000000	漏检	Lesion in whole body CT
+CT_AbdTumor_PETCT_42e9f16c09.npz	CT_AbdTumor	Detection of lesion via whole body CT	0.000000	0.000000	漏检	Detection of lesion via whole body CT
+CT_AbdTumor_PETCT_4c9e7be363.npz	CT_AbdTumor	Lesion delineation in whole body CT imaging	0.000000	0.000000	漏检	Lesion delineation in whole body CT imaging
+CT_AbdTumor_PETCT_661ddc60e0.npz	CT_AbdTumor	CT imaging of the lesion in the whole body region	0.000000	0.000000	漏检	CT imaging of the lesion in the whole body region
+CT_AbdTumor_PETCT_6d62e15c29.npz	CT_AbdTumor	CT imaging of the lesion in the whole body region	0.000000	0.000000	漏检	CT imaging of the lesion in the whole body region
+CT_AbdTumor_PETCT_77bceab232.npz	CT_AbdTumor	Lesion in whole body CT	0.000000	0.000000	漏检	Lesion in whole body CT
+CT_AbdTumor_PETCT_7ed037687a.npz	CT_AbdTumor	CT imaging of the lesion in the whole body region	0.000000	0.000000	漏检	CT imaging of the lesion in the whole body region
+CT_AbdTumor_PETCT_b04be2846e.npz	CT_AbdTumor	Detection of lesion via whole body CT	0.000000	0.000000	漏检	Detection of lesion via whole body CT
+CT_AbdTumor_PETCT_b41bc7c1e5.npz	CT_AbdTumor	Lesion in whole body CT	0.000000	0.000000	漏检	Lesion in whole body CT
+CT_AbdTumor_PETCT_be3e55a32f.npz	CT_AbdTumor	Lesion delineation in whole body CT imaging	0.000000	0.000000	漏检	Lesion delineation in whole body CT imaging
+CT_AbdTumor_PETCT_d8d9e52cd5.npz	CT_AbdTumor	Lesion in whole body CT	0.000000	0.000000	漏检	Lesion in whole body CT
+CT_AbdTumor_PETCT_da6161d7eb.npz	CT_AbdTumor	Visualization of the lesion in whole body CT scans	0.000000	0.000000	漏检	Visualization of the lesion in whole body CT scans
+CT_AbdTumor_PETCT_f1ca0f7c4c.npz	CT_AbdTumor	Lesion delineation in whole body CT imaging	0.000000	0.000000	漏检	Lesion delineation in whole body CT imaging
+CT_AbdTumor_case_00517.npz	CT_AbdTumor	kidney	0.000000	0.000000	漏检	Lesions within the renal parenchyma characterized by abdominal CT
+CT_AbdTumor_colon_141.npz	CT_AbdTumor	colon	0.000000	0.000000	漏检	Visualization of colon cancer primaries in abdominal CT imaging
+CT_AbdTumor_colon_181.npz	CT_AbdTumor	colon	0.000000	0.000000	漏检	Presence of colon cancer primaries detected in abdominal CT images
+CT_AbdTumor_hepaticvessel_053.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Intra-abdominal hepatic neoplasms assessed with multiphase CT protocols
+CT_AbdTumor_hepaticvessel_123.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Liver tumors detected in abdominal CT imaging
+CT_AbdTumor_hepaticvessel_379.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Intra-abdominal hepatic neoplasms assessed with multiphase CT protocols
+CT_AbdTumor_hepaticvessel_393.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Hepatic neoplasms identified via computed tomography of the abdomen
+CT_AbdTumor_liver_127.npz	CT_AbdTumor	liver	0.000000	0.000000	漏检	Pathological hepatic foci localized in abdominal tomographic imaging
+CT_AbdTumor_pancreas_010.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic masses mapped through tomographic imaging of the abdominal cavity
+CT_AbdTumor_pancreas_051.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic lesions observed in volumetric abdominal CT acquisitions
+CT_AbdTumor_pancreas_056.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreas tumors detected in abdominal CT imaging
+CT_AbdTumor_pancreas_210.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic neoplasms identified via computed tomography of the abdomen
+CT_AbdTumor_pancreas_225.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreas tumors characterized by contrast-enhanced CT of the abdomen
+CT_AbdTumor_pancreas_261.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreas tumors detected in abdominal CT imaging
+CT_AbdTumor_pancreas_321.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic lesions observed in volumetric abdominal CT acquisitions
+CT_AbdTumor_pancreas_334.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreas tumors characterized by contrast-enhanced CT of the abdomen
+CT_AbdTumor_pancreas_345.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreas tumors characterized by contrast-enhanced CT of the abdomen
+CT_AbdTumor_pancreas_356.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pathological pancreatic foci localized in abdominal tomographic imaging
+CT_AbdTumor_pancreas_402.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic masses mapped through tomographic imaging of the abdominal cavity
+CT_AbdTumor_pancreas_404.npz	CT_AbdTumor	pancreas	0.000000	0.000000	漏检	Pancreatic lesions observed in volumetric abdominal CT acquisitions
+CT_COVID-19-20-CT-SegChallenge_volume-covid19-A-0264.npz	CT_COVID-19-20-CT-SegChallenge	COVID-19 infection	0.000000	0.000000	漏检	Tomographic evidence of COVID-19 infection in the chest
+CT_COVID-19-20-CT-SegChallenge_volume-covid19-A-0338.npz	CT_COVID-19-20-CT-SegChallenge	COVID-19 infection	0.000000	0.000000	漏检	Thoracic CT imaging revealing COVID-19 involvement
+CT_COVID-19-20-CT-SegChallenge_volume-covid19-A-0472.npz	CT_COVID-19-20-CT-SegChallenge	COVID-19 infection	0.000000	0.000000	漏检	Thoracic CT imaging revealing COVID-19 involvement
+CT_LNQ_LymphNode-0313.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Mediastinal lymph node characterization in chest CT
+CT_LNQ_LymphNode-0380.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Mediastinal lymph node characterization in chest CT
+CT_LNQ_LymphNode-0509.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Pathological lymph node assessment in thoracoabdominal computed tomography
+CT_LNQ_LymphNode-0638.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Lymph node mapping in chest and abdomen CT
+CT_LNQ_LymphNode-0831.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Lymph node localization in cross-sectional chest and abdominal scans
+CT_LNQ_LymphNode-0952.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Abdominal lymph node delineation in abdominal computed tomography
+CT_LNQ_LymphNode-0985.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Lymph node detection in chest and abdomen CT
+CT_LNQ_LymphNode-1071.npz	CT_LNQ	lymph node	0.000000	0.000000	漏检	Lymph node localization in cross-sectional chest and abdominal scans
+CT_LungLesions_LUNG1-038.npz	CT_LungLesions	lung	0.000000	0.000000	漏检	Lung lesions identified in abdominal CT imaging
+CT_LungLesions_lung_080.npz	CT_LungLesions	lung	0.000000	0.000000	漏检	Lung lesions characterized within the abdominal region through tomographic imaging
+MR_Head_HNTSMRG24_175_midRT_T2.npz	MR_Head	head/brain tumor	0.000000	0.000000	漏检	GTVp and GTVn tumor extent mapping using head MR sequences
+MR_Head_HNTSMRG24_70_midRT_T2.npz	MR_Head	head/brain tumor	0.000000	0.000000	漏检	GTVp and GTVn tumor extent mapping using head MR sequences
+MR_Head_HNTSMRG24_77_midRT_T2.npz	MR_Head	head/brain tumor	0.000000	0.000000	漏检	Volumetric analysis of GTVp and GTVn tumors in head magnetic resonance
+MR_Head_HNTSMRG24_86_midRT_T2.npz	MR_Head	head/brain tumor	0.000000	0.000000	漏检	Volumetric analysis of GTVp and GTVn tumors in head magnetic resonance
+MR_Head_HNTSMRG24_91_midRT_T2.npz	MR_Head	head/brain tumor	0.000000	0.000000	漏检	GTVp and GTVn tumor extent mapping using head MR sequences
+MR_ISLES2022_ADC_sub-strokecase0022.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Diffusion coefficient abnormalities quantified in volumetric brain MR ADC scans
+MR_ISLES2022_ADC_sub-strokecase0035.npz	MR_ISLES2022	stroke lesion	0.000000	0.000000	漏检	Hypointense stroke lesion assessed with ADC parametric mapping in brain MRI
+MR_ISLES2022_ADC_sub-strokecase0080.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	ADC hypointense lesion characterized in brain MR ADC protocols
+MR_ISLES2022_ADC_sub-strokecase0085.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Ischemic lesion documented in brain ADC-MR studies
+MR_ISLES2022_ADC_sub-strokecase0118.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	ADC hypointense lesion characterized in brain MR ADC protocols
+MR_ISLES2022_ADC_sub-strokecase0139.npz	MR_ISLES2022	stroke lesion	0.000000	0.000000	漏检	Stroke lesion visualized in cerebral ADC sequences
+MR_ISLES2022_ADC_sub-strokecase0198.npz	MR_ISLES2022	stroke lesion	0.000000	0.000000	漏检	Stroke lesion demonstrating ADC signal reduction on brain MR ADC
+MR_ISLES2022_ADC_sub-strokecase0200.npz	MR_ISLES2022	stroke lesion	0.000000	0.000000	漏检	Stroke lesion localized in axial brain ADC acquisitions
+MR_ISLES2022_ADC_sub-strokecase0220.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Acute ischemic lesion identified via ADC map analysis in brain MRI
+MR_ISLES2022_ADC_sub-strokecase0228.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Ischemic lesion documented in brain ADC-MR studies
+MR_ISLES2022_DWI_sub-strokecase0008.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Ischemic brain lesion assessed with ADC map correlation in MR DWI
+MR_ISLES2022_DWI_sub-strokecase0064.npz	MR_ISLES2022	stroke lesion	0.000000	0.000000	漏检	Stroke lesion visualized in cerebral DWI sequences
+MR_ISLES2022_DWI_sub-strokecase0098.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Ischemic brain lesion assessed with ADC map correlation in MR DWI
+MR_ISLES2022_DWI_sub-strokecase0128.npz	MR_ISLES2022	brain	0.000000	0.000000	漏检	Acute infarcted tissue documented in brain DWI-MR studies
+MR_QIN-PROSTATE-Lesion_PCAMPMRI-00003_0_1_MR.npz	MR_QIN-PROSTATE-Lesion	prostate lesion	0.000000	0.000000	漏检	Segmentation of prostate lesions on pelvic MRI scans
+MR_QIN-PROSTATE-Lesion_PCAMPMRI-00007_0_0_MR.npz	MR_QIN-PROSTATE-Lesion	prostate lesion	0.000000	0.000000	漏检	Identification of prostate lesions in pelvic MR datasets
+MR_QIN-PROSTATE-Lesion_PCAMPMRI-00010_0_0_MR.npz	MR_QIN-PROSTATE-Lesion	prostate lesion	0.000000	0.000000	漏检	Prostate lesion delineation in pelvic MR imaging
+MR_QIN-PROSTATE-Lesion_PCAMPMRI-00012_1_2_MR.npz	MR_QIN-PROSTATE-Lesion	prostate lesion	0.000000	0.000000	漏检	Identification of prostate lesions in pelvic MR datasets
+MR_QIN-PROSTATE-Lesion_PCAMPMRI-00013_1_0_MR.npz	MR_QIN-PROSTATE-Lesion	prostate lesion	0.000000	0.000000	漏检	Segmentation of prostate lesions on pelvic MRI scans
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00001_0_2_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Characterization of prostate lesions using pelvic MRI sequences
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00005_1_2_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Prostate lesion localization in pelvic MR acquisitions
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00010_1_1_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Boundary demarcation of prostate lesions on pelvic MR studies
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00011_1_1_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Boundary demarcation of prostate lesions on pelvic MR studies
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00011_1_2_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Segmentation of prostate lesions on pelvic MRI scans
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00012_1_1_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Detection of prostate lesions within pelvic magnetic resonance
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00014_0_2_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Characterization of prostate lesions using pelvic MRI sequences
+MR_QIN-PROSTATE-Prostate_PCAMPMRI-00015_0_0_MR.npz	MR_QIN-PROSTATE-Prostate	prostate lesion	0.000000	0.000000	漏检	Prostate lesion localization in pelvic MR acquisitions
+MR_Spider_113_t2_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	MR imaging of the vertebrae in the spinal region
+MR_Spider_175_t2_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	Vertebrae delineation in spinal MR imaging
+MR_Spider_242_t1_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	MR imaging of the vertebrae in the spinal region
+MR_Spider_251_t1_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	Vertebrae morphology in spinal MR
+MR_Spider_74_t1_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	Vertebrae morphology in spinal MR
+MR_Spider_74_t2_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	Spine MR showing vertebral structures
+MR_Spider_93_t1_vet.npz	MR_Spider	vertebrae	0.000000	0.000000	漏检	Vertebrae in Spine MR
+MR_WMH_FLAIR_Utrecht_9.npz	MR_WMH	white matter hyperintensities	0.000000	0.000000	漏检	Visualization of white matter hyperintensities via FLAIR MRI protocols in the brain
+MR_WMH_T1_Utrecht_38.npz	MR_WMH	white matter hyperintensities	0.000000	0.000000	漏检	Identification of white matter hyperintensities in brain MR T1 datasets
+Microscopy_SELMA3D_patchvolume_cfos_009_3_0_0.npz	Microscopy_SELMA3D	neural activity marker	0.000000	0.000000	漏检	Neural activity identification in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_cfos_009_3_0_1.npz	Microscopy_SELMA3D	neural activity marker	0.000000	0.000000	漏检	Neural activity identification in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_cfos_009_3_1_0.npz	Microscopy_SELMA3D	neural activity marker	0.000000	0.000000	漏检	Neural activity identification in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_0_1_0.npz	Microscopy_SELMA3D	brain	0.000000	0.000000	漏检	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_1_0_0.npz	Microscopy_SELMA3D	brain	0.000000	0.000000	漏检	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_3_0_1.npz	Microscopy_SELMA3D	brain	0.000000	0.000000	漏检	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_0_0_1.npz	Microscopy_SELMA3D	brain	0.000000	0.000000	漏检	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_1_0_0.npz	Microscopy_SELMA3D	brain	0.000000	0.000000	漏检	Visualization of Vessel in brain Light-sheet Microscopy
+PET_autoPET_fdg_19838cb8e5_07-29-2002-NA-PET-CT Ganzkoerper  primaer mit KM-25383.npz	PET_autoPET	Lesion observed in whole body PET imaging	0.000000	0.000000	漏检	Lesion observed in whole body PET imaging
+PET_autoPET_fdg_43647ff727_03-02-2006-NA-PET-CT Ganzkoerper  primaer mit KM-05703.npz	PET_autoPET	Lesion segmentation in whole body PET	0.000000	0.000000	漏检	Lesion segmentation in whole body PET
+PET_autoPET_fdg_de118d7ab9_06-02-2001-NA-PET-CT Ganzkoerper  primaer mit KM-18077.npz	PET_autoPET	PET lesion	0.000000	0.000000	漏检	Lesion delineation in whole body PET imaging
+PET_autoPET_psma_995fbaec49f131ce_2016-05-07.npz	PET_autoPET	PET-based localization of the lesion in the whole body	0.000000	0.000000	漏检	PET-based localization of the lesion in the whole body
+PET_autoPET_psma_a3c5675abaec3e1d_2017-08-14.npz	PET_autoPET	PET imaging of the lesion in the whole body region	0.000000	0.000000	漏检	PET imaging of the lesion in the whole body region
+PET_autoPET_psma_e21d5b67b48f750d_2014-10-13.npz	PET_autoPET	PET-based localization of the lesion in the whole body	0.000000	0.000000	漏检	PET-based localization of the lesion in the whole body
+Microscopy_SELMA3D_patchvolume_vessel_020_2_1_1.npz	Microscopy_SELMA3D	brain	0.005900	0.666700	低F1	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_0_0_0.npz	Microscopy_SELMA3D	brain	0.008700	0.680900	低F1	Visualization of Vessel in brain Light-sheet Microscopy
+CT_AbdTumor_PETCT_ef9d41b836.npz	CT_AbdTumor	Lesion delineation in whole body CT imaging	0.009200	0.737400	低F1	Lesion delineation in whole body CT imaging
+Microscopy_SELMA3D_patchvolume_vessel_020_0_1_1.npz	Microscopy_SELMA3D	brain	0.013400	0.751900	候选数量/F1问题	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_2_0_1.npz	Microscopy_SELMA3D	brain	0.014700	0.749900	低F1	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_0_1_0.npz	Microscopy_SELMA3D	brain	0.015100	0.806100	候选数量/F1问题	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_1_0_1.npz	Microscopy_SELMA3D	brain	0.015600	0.680600	低F1	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_3_0_0.npz	Microscopy_SELMA3D	brain	0.016100	0.749800	低F1	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_1_0_1.npz	Microscopy_SELMA3D	brain	0.019200	0.721300	低F1	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_0_0_0.npz	Microscopy_SELMA3D	brain	0.019600	0.765500	候选数量/F1问题	Vessel observed in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_020_1_1_1.npz	Microscopy_SELMA3D	brain	0.020200	0.710200	低F1	Visualization of Vessel in brain Light-sheet Microscopy
+Microscopy_SELMA3D_patchvolume_vessel_006_0_0_1.npz	Microscopy_SELMA3D	brain	0.025200	0.740300	低F1	Vessel observed in brain Light-sheet Microscopy
