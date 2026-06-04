@@ -16,6 +16,7 @@ from pathlib import Path
 
 import numpy as np
 import torch
+import torch.nn.functional as F
 
 
 WORKSPACE = Path(__file__).resolve().parents[2]
@@ -23,6 +24,9 @@ BIO_ROOT = WORKSPACE / "BiomedParse"
 sys.path.insert(0, str(BIO_ROOT))
 
 from eval_cvpr25_direct import evaluate_case, load_model  # noqa: E402
+from inference import postprocess  # noqa: E402
+from src.CVPR25_text_eval import evaluate_segmentation  # noqa: E402
+from utils import process_input, process_output  # noqa: E402
 
 
 DEFAULT_RESULTS = WORKSPACE / "BiomedParse_runtime/eval_outputs/full_survey/results.jsonl"
@@ -306,6 +310,91 @@ def per_label_rows(filename, gt, pred, prompts, source, case_metric):
             }
         )
     return rows
+
+
+def evaluate_case_prompt_chunked(
+    model,
+    img_path,
+    gt_path,
+    device,
+    slice_batch_size,
+    prompt_chunk_size,
+    threshold=0.5,
+    amp_dtype="",
+):
+    """Evaluate a multi-prompt case by splitting prompts to reduce GPU memory.
+
+    BiomedParse 3D internally tiles image features by the number of prompts. For
+    TotalSeg-style cases with many labels, prompt chunking lowers the peak GPU
+    memory at the cost of extra forward passes. The final multiclass mask is
+    assembled by streaming per-prompt probabilities against a 0.5 background.
+    """
+    npz_data = np.load(img_path, allow_pickle=True)
+    imgs = npz_data["imgs"]
+    text_prompts = npz_data["text_prompts"].item()
+
+    ids = sorted(int(k) for k in text_prompts if k != "instance_label")
+    imgs, pad_width, padded_size, valid_axis = process_input(imgs, 512)
+    imgs = imgs.to(device).int()
+
+    n_slices = int(imgs.shape[0])
+    best_prob = torch.full((n_slices, 512, 512), 0.5, dtype=torch.float32)
+    pred_labels = torch.zeros((n_slices, 512, 512), dtype=torch.int16)
+
+    if amp_dtype == "fp16":
+        autocast_dtype = torch.float16
+    elif amp_dtype == "bf16":
+        autocast_dtype = torch.bfloat16
+    else:
+        autocast_dtype = None
+
+    for start in range(0, len(ids), prompt_chunk_size):
+        chunk_ids = ids[start : start + prompt_chunk_size]
+        text = "[SEP]".join(str(text_prompts[str(i)]) for i in chunk_ids)
+        input_tensor = {"image": imgs.unsqueeze(0), "text": [text]}
+
+        with torch.inference_mode():
+            if autocast_dtype is None:
+                output = model(input_tensor, mode="eval", slice_batch_size=slice_batch_size)
+            else:
+                with torch.autocast(device_type=device.type, dtype=autocast_dtype):
+                    output = model(input_tensor, mode="eval", slice_batch_size=slice_batch_size)
+
+        mask_preds = output["predictions"]["pred_gmasks"]
+        mask_preds = F.interpolate(
+            mask_preds.float(),
+            size=(512, 512),
+            mode="bicubic",
+            align_corners=False,
+            antialias=True,
+        )
+        # Keep this chunk local to avoid holding all prompt logits on GPU.
+        probs = postprocess(
+            mask_preds,
+            output["predictions"]["object_existence"],
+            threshold=threshold,
+            do_nms=False,
+        ).detach().float().cpu()
+
+        for local_idx, label_id in enumerate(chunk_ids):
+            prob = probs[local_idx]
+            update = prob > best_prob
+            pred_labels[update] = int(label_id)
+            best_prob[update] = prob[update]
+
+        del input_tensor, output, mask_preds, probs
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+    pred = process_output(pred_labels, pad_width, padded_size, valid_axis)
+    gt = np.load(gt_path, allow_pickle=True)["gts"]
+    metric = evaluate_segmentation(
+        gt_npz=gt,
+        seg_npz=pred,
+        instance_label=int(text_prompts["instance_label"]),
+        class_ids=ids,
+    )
+    return metric, pred
 
 
 def summarize(rows, key_metric, task):
@@ -646,6 +735,8 @@ def main():
     parser.add_argument("--datasets", default="", help="Comma-separated dataset prefixes to rerun. Empty = all.")
     parser.add_argument("--max-rerun", type=int, default=0, help="0 = no limit")
     parser.add_argument("--slice-batch-size", type=int, default=1)
+    parser.add_argument("--prompt-chunk-size", type=int, default=0, help="0 = run all prompts together; >0 splits prompts to lower GPU memory.")
+    parser.add_argument("--amp", choices=["", "fp16", "bf16"], default="", help="Optional autocast dtype for prompt-chunked inference.")
     parser.add_argument("--reuse-only", action="store_true", help="Do not run model; only reuse existing full_survey/preds.")
     parser.add_argument("--cuda-device", default="", help="Example: 0. Empty keeps current CUDA_VISIBLE_DEVICES.")
     args = parser.parse_args()
@@ -747,13 +838,24 @@ def main():
             model = load_model(args.checkpoint, "biomedparse_3D").to(device).eval()
         try:
             torch.cuda.empty_cache()
-            metric, pred = evaluate_case(
-                model,
-                str(img_path),
-                str(gt_path),
-                device,
-                slice_batch_size=args.slice_batch_size,
-            )
+            if args.prompt_chunk_size > 0 and len(ids) > args.prompt_chunk_size:
+                metric, pred = evaluate_case_prompt_chunked(
+                    model,
+                    str(img_path),
+                    str(gt_path),
+                    device,
+                    slice_batch_size=args.slice_batch_size,
+                    prompt_chunk_size=args.prompt_chunk_size,
+                    amp_dtype=args.amp,
+                )
+            else:
+                metric, pred = evaluate_case(
+                    model,
+                    str(img_path),
+                    str(gt_path),
+                    device,
+                    slice_batch_size=args.slice_batch_size,
+                )
             np.savez_compressed(pred_path, segs=pred)
             gt = np.load(gt_path, allow_pickle=True)["gts"]
             for row in per_label_rows(fn, gt, pred, prompts, "rerun_prediction", metric["DSC"]):

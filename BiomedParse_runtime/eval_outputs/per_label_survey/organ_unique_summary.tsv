@@ -1,96 +1,117 @@
 chinese_name	name	n	pooled_mean	pooled_median	pooled_min	pooled_max	datasets	best_dataset	best_mean	best_n	best_source
-右肺	right lung	113	0.857622	0.963719	0.000000	0.992674	CT_LungMasks,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_LungMasks	0.978006	46	rerun_prediction
-肝脏	liver	151	0.960293	0.975822	0.000000	0.992243	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	CT_AbdomenAtlas	0.976271	88	rerun_prediction
-左肺	left lung	102	0.890156	0.965346	0.000000	0.992248	CT_LungMasks,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_TCIA-LCTSC	0.970284	6	rerun_prediction
-脾脏	spleen	181	0.863344	0.958410	0.000000	0.991693	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	CT_AMOS	0.968661	28	rerun_prediction
-主动脉	aorta	195	0.872940	0.923313	0.000000	0.975101	CT_AMOS,CT_AbdomenAtlas,CT_Aorta,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.947249	28	rerun_prediction
+右肺	right lung	128	0.860609	0.962308	0.000000	0.992674	CT_LungMasks,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_LungMasks	0.978006	46	rerun_prediction
+肝脏	liver	162	0.960117	0.975642	0.000000	0.992243	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	CT_AbdomenAtlas	0.976368	89	rerun_prediction
+左肺	left lung	114	0.895589	0.963258	0.000000	0.992248	CT_LungMasks,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_TCIA-LCTSC	0.970284	6	rerun_prediction
+脾脏	spleen	204	0.854639	0.950326	0.000000	0.991693	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	CT_AMOS	0.968692	30	rerun_prediction
+主动脉	aorta	211	0.875605	0.924796	0.000000	0.975101	CT_AMOS,CT_AbdomenAtlas,CT_Aorta,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.947432	30	rerun_prediction
 前列腺	prostate	40	0.858202	0.948800	0.000000	0.973100	CT_TotalSeg,MR_ProstateT2,MR_totalseg	MR_ProstateT2	0.944468	34	full_survey_single_label_case_metric
 前列腺移行区	prostate transition zone	28	0.937575	0.940850	0.867600	0.960400	MR_ProstateADC	MR_ProstateADC	0.937575	28	full_survey_single_label_case_metric
 左心室	left ventricle	160	0.762132	0.933851	0.000000	0.983457	MR_heart-ACDC,US_Cardiac	US_Cardiac	0.936198	100	rerun_prediction
 气道树	airway tree	19	0.935132	0.931800	0.899200	0.959800	CT_AirwayTree	CT_AirwayTree	0.935132	19	full_survey_single_label_case_metric
-右肾	right kidney	288	0.759762	0.874279	0.000000	0.988627	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	MR_CHAOS-T2	0.924501	2	rerun_prediction
-心脏	heart	83	0.802867	0.936871	0.000000	0.966858	CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg,US_Cardiac	CT_TCIA-LCTSC	0.920663	6	rerun_prediction
-左肾	left kidney	289	0.771123	0.885599	0.000000	0.987609	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	MR_CHAOS-T2	0.920305	2	rerun_prediction
+右肾	right kidney	306	0.761955	0.870215	0.000000	0.988627	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	MR_CHAOS-T2	0.924501	2	rerun_prediction
+心脏	heart	96	0.821864	0.939256	0.000000	0.966858	CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg,US_Cardiac	CT_TCIA-LCTSC	0.920663	6	rerun_prediction
+左肾	left kidney	308	0.771265	0.881889	0.000000	0.987609	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_CHAOS-T1,MR_CHAOS-T2,MR_totalseg	MR_CHAOS-T2	0.920305	2	rerun_prediction
+比目鱼肌	soleus	4	0.870535	0.863644	0.835567	0.919283	US_Low-limb-Leg15,US_Low-limb-Leg16,US_Low-limb-Leg35,US_Low-limb-Leg40	US_Low-limb-Leg35	0.919283	1	rerun_prediction
 左心房	left atrium	75	0.915610	0.920793	0.675013	0.970892	MR_Heart,US_Cardiac	US_Cardiac	0.915962	73	rerun_prediction
 右股骨	right femur	9	0.529354	0.817646	0.000000	0.963999	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.912997	5	rerun_prediction
-脑	brain	20	0.772346	0.907150	0.000000	0.982602	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.906130	16	rerun_prediction
-胃	stomach	147	0.839164	0.941348	0.000000	0.982119	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.904453	28	rerun_prediction
-脊髓	spinal cord	61	0.825751	0.867324	0.000000	0.944633	CT_HaN-Seg,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_TCIA-LCTSC	0.904150	6	rerun_prediction
-下腔静脉	inferior vena cava	177	0.804191	0.885437	0.000000	0.956943	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.901348	28	rerun_prediction
-膀胱	urinary bladder	104	0.787704	0.933006	0.000000	0.986967	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_totalseg	CT_AMOS	0.895713	27	rerun_prediction
-左臀中肌	left gluteus medius	13	0.665811	0.865421	0.000000	0.943467	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.886456	7	rerun_prediction
-右侧椎旁固有肌	right autochthon	43	0.776103	0.906273	0.000000	0.964939	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.875141	29	rerun_prediction
+腓肠肌内侧头	gastrocnemius medialis	4	0.876900	0.873811	0.849408	0.910572	US_Low-limb-Leg15,US_Low-limb-Leg16,US_Low-limb-Leg35,US_Low-limb-Leg40	US_Low-limb-Leg35	0.910572	1	rerun_prediction
+脑	brain	22	0.787635	0.928277	0.000000	0.982602	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.909951	18	rerun_prediction
+胃	stomach	158	0.844752	0.941134	0.000000	0.982119	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.907710	30	rerun_prediction
+脊髓	spinal cord	71	0.825759	0.863001	0.000000	0.944633	CT_HaN-Seg,CT_TCIA-LCTSC,CT_TotalSeg,MR_totalseg	CT_TCIA-LCTSC	0.904150	6	rerun_prediction
+下腔静脉	inferior vena cava	193	0.806188	0.880328	0.000000	0.956943	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.902236	30	rerun_prediction
+膀胱	urinary bladder	106	0.790716	0.933006	0.000000	0.986967	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_totalseg	CT_AMOS	0.899274	29	rerun_prediction
+腓肠肌外侧头	gastrocnemius lateralis	4	0.865626	0.863642	0.843046	0.892174	US_Low-limb-Leg15,US_Low-limb-Leg16,US_Low-limb-Leg35,US_Low-limb-Leg40	US_Low-limb-Leg35	0.892174	1	rerun_prediction
+右侧椎旁固有肌	right autochthon	53	0.800685	0.906273	0.000000	0.964939	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.882161	35	rerun_prediction
+左臀中肌	left gluteus medius	15	0.692341	0.865421	0.000000	0.943467	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.881640	9	rerun_prediction
+右髂腰肌	right iliopsoas	28	0.808701	0.879603	0.000000	0.940484	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.874902	16	rerun_prediction
 心肌	myocardium	160	0.713028	0.870368	0.000000	0.953574	MR_heart-ACDC,US_Cardiac	US_Cardiac	0.871602	100	rerun_prediction
-右髂腰肌	right iliopsoas	24	0.827860	0.875227	0.080327	0.940484	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.866928	14	rerun_prediction
 右臀小肌	right gluteus minimus	7	0.832840	0.865908	0.733695	0.918362	CT_TotalSeg,MR_totalseg	MR_totalseg	0.865925	1	rerun_prediction
-左髂腰肌	left iliopsoas	25	0.786413	0.862896	0.000000	0.928452	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.864802	14	rerun_prediction
-气管	trachea	19	0.860895	0.870978	0.722669	0.911480	CT_TotalSeg	CT_TotalSeg	0.860895	19	rerun_prediction
+vertebra T7	vertebra T7	1	0.864042	0.864042	0.864042	0.864042	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.864042	1	rerun_prediction
+气管	trachea	21	0.862430	0.870978	0.722669	0.911480	CT_TotalSeg	CT_TotalSeg	0.862430	21	rerun_prediction
+vertebra T6	vertebra T6	1	0.860462	0.860462	0.860462	0.860462	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.860462	1	rerun_prediction
 口腔	oral cavity	4	0.860012	0.875709	0.783081	0.905550	CT_HaN-Seg	CT_HaN-Seg	0.860012	4	rerun_prediction
-右臀中肌	right gluteus medius	12	0.718598	0.850395	0.000000	0.958980	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.850402	8	rerun_prediction
-右臀大肌	right gluteus maximus	9	0.671586	0.836057	0.000000	0.958859	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.847568	6	rerun_prediction
-颅骨	skull	17	0.844838	0.898147	0.000000	0.917851	CT_TotalSeg	CT_TotalSeg	0.844838	17	rerun_prediction
-胰腺	pancreas	141	0.714258	0.861708	0.000000	0.953718	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.841478	28	rerun_prediction
-左侧椎旁固有肌	left autochthon	43	0.756342	0.914648	0.000000	0.967410	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.840698	29	rerun_prediction
+vertebra S1	vertebra S1	2	0.859158	0.859158	0.824667	0.893649	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.859158	2	rerun_prediction
+右臀大肌	right gluteus maximus	11	0.633075	0.836057	0.000000	0.958859	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.857852	7	rerun_prediction
+左侧椎旁固有肌	left autochthon	53	0.785964	0.914648	0.000000	0.967410	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.854558	35	rerun_prediction
+vertebra T3	vertebra T3	1	0.852744	0.852744	0.852744	0.852744	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.852744	1	rerun_prediction
+右臀中肌	right gluteus medius	14	0.736921	0.850395	0.000000	0.958980	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.849693	10	rerun_prediction
+颅骨	skull	20	0.845266	0.898412	0.000000	0.917851	CT_TotalSeg	CT_TotalSeg	0.845266	20	rerun_prediction
+胰腺	pancreas	151	0.718710	0.862619	0.000000	0.953718	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.844958	30	rerun_prediction
+vertebra T4	vertebra T4	1	0.842120	0.842120	0.842120	0.842120	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.842120	1	rerun_prediction
+右髋骨	right hip	21	0.635811	0.831445	0.000000	0.959826	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.841457	12	rerun_prediction
+vertebra T1	vertebra T1	7	0.839679	0.826824	0.739762	0.911993	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.839679	7	rerun_prediction
 FLAIR 高信号区	FLAIR hyperintensity	540	0.806141	0.834284	0.136676	0.937944	MR_BraTS-T1c,MR_BraTS-T1n,MR_BraTS-T2f,MR_BraTS-T2w	MR_BraTS-T2f	0.839452	135	rerun_prediction
-食管	esophagus	164	0.781192	0.832425	0.000000	0.930880	CT_AMOS,CT_AbdomenAtlas,CT_HaN-Seg,CT_TCIA-LCTSC,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.839077	28	rerun_prediction
-右髋骨	right hip	17	0.673653	0.831445	0.000000	0.959826	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.819754	10	rerun_prediction
-左臀小肌	left gluteus minimus	8	0.721576	0.813033	0.000000	0.885385	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.814824	6	rerun_prediction
+vertebra T5	vertebra T5	1	0.837720	0.837720	0.837720	0.837720	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.837720	1	rerun_prediction
+骶骨	sacrum	5	0.673890	0.790791	0.364942	0.877385	CT_totalseg-vertebrae,MR_totalseg	CT_totalseg-vertebrae	0.834088	2	rerun_prediction
+食管	esophagus	175	0.782140	0.831503	0.000000	0.930880	CT_AMOS,CT_AbdomenAtlas,CT_HaN-Seg,CT_TCIA-LCTSC,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.833453	30	rerun_prediction
+vertebra T2	vertebra T2	1	0.827639	0.827639	0.827639	0.827639	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.827639	1	rerun_prediction
+上腔静脉	superior vena cava	47	0.825490	0.868564	0.000000	0.907082	CT_TotalSeg	CT_TotalSeg	0.825490	47	rerun_prediction
+vertebra T8	vertebra T8	1	0.822672	0.822672	0.822672	0.822672	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.822672	1	rerun_prediction
+左髂腰肌	left iliopsoas	30	0.748170	0.865070	0.000000	0.942321	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.822312	17	rerun_prediction
+vertebra L1	vertebra L1	2	0.817372	0.817372	0.727045	0.907698	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.817372	2	rerun_prediction
 脑干	brainstem	4	0.814754	0.824441	0.731667	0.878468	CT_HaN-Seg	CT_HaN-Seg	0.814754	4	rerun_prediction
-上腔静脉	superior vena cava	39	0.813140	0.863390	0.000000	0.907082	CT_TotalSeg	CT_TotalSeg	0.813140	39	rerun_prediction
-右髂静脉	right iliac vein	20	0.641587	0.793847	0.000000	0.860099	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.807477	15	rerun_prediction
+右髂静脉	right iliac vein	22	0.621113	0.793847	0.000000	0.860099	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.809056	16	rerun_prediction
 右腮腺	right parotid gland	4	0.804432	0.813487	0.769728	0.821026	CT_HaN-Seg	CT_HaN-Seg	0.804432	4	rerun_prediction
-prostate/uterus	prostate/uterus	27	0.801693	0.873767	0.000000	0.948058	CT_AMOS	CT_AMOS	0.801693	27	rerun_prediction
-甲状腺	thyroid	21	0.792502	0.805918	0.616440	0.876160	CT_HaN-Seg,CT_TotalSeg	CT_TotalSeg	0.800764	17	rerun_prediction
+prostate/uterus	prostate/uterus	29	0.798810	0.873767	0.000000	0.948058	CT_AMOS	CT_AMOS	0.798810	29	rerun_prediction
+左髋骨	left hip	19	0.663830	0.829570	0.000000	0.929385	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.797842	12	rerun_prediction
 右眼球	right eyeball	8	0.793769	0.839346	0.580194	0.911825	CT_HaN-Seg	CT_HaN-Seg	0.793769	8	rerun_prediction
 左腮腺	left parotid gland	4	0.786694	0.804672	0.703235	0.834198	CT_HaN-Seg	CT_HaN-Seg	0.786694	4	rerun_prediction
 前庭神经鞘瘤	vestibular schwannoma	44	0.786341	0.848602	0.000000	0.970231	MR_crossmoda	MR_crossmoda	0.786341	44	rerun_prediction
-左髋骨	left hip	16	0.676490	0.827538	0.000000	0.914190	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.778518	10	rerun_prediction
+甲状腺	thyroid	23	0.781260	0.805918	0.509074	0.876160	CT_HaN-Seg,CT_TotalSeg	CT_TotalSeg	0.786286	19	rerun_prediction
+左头臂静脉	left brachiocephalic vein	41	0.781599	0.843766	0.000000	0.901174	CT_TotalSeg	CT_TotalSeg	0.781599	41	rerun_prediction
+右锁骨	right clavicle	19	0.778408	0.876412	0.000000	0.914439	CT_TotalSeg	CT_TotalSeg	0.778408	19	rerun_prediction
+头臂干	brachiocephalic trunk	41	0.776196	0.814917	0.157051	0.863895	CT_TotalSeg	CT_TotalSeg	0.776196	41	rerun_prediction
+左心耳	left atrial appendage	33	0.774369	0.827571	0.000000	0.889883	CT_TotalSeg	CT_TotalSeg	0.774369	33	rerun_prediction
+vertebra T9	vertebra T9	1	0.774191	0.774191	0.774191	0.774191	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.774191	1	rerun_prediction
+右头臂静脉	right brachiocephalic vein	41	0.773502	0.808511	0.000000	0.890976	CT_TotalSeg	CT_TotalSeg	0.773502	41	rerun_prediction
+左髂静脉	left iliac vein	24	0.608746	0.802011	0.000000	0.880256	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.771436	18	rerun_prediction
+vertebra L5	vertebra L5	2	0.771267	0.771267	0.648200	0.894333	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.771267	2	rerun_prediction
 左眼球	left eyeball	8	0.768668	0.802503	0.568496	0.905333	CT_HaN-Seg	CT_HaN-Seg	0.768668	8	rerun_prediction
-左髂静脉	left iliac vein	22	0.625737	0.802011	0.000000	0.880256	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.767185	17	rerun_prediction
-头臂干	brachiocephalic trunk	33	0.766998	0.812500	0.157051	0.863895	CT_TotalSeg	CT_TotalSeg	0.766998	33	rerun_prediction
-左头臂静脉	left brachiocephalic vein	33	0.766646	0.842724	0.000000	0.901174	CT_TotalSeg	CT_TotalSeg	0.766646	33	rerun_prediction
-左心耳	left atrial appendage	25	0.765495	0.827571	0.000000	0.889883	CT_TotalSeg	CT_TotalSeg	0.765495	25	rerun_prediction
-右头臂静脉	right brachiocephalic vein	33	0.765330	0.806933	0.000000	0.890976	CT_TotalSeg	CT_TotalSeg	0.765330	33	rerun_prediction
+右锁骨下动脉	right subclavian artery	42	0.765695	0.776876	0.344140	0.860917	CT_TotalSeg	CT_TotalSeg	0.765695	42	rerun_prediction
+左锁骨下动脉	left subclavian artery	43	0.763472	0.785812	0.288341	0.858078	CT_TotalSeg	CT_TotalSeg	0.763472	43	rerun_prediction
 左股骨	left femur	10	0.456007	0.420530	0.000000	0.964774	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.760011	6	rerun_prediction
-右锁骨下动脉	right subclavian artery	34	0.759779	0.774415	0.344140	0.860620	CT_TotalSeg	CT_TotalSeg	0.759779	34	rerun_prediction
-椎骨	vertebrae	14	0.759362	0.781540	0.414808	0.908588	MR_totalseg	MR_totalseg	0.759362	14	rerun_prediction
-胆囊	gallbladder	135	0.713263	0.878505	0.000000	0.972312	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AbdomenAtlas	0.759008	87	rerun_prediction
-右锁骨	right clavicle	15	0.754831	0.879901	0.000000	0.914439	CT_TotalSeg	CT_TotalSeg	0.754831	15	rerun_prediction
-左锁骨下动脉	left subclavian artery	35	0.753386	0.776816	0.288341	0.841453	CT_TotalSeg	CT_TotalSeg	0.753386	35	rerun_prediction
-十二指肠	duodenum	59	0.623797	0.743384	0.000000	0.932411	CT_AMOS,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.752910	28	rerun_prediction
+十二指肠	duodenum	68	0.626410	0.717926	0.000000	0.932411	CT_AMOS,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AMOS	0.755704	30	rerun_prediction
+结肠	colon	41	0.638494	0.837249	0.000000	0.932928	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.754387	22	rerun_prediction
+胆囊	gallbladder	144	0.710471	0.878840	0.000000	0.972312	CT_AMOS,CT_AbdomenAtlas,CT_TotalSeg,MR_AMOSMR,MR_totalseg	CT_AbdomenAtlas	0.750383	88	rerun_prediction
+肺静脉	pulmonary vein	40	0.742896	0.830955	0.000000	0.869623	CT_TotalSeg	CT_TotalSeg	0.742896	40	rerun_prediction
 术后切除腔	resection cavity	475	0.719140	0.832722	0.000000	0.973469	MR_BraTS-T1c,MR_BraTS-T1n,MR_BraTS-T2f,MR_BraTS-T2w	MR_BraTS-T1n	0.741762	119	rerun_prediction
-结肠	colon	34	0.602974	0.840587	0.000000	0.932928	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.736903	18	rerun_prediction
-小肠	small bowel	27	0.642007	0.785545	0.000000	0.916206	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.730672	15	rerun_prediction
+椎骨	vertebrae	18	0.741329	0.778706	0.414808	0.908588	MR_totalseg	MR_totalseg	0.741329	18	rerun_prediction
+右肩胛骨	right scapula	20	0.733016	0.901492	0.000000	0.922842	CT_TotalSeg	CT_TotalSeg	0.733016	20	rerun_prediction
 右下颌下腺	right submandibular gland	4	0.726562	0.719908	0.641441	0.824993	CT_HaN-Seg	CT_HaN-Seg	0.726562	4	rerun_prediction
 左下颌下腺	left submandibular gland	4	0.725276	0.756790	0.567359	0.820163	CT_HaN-Seg	CT_HaN-Seg	0.725276	4	rerun_prediction
-左锁骨	left clavicle	17	0.721789	0.890321	0.000000	0.932062	CT_TotalSeg	CT_TotalSeg	0.721789	17	rerun_prediction
-肺静脉	pulmonary vein	32	0.719423	0.829702	0.000000	0.869623	CT_TotalSeg	CT_TotalSeg	0.719423	32	rerun_prediction
-左肩胛骨	left scapula	19	0.717194	0.786183	0.000000	0.862678	CT_TotalSeg	CT_TotalSeg	0.717194	19	rerun_prediction
+左锁骨	left clavicle	22	0.720372	0.891177	0.000000	0.932062	CT_TotalSeg	CT_TotalSeg	0.720372	22	rerun_prediction
+左颈总动脉	left common carotid artery	42	0.717711	0.728902	0.339858	0.815368	CT_TotalSeg	CT_TotalSeg	0.717711	42	rerun_prediction
 强化组织	enhancing tissue	401	0.556200	0.636100	0.000000	0.921864	MR_BraTS-T1c,MR_BraTS-T1n,MR_BraTS-T2f,MR_BraTS-T2w	MR_BraTS-T1c	0.714072	104	rerun_prediction
-左颈总动脉	left common carotid artery	34	0.711979	0.721145	0.339858	0.815368	CT_TotalSeg	CT_TotalSeg	0.711979	34	rerun_prediction
+左肩胛骨	left scapula	24	0.702174	0.795414	0.000000	0.862678	CT_TotalSeg	CT_TotalSeg	0.702174	24	rerun_prediction
+左臀小肌	left gluteus minimus	9	0.641401	0.798708	0.000000	0.885385	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.698420	7	rerun_prediction
 right carotid artery	right carotid artery	4	0.694616	0.687682	0.645304	0.757796	CT_HaN-Seg	CT_HaN-Seg	0.694616	4	rerun_prediction
-右肩胛骨	right scapula	16	0.689715	0.889705	0.000000	0.922842	CT_TotalSeg	CT_TotalSeg	0.689715	16	rerun_prediction
-右髂动脉	right iliac artery	22	0.594343	0.763013	0.000000	0.845455	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.676421	17	rerun_prediction
-左臀大肌	left gluteus maximus	11	0.552148	0.724650	0.000000	0.949167	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.642367	8	rerun_prediction
-右颈总动脉	right common carotid artery	32	0.631593	0.669271	0.000000	0.764213	CT_TotalSeg	CT_TotalSeg	0.631593	32	rerun_prediction
+右髂动脉	right iliac artery	24	0.586080	0.763013	0.000000	0.845455	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.684274	18	rerun_prediction
+左臀大肌	left gluteus maximus	12	0.583561	0.812310	0.000000	0.949167	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.674228	9	rerun_prediction
+小肠	small bowel	32	0.604654	0.754252	0.000000	0.916206	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.672252	18	rerun_prediction
+右肱骨	right humerus	16	0.652505	0.874283	0.000000	0.962518	CT_TotalSeg,MR_totalseg	MR_totalseg	0.656190	6	rerun_prediction
+右颈总动脉	right common carotid artery	40	0.645314	0.704647	0.000000	0.764213	CT_TotalSeg	CT_TotalSeg	0.645314	40	rerun_prediction
+vertebra C7	vertebra C7	1	0.641182	0.641182	0.641182	0.641182	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.641182	1	rerun_prediction
+左肱骨	left humerus	15	0.565691	0.752101	0.000000	0.955851	CT_TotalSeg,MR_totalseg	MR_totalseg	0.640977	5	rerun_prediction
 left carotid artery	left carotid artery	4	0.616181	0.614319	0.456008	0.780078	CT_HaN-Seg	CT_HaN-Seg	0.616181	4	rerun_prediction
 lips	lips	4	0.603419	0.673478	0.374610	0.692111	CT_HaN-Seg	CT_HaN-Seg	0.603419	4	rerun_prediction
-左髂动脉	left iliac artery	27	0.547847	0.757447	0.000000	0.915686	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.587875	21	rerun_prediction
 right lacrimal gland	right lacrimal gland	4	0.585231	0.592051	0.493353	0.663469	CT_HaN-Seg	CT_HaN-Seg	0.585231	4	rerun_prediction
 larynx glottis	larynx glottis	8	0.585023	0.668499	0.170592	0.795608	CT_HaN-Seg	CT_HaN-Seg	0.585023	8	rerun_prediction
-右肱骨	right humerus	11	0.563403	0.872297	0.000000	0.962518	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.581115	8	rerun_prediction
-骶骨	sacrum	3	0.567091	0.484310	0.364942	0.852020	MR_totalseg	MR_totalseg	0.567091	3	rerun_prediction
+左髂动脉	left iliac artery	30	0.520027	0.735969	0.000000	0.915686	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.571926	23	rerun_prediction
 cricopharyngeal inlet	cricopharyngeal inlet	4	0.558698	0.537907	0.460566	0.698413	CT_HaN-Seg	CT_HaN-Seg	0.558698	4	rerun_prediction
-左肱骨	left humerus	10	0.521654	0.749532	0.000000	0.955851	CT_TotalSeg,MR_totalseg	CT_TotalSeg	0.544245	8	rerun_prediction
 left cochlea	left cochlea	26	0.517138	0.581439	0.000000	0.805252	CT_HaN-Seg,MR_crossmoda	MR_crossmoda	0.543896	22	rerun_prediction
 pituitary gland	pituitary gland	4	0.532282	0.492334	0.402010	0.742449	CT_HaN-Seg	CT_HaN-Seg	0.532282	4	rerun_prediction
 right cochlea	right cochlea	26	0.490978	0.629286	0.000000	0.776398	CT_HaN-Seg,MR_crossmoda	MR_crossmoda	0.529920	22	rerun_prediction
+vertebra L2	vertebra L2	3	0.526474	0.758252	0.000000	0.821171	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.526474	3	rerun_prediction
 非强化肿瘤核心	non-enhancing tumor core	239	0.369065	0.369880	0.000000	0.937047	MR_BraTS-T1c,MR_BraTS-T1n,MR_BraTS-T2f,MR_BraTS-T2w	MR_BraTS-T1c	0.525255	70	rerun_prediction
 right optic nerve	right optic nerve	4	0.516915	0.510271	0.422896	0.624222	CT_HaN-Seg	CT_HaN-Seg	0.516915	4	rerun_prediction
-椎间盘	intervertebral disc	14	0.503929	0.615530	0.000000	0.829402	MR_totalseg	MR_totalseg	0.503929	14	rerun_prediction
 buccal mucosa	buccal mucosa	4	0.497543	0.492398	0.357657	0.647718	CT_HaN-Seg	CT_HaN-Seg	0.497543	4	rerun_prediction
+椎间盘	intervertebral disc	18	0.485984	0.561736	0.000000	0.829402	MR_totalseg	MR_totalseg	0.485984	18	rerun_prediction
 left optic nerve	left optic nerve	4	0.463097	0.460750	0.391768	0.539119	CT_HaN-Seg	CT_HaN-Seg	0.463097	4	rerun_prediction
 右心室	right ventricle	60	0.455981	0.379534	0.000000	0.970504	MR_heart-ACDC	MR_heart-ACDC	0.455981	60	rerun_prediction
 left lacrimal gland	left lacrimal gland	4	0.370290	0.471163	0.000000	0.538835	CT_HaN-Seg	CT_HaN-Seg	0.370290	4	rerun_prediction
 optic chiasm	optic chiasm	4	0.290256	0.269177	0.208719	0.413950	CT_HaN-Seg	CT_HaN-Seg	0.290256	4	rerun_prediction
+vertebra L4	vertebra L4	2	0.278083	0.278083	0.104221	0.451946	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.278083	2	rerun_prediction
+vertebra C6	vertebra C6	1	0.251046	0.251046	0.251046	0.251046	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.251046	1	rerun_prediction
 arytenoids	arytenoids	4	0.248131	0.313653	0.046322	0.318896	CT_HaN-Seg	CT_HaN-Seg	0.248131	4	rerun_prediction
+vertebra L3	vertebra L3	3	0.244743	0.117219	0.000000	0.617011	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.244743	3	rerun_prediction
+vertebra C5	vertebra C5	1	0.000000	0.000000	0.000000	0.000000	CT_totalseg-vertebrae	CT_totalseg-vertebrae	0.000000	1	rerun_prediction
