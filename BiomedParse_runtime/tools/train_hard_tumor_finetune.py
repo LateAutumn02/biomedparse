@@ -31,7 +31,7 @@ WORKSPACE = Path(__file__).resolve().parents[2]
 BIO_ROOT = WORKSPACE / "BiomedParse"
 sys.path.insert(0, str(BIO_ROOT))
 
-from src.losses.biomedparse_loss import BiomedParseLoss3DCLSConsistency  # noqa: E402
+from src.losses.biomedparse_loss import BiomedParseLoss3DCLSConsistency, ExistenceMarginLoss  # noqa: E402
 
 
 DEFAULT_HARD = WORKSPACE / "BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_hard_train_manifest.tsv"
@@ -134,6 +134,44 @@ class MixedHardPreserveDataset(Dataset):
         return self.preserve[self.rng.randrange(len(self.preserve))]
 
 
+class WeightedBCEWithLogitsLoss(torch.nn.Module):
+    def __init__(self, pos_weight: float):
+        super().__init__()
+        self.pos_weight = float(pos_weight)
+
+    def forward(self, logits: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+        pos_weight = torch.tensor(self.pos_weight, device=logits.device, dtype=logits.dtype)
+        return F.binary_cross_entropy_with_logits(logits, target, reduction="none", pos_weight=pos_weight)
+
+
+class BCEFocalTverskyLoss(torch.nn.Module):
+    """BCE plus a recall-biased Focal-Tversky term, returned as voxelwise loss.
+
+    BiomedParseLoss3DCLSConsistency expects the segmentation loss to have the
+    same shape as logits. The Tversky term is computed per 3D prompt mask and
+    broadcast back over voxels so the existing loss aggregation remains intact.
+    """
+
+    def __init__(self, coeff: float, alpha: float, beta: float, gamma: float, eps: float = 1e-6):
+        super().__init__()
+        self.coeff = float(coeff)
+        self.alpha = float(alpha)
+        self.beta = float(beta)
+        self.gamma = float(gamma)
+        self.eps = float(eps)
+
+    def forward(self, logits: torch.Tensor, target: torch.Tensor) -> torch.Tensor:
+        bce = F.binary_cross_entropy_with_logits(logits, target, reduction="none")
+        probs = logits.sigmoid()
+        dims = (2, 3, 4)
+        tp = (probs * target).sum(dim=dims)
+        fp = (probs * (1.0 - target)).sum(dim=dims)
+        fn = ((1.0 - probs) * target).sum(dim=dims)
+        tversky = (tp + self.eps) / (tp + self.alpha * fp + self.beta * fn + self.eps)
+        focal_tversky = (1.0 - tversky).clamp_min(0.0).pow(self.gamma)
+        return bce + self.coeff * focal_tversky.view(logits.shape[0], logits.shape[1], 1, 1, 1)
+
+
 def collate_fn(batch):
     item = batch[0]
     return (
@@ -196,6 +234,14 @@ def main():
     parser.add_argument("--adapter-rank", type=int, default=16)
     parser.add_argument("--adapter-scale", type=float, default=0.1)
     parser.add_argument("--train-mode", choices=["adapters", "adapters_mask", "decoder"], default="adapters_mask")
+    parser.add_argument("--seg-loss-mode", choices=["bce", "pos_bce", "bce_focal_tversky"], default="bce")
+    parser.add_argument("--seg-pos-weight", type=float, default=1.0)
+    parser.add_argument("--tversky-coeff", type=float, default=0.4)
+    parser.add_argument("--tversky-alpha", type=float, default=0.3)
+    parser.add_argument("--tversky-beta", type=float, default=0.7)
+    parser.add_argument("--tversky-gamma", type=float, default=0.75)
+    parser.add_argument("--existence-margin-coeff", type=float, default=0.0)
+    parser.add_argument("--existence-margin", type=float, default=1.0)
     parser.add_argument("--amp", choices=["bf16", "fp16", "none"], default="bf16")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--log-every", type=int, default=20)
@@ -240,10 +286,28 @@ def main():
     total, trainable = count_params(model)
     print(json.dumps({"params_total": total, "params_trainable": trainable, "trainable_pct": trainable / total * 100}, ensure_ascii=False), flush=True)
 
+    if args.seg_loss_mode == "bce":
+        seg_loss = torch.nn.BCEWithLogitsLoss(reduction="none")
+    elif args.seg_loss_mode == "pos_bce":
+        seg_loss = WeightedBCEWithLogitsLoss(pos_weight=args.seg_pos_weight)
+    else:
+        seg_loss = BCEFocalTverskyLoss(
+            coeff=args.tversky_coeff,
+            alpha=args.tversky_alpha,
+            beta=args.tversky_beta,
+            gamma=args.tversky_gamma,
+        )
+
+    existence_margin_loss = None
+    if args.existence_margin_coeff > 0:
+        existence_margin_loss = ExistenceMarginLoss(margin=args.existence_margin)
+
     loss_fn = BiomedParseLoss3DCLSConsistency(
-        loss=torch.nn.BCEWithLogitsLoss(reduction="none"),
+        loss=seg_loss,
         cls_coeff=1.0,
         consistency_coeff=0.2,
+        existence_margin_loss=existence_margin_loss,
+        existence_margin_coeff=args.existence_margin_coeff,
     )
     optim = torch.optim.AdamW([p for p in model.parameters() if p.requires_grad], lr=args.lr, weight_decay=args.weight_decay)
     autocast_dtype = {"bf16": torch.bfloat16, "fp16": torch.float16, "none": None}[args.amp]
