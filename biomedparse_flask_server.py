@@ -23,7 +23,7 @@ from hydra.core.global_hydra import GlobalHydra
 from werkzeug.utils import secure_filename
 
 
-WORKSPACE = Path(__file__).resolve().parents[2]
+WORKSPACE = Path(__file__).resolve().parent
 BIO_ROOT = WORKSPACE / "BiomedParse"
 sys.path.insert(0, str(BIO_ROOT))
 

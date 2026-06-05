@@ -18,7 +18,7 @@ if [ "$UNLOAD_AFTER_REQUEST" = "1" ] || [ "$UNLOAD_AFTER_REQUEST" = "true" ]; th
   EXTRA_ARGS+=(--unload-after-request)
 fi
 
-exec "$PY" BiomedParse_runtime/tools/biomedparse_flask_server.py \
+exec "$PY" biomedparse_flask_server.py \
   --host "$HOST" \
   --port "$PORT" \
   --device "$DEVICE" \

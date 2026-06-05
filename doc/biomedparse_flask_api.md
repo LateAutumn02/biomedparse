@@ -9,7 +9,7 @@
 ## 启动
 
 ```bash
-PORT=7860 BiomedParse_runtime/tools/run_biomedparse_flask_server.sh
+PORT=7860 python biomedparse_flask_server.py
 ```
 
 常用环境变量：
