@@ -58,3 +58,17 @@ Medical-SAM3_runtime/__pycache__/
 
 # MedSAM agent runtime: keep ignored for now unless we decide to track its reports later.
 medsam_agent_runtime/
+
+# External datasets: never commit raw medical images, archives, or download logs.
+external_datasets/raw/
+external_datasets/logs/
+!external_datasets/
+!external_datasets/metadata/
+!external_datasets/metadata/**
+
+# Large local tumor-F1 experiment run directories are kept on disk only.
+BiomedParse_runtime/eval_outputs/tumor_f1_research/full_eval_context4/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/full_eval_decoder_hard70/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/full_eval_threshold030_no_nms/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/new_methods_queue_20260605_073112/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/overnight_queue_20260604_230314/

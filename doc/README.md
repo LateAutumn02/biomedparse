@@ -25,6 +25,7 @@
 | 5 | 3D 连续性差和跨切片抖动 | [problem_05_3d_continuity.md](problem_05_3d_continuity.md) |
 | 6 | CT/MRI 融合不是简单拼接，而是文本门控 | [problem_06_text_gated_ct_mri_fusion.md](problem_06_text_gated_ct_mri_fusion.md) |
 | 7 | 验收指标驱动的器官选择和模型组合 | [problem_07_metric_driven_model_routing.md](problem_07_metric_driven_model_routing.md) |
+| 8 | 补充外部数据集如何接入训练 | [problem_08_external_dataset_integration.md](problem_08_external_dataset_integration.md) |
 
 ## 优先级建议
 
@@ -38,10 +39,10 @@
 
 1. 文本门控 CT/MRI 融合，归入问题 3 和问题 6。
 2. 验收指标驱动的模型路由，归入问题 7。
+3. 外部数据集接入和 adapter 微调，归入问题 8。
 
 不建议优先做：
 
 - 没有实验抓手的纯公式 loss。
 - 没有配对数据的强 CT/MRI 像素级融合。
 - 只改 prompt、但不统计 prompt 方差和失败案例的实验。
-
