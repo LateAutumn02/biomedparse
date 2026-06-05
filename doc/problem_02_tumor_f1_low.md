@@ -45,13 +45,20 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/tumor_f1_worst_cases.tsv
 
 结论：昨晚实验中只有 `decoder_hard70` 仍值得保留，但提升不足以作为突破。`context4` 和 `threshold0.3_no_nms` 不能直接作为主线，后续最多只提取其中的局部思想做组合。
 
-新方法队列已启动：
+新方法队列结果：
 
 ```text
 BiomedParse_runtime/eval_outputs/tumor_f1_research/new_methods_queue_20260605_073112
 ```
 
-当前 `pos_bce_w3` 已完成训练，正在做 120 例筛选评估。前 8 例有正有负，尚不能下最终结论。
+| 方法 | 进度 | F1 变化 | DSC_TP 变化 | 判断 |
+|---|---:|---:|---:|---|
+| `pos_bce_w3` | 82/120 成功，38 OOM | `0.1420 -> 0.1553`，`+0.0133` | `+0.0064` | 有弱正向信号，但 OOM 多、退化病例也多，只作为候选，不作为主线 |
+| `focal_tversky` | 120/120 | `0.1308 -> 0.1272`，`-0.0036` | `+0.0212` | F1 下降，放弃 |
+| `focal_tversky_margin` | 120/120 | `0.1308 -> 0.1191`，`-0.0116` | `+0.0099` | F1 明显下降，放弃 |
+| `context4_focal_tversky` | 20/120，已停止 | `0.0864 -> 0.0721`，`-0.0143` | `+0.0425` | 早期趋势不好，继续评估价值低，手动停止 |
+
+结论：这组“召回加权/Focal-Tversky”方法总体没有解决肿瘤多实例 F1。它们更像是在提高部分命中区域的 `DSC_TP`，但没有稳定提升 lesion-level F1，甚至会带来更多实例级退化。后续不再沿这个损失函数方向加码，除非先加入显式实例检测/中心点/objectness 结构。
 
 重要策略更新：
 
