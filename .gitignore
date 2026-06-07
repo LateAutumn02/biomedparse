@@ -72,3 +72,16 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/full_eval_decoder_hard70/
 BiomedParse_runtime/eval_outputs/tumor_f1_research/full_eval_threshold030_no_nms/
 BiomedParse_runtime/eval_outputs/tumor_f1_research/new_methods_queue_20260605_073112/
 BiomedParse_runtime/eval_outputs/tumor_f1_research/overnight_queue_20260604_230314/
+
+# Local experiment outputs and prediction caches. Results are summarized in doc/.
+BiomedParse_runtime/eval_outputs/external_prostate158_adapter*/
+BiomedParse_runtime/eval_outputs/lesion_patch_overnight_*/
+BiomedParse_runtime/eval_outputs/lesion_proposal_ct_lung/
+BiomedParse_runtime/eval_outputs/wmh_flair_25d_*/
+BiomedParse_runtime/eval_outputs/ct_specialist_25d_*/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/wmh_flair_parse*/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/cross_dataset_parse_candidate_fusion/
+BiomedParse_runtime/eval_outputs/tumor_f1_research/conservative_expert_router/
+
+# Locally cloned third-party repositories are references, not project source.
+reference/
