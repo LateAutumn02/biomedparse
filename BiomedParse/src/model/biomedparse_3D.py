@@ -88,7 +88,7 @@ class MaskFormerHead(nn.Module):
         query_emb[non_zero_query_mask] = 0
             
         extra["grounding_tokens"] = query_emb    # [seq_len, batch_size, dim]
-        # extra["grounding_nonzero_mask"] = non_zero_query_mask.t()    # [batch_size, seq_len]
+        extra["grounding_nonzero_mask"] = non_zero_query_mask.t()
         
         extra["class_emb"] = class_emb    # [batch_size, dim]
         extra["logit_scale"] = logit_scale
@@ -150,6 +150,8 @@ class BiomedParseModel(nn.Module):
         convolute_outputs=True,  # for upscaling the output of the model
         out_channels_1=10,  # Parameter for upscaling
         edge_queries=0,    # Number of queries used for edge detection
+        reference_prompt_encoder=None,
+        reference_dense_fusion=None,
     ):
         super().__init__()
         self.backbone = backbone
@@ -164,6 +166,8 @@ class BiomedParseModel(nn.Module):
         self.register_buffer("pixel_mean", torch.tensor(pixel_mean).view(1,3,1,1))
         self.register_buffer("pixel_std",  torch.tensor(pixel_std).view(1,3,1,1))
         self.edge_queries = edge_queries
+        self.reference_prompt_encoder = reference_prompt_encoder
+        self.reference_dense_fusion = reference_dense_fusion
         self.convolute_outputs = convolute_outputs
 
         if self.convolute_outputs:
@@ -232,33 +236,112 @@ class BiomedParseModel(nn.Module):
 
         if image is None:
             raise ValueError("Image is required input")
-        if image.shape[0] > 1:
+        prepacked_25d = inputs.get("prepacked_25d", False)
+        if image.shape[0] > 1 and not prepacked_25d:
             raise ValueError("3D train mode currently supports batch size 1 only.")
 
-        # pack RGB images with neighboring slices
-        if image.shape[1] == 1:
+        # A prepacked sample is [B, 3, H, W] with
+        # [previous, center, next] as channels and predicts the center only.
+        if prepacked_25d:
+            if image.shape[1] != 3:
+                raise ValueError(
+                    "prepacked_25d expects image shape [B, 3, H, W]"
+                )
+        elif image.shape[1] == 1:
             image = image.expand(3, -1, -1, -1)
+            image = image.transpose(0, 1)
         else:
             image1 = torch.cat((image[:, 1:2], image[:, :-1]), dim=1)
             image2 = torch.cat((image[:, 1:], image[:, -2:-1]), dim=1)
             image = torch.cat((image, image1, image2), dim=0)
-        image = image.transpose(0, 1)  # D, 3, H, W
+            image = image.transpose(0, 1)  # D, 3, H, W
 
-        prompt_features = self.sem_seg_head.encode_prompts(text=text, eval=False)
+        prompt_features = inputs.get("prompt_features")
+        if prompt_features is None:
+            prompt_features = self.sem_seg_head.encode_prompts(
+                text=text, eval=inputs.get("prompt_eval", False)
+            )
+        if (
+            self.reference_prompt_encoder is not None
+            and inputs.get("reference_image") is not None
+            and inputs.get("reference_mask") is not None
+        ):
+            fused_tokens, reference_tokens = self.reference_prompt_encoder(
+                prompt_features["grounding_tokens"],
+                inputs["reference_image"],
+                inputs["reference_mask"],
+            )
+            prompt_features["grounding_tokens"] = fused_tokens
+            prompt_features["reference_tokens"] = reference_tokens
         prompt_count = int(prompt_features["num_prompts"][0])
+        if prepacked_25d and not torch.all(
+            prompt_features["num_prompts"] == 1
+        ):
+            raise ValueError(
+                "Batched prepacked_25d currently requires one prompt per sample"
+            )
         prompt_tokens = prompt_features["grounding_tokens"]
         prompt_class_emb = prompt_features["class_emb"]
 
         n_slices = image.shape[0]
+        physical_batch = n_slices if prepacked_25d else slice_batch_size
         start = 0
         while start < n_slices:
-            end = min(start + slice_batch_size, n_slices)
+            end = min(start + physical_batch, n_slices)
             image_batch = (image[start:end].float() - self.pixel_mean.mean()) / self.pixel_std.mean()
 
             image_embedding = self.backbone(image_batch)
+            if (
+                self.reference_dense_fusion is not None
+                and inputs.get("reference_image") is not None
+                and inputs.get("reference_mask") is not None
+            ):
+                reference_image = inputs["reference_image"]
+                reference_mask = inputs["reference_mask"]
+                if reference_image.shape[0] == 1 and end - start > 1:
+                    reference_image = reference_image.expand(
+                        end - start, -1, -1, -1
+                    )
+                    reference_mask = reference_mask.expand(
+                        end - start, -1, -1, -1
+                    )
+                else:
+                    reference_image = reference_image[start:end]
+                    reference_mask = reference_mask[start:end]
+                reference_batch = (
+                    reference_image.float() - self.pixel_mean.mean()
+                ) / self.pixel_std.mean()
+                with torch.no_grad():
+                    reference_embedding = self.backbone(reference_batch)
+                (
+                    fused_res5,
+                    reference_attention,
+                    reference_similarity,
+                ) = self.reference_dense_fusion(
+                    image_embedding["res5"],
+                    reference_embedding["res5"],
+                    reference_mask,
+                )
+                image_embedding = dict(image_embedding)
+                image_embedding["res5"] = fused_res5
+                outputs_reference_attention = reference_attention
+                outputs_reference_similarity = reference_similarity
             batch_prompt_features = dict(prompt_features)
-            batch_prompt_features["grounding_tokens"] = prompt_tokens.repeat(1, end - start, 1)
-            batch_prompt_features["class_emb"] = prompt_class_emb.repeat(end - start, 1)
+            if prepacked_25d:
+                batch_prompt_features["grounding_tokens"] = prompt_tokens[
+                    :, start:end
+                ]
+                batch_prompt_features["class_emb"] = prompt_class_emb[start:end]
+                batch_prompt_features["num_prompts"] = (
+                    prompt_features["num_prompts"][start:end]
+                )
+            else:
+                batch_prompt_features["grounding_tokens"] = (
+                    prompt_tokens.repeat(1, end - start, 1)
+                )
+                batch_prompt_features["class_emb"] = prompt_class_emb.repeat(
+                    end - start, 1
+                )
 
             outputs = self.sem_seg_head.forward(
                 image_features=image_embedding, prompt_features=batch_prompt_features
@@ -289,14 +372,30 @@ class BiomedParseModel(nn.Module):
                 if self.edge_queries > 0:
                     edge_masks = torch.cat((edge_masks, outputs["edge_masks"]), dim=0)
 
-            start += slice_batch_size
+            start = end
 
-        pred_gmasks = pred_gmasks.view(n_slices, prompt_count, pred_gmasks.shape[-2], pred_gmasks.shape[-1])
-        pred_gmasks = pred_gmasks.transpose(0, 1).unsqueeze(0)  # [B, P, D, H, W]
+        if prepacked_25d:
+            pred_gmasks = pred_gmasks.view(
+                n_slices,
+                1,
+                1,
+                pred_gmasks.shape[-2],
+                pred_gmasks.shape[-1],
+            )
+            object_existence = object_existence.view(n_slices, 1, 1)
+        else:
+            pred_gmasks = pred_gmasks.view(
+                n_slices,
+                prompt_count,
+                pred_gmasks.shape[-2],
+                pred_gmasks.shape[-1],
+            )
+            pred_gmasks = pred_gmasks.transpose(0, 1).unsqueeze(0)
+            object_existence = object_existence.view(
+                n_slices, prompt_count
+            ).transpose(0, 1).unsqueeze(0)
 
-        object_existence = object_existence.view(n_slices, prompt_count).transpose(0, 1).unsqueeze(0)  # [B, P, D]
-
-        if self.edge_queries > 0:
+        if self.edge_queries > 0 and not prepacked_25d:
             edge_masks = edge_masks.view(
                 n_slices, prompt_count, edge_masks.shape[-2], edge_masks.shape[-1]
             )
@@ -305,6 +404,9 @@ class BiomedParseModel(nn.Module):
         outputs["pred_gmasks"] = pred_gmasks
         outputs["object_existence"] = object_existence
         outputs["num_prompts"] = prompt_features["num_prompts"]
+        if "outputs_reference_attention" in locals():
+            outputs["reference_attention"] = outputs_reference_attention
+            outputs["reference_similarity"] = outputs_reference_similarity
         if self.edge_queries > 0:
             outputs["edge_masks"] = edge_masks
 
@@ -336,6 +438,18 @@ class BiomedParseModel(nn.Module):
             prompt_features = self.sem_seg_head.encode_prompts(
                 text=text, eval=True
             )
+            if (
+                self.reference_prompt_encoder is not None
+                and inputs.get("reference_image") is not None
+                and inputs.get("reference_mask") is not None
+            ):
+                fused_tokens, reference_tokens = self.reference_prompt_encoder(
+                    prompt_features["grounding_tokens"],
+                    inputs["reference_image"],
+                    inputs["reference_mask"],
+                )
+                prompt_features["grounding_tokens"] = fused_tokens
+                prompt_features["reference_tokens"] = reference_tokens
             
             P = int(prompt_features["num_prompts"][0])
             
@@ -428,6 +542,10 @@ class BiomedParseModel(nn.Module):
         if mode == "train":
             return self.forward_train(inputs, slice_batch_size)
         elif mode == "eval":
+            if inputs.get("prepacked_25d", False):
+                eval_inputs = dict(inputs)
+                eval_inputs["prompt_eval"] = True
+                return self.forward_train(eval_inputs, slice_batch_size)
             return self.forward_eval(inputs, slice_batch_size)
         else:
             raise ValueError(f"Unknown mode {mode}. Use 'train' or 'eval'.")

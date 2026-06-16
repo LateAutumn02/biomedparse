@@ -239,6 +239,18 @@ class BoltzFormerTextDecoder(nn.Module):
 
         text_output = extra["grounding_tokens"]
         text_embed = text_output.detach().clone()
+        text_padding_mask = extra.get("grounding_nonzero_mask")
+        combined_padding_mask = None
+        if text_padding_mask is not None:
+            query_padding_mask = torch.zeros(
+                bs,
+                self.num_queries,
+                dtype=torch.bool,
+                device=text_padding_mask.device,
+            )
+            combined_padding_mask = torch.cat(
+                (query_padding_mask, text_padding_mask), dim=1
+            )
 
         # Pre Self Attention between queries and text tokens
         if self.pre_self_attention:
@@ -248,7 +260,7 @@ class BoltzFormerTextDecoder(nn.Module):
             combined_output, avg_self = self.initial_self_attention_layer(
                 combined_output,
                 tgt_mask=None,
-                tgt_key_padding_mask=None,
+                tgt_key_padding_mask=combined_padding_mask,
                 query_pos=combined_embed,
             )
 
@@ -288,7 +300,7 @@ class BoltzFormerTextDecoder(nn.Module):
             combined_output, avg_self = self.transformer_self_attention_layers[i](
                 combined_output,
                 tgt_mask=None,
-                tgt_key_padding_mask=None,
+                tgt_key_padding_mask=combined_padding_mask,
                 query_pos=combined_embed,
             )
 
@@ -317,7 +329,7 @@ class BoltzFormerTextDecoder(nn.Module):
                 cls_output,
                 combined_output.detach(),
                 memory_mask=None,
-                memory_key_padding_mask=None,  # No masking on padded region
+                memory_key_padding_mask=combined_padding_mask,
                 pos=combined_embed.detach(),
                 query_pos=None,
             )

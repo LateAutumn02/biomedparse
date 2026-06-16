@@ -1,0 +1,6 @@
+_target_: src.model.reference_prompt.ReferencePromptEncoder
+hidden_dim: 512
+encoder_width: 64
+token_grid_size: 4
+nheads: 8
+dropout: 0.0

@@ -1,0 +1,4880 @@
+[
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_4__gallbladder__ref_CT_AMOS_4",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 4,
+      "name": "gallbladder",
+      "mean_survey_dice": 0.7905957692307692,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 4,
+      "reference_name": "Gallbladder",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7603508404857546,
+        "lesion_f1": 0.5333333333333333,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.7449497479162387,
+        "lesion_f1": 0.5666666666666667,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.7327905006666706,
+        "lesion_f1": 0.6333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.01540109256951594,
+        "lesion_f1": 0.033333333333333326,
+        "correct_minus_wrong_dice": 0.012159247249568073,
+        "correct_minus_wrong_f1": -0.06666666666666665
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_5__esophagus__ref_CT_AMOS_5",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 5,
+      "name": "esophagus",
+      "mean_survey_dice": 0.8334529666666666,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 5,
+      "reference_name": "Esophagus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6807434492830369,
+        "lesion_f1": 0.7333333333333333,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.6948101236660694,
+        "lesion_f1": 0.7333333333333333,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.6794186172560364,
+        "lesion_f1": 0.5333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.014066674383032551,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.015391506410033062,
+        "correct_minus_wrong_f1": 0.19999999999999996
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_10__pancreas__ref_CT_AMOS_10",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 10,
+      "name": "pancreas",
+      "mean_survey_dice": 0.8449577999999998,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 10,
+      "reference_name": "Pancreas",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7713890979743256,
+        "lesion_f1": 0.7666666666666666,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.7755821337432105,
+        "lesion_f1": 0.7999999999999999,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.7423592807833432,
+        "lesion_f1": 0.7333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.004193035768884856,
+        "lesion_f1": 0.033333333333333326,
+        "correct_minus_wrong_dice": 0.033222852959867266,
+        "correct_minus_wrong_f1": 0.06666666666666665
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_11__right_kidney__ref_CT_AMOS_11",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 11,
+      "name": "right kidney",
+      "mean_survey_dice": 0.7325659666666667,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 11,
+      "reference_name": "Right adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5675530494020864,
+        "lesion_f1": 0.2,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.5585206199727298,
+        "lesion_f1": 0.2,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.5164245060221202,
+        "lesion_f1": 0.0,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.009032429429356559,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.04209611395060964,
+        "correct_minus_wrong_f1": 0.2
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_12__left_kidney__ref_CT_AMOS_12",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 12,
+      "name": "left kidney",
+      "mean_survey_dice": 0.7389690333333333,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 12,
+      "reference_name": "Left adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5132079622047296,
+        "lesion_f1": 0.1,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.5588706281855272,
+        "lesion_f1": 0.1,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.49212737428026515,
+        "lesion_f1": 0.13333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.0456626659807976,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.06674325390526209,
+        "correct_minus_wrong_f1": -0.033333333333333326
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_13__duodenum__ref_CT_AMOS_13",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 13,
+      "name": "duodenum",
+      "mean_survey_dice": 0.7557039999999998,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0044.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0158.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 13,
+      "reference_name": "Duodenum",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7459319072325646,
+        "lesion_f1": 0.58,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.7428100359131286,
+        "lesion_f1": 0.6571428571428571,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.7103711799377098,
+        "lesion_f1": 0.6799999999999999,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.003121871319436087,
+        "lesion_f1": 0.07714285714285718,
+        "correct_minus_wrong_dice": 0.032438855975418734,
+        "correct_minus_wrong_f1": -0.022857142857142798
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AMOS__label_15__prostate_uterus__ref_CT_AMOS_15",
+      "validation_dataset": "CT_AMOS",
+      "validation_class_id": 15,
+      "name": "prostate/uterus",
+      "mean_survey_dice": 0.8273389642857145,
+      "files": [
+        "CT_AMOS_amos_0018.npz",
+        "CT_AMOS_amos_0021.npz",
+        "CT_AMOS_amos_0033.npz",
+        "CT_AMOS_amos_0043.npz",
+        "CT_AMOS_amos_0048.npz",
+        "CT_AMOS_amos_0072.npz",
+        "CT_AMOS_amos_0079.npz",
+        "CT_AMOS_amos_0088.npz",
+        "CT_AMOS_amos_0124.npz",
+        "CT_AMOS_amos_0127.npz",
+        "CT_AMOS_amos_0129.npz",
+        "CT_AMOS_amos_0135.npz",
+        "CT_AMOS_amos_0137.npz",
+        "CT_AMOS_amos_0152.npz",
+        "CT_AMOS_amos_0214.npz",
+        "CT_AMOS_amos_0230.npz",
+        "CT_AMOS_amos_0249.npz",
+        "CT_AMOS_amos_0287.npz",
+        "CT_AMOS_amos_0301.npz",
+        "CT_AMOS_amos_0310.npz",
+        "CT_AMOS_amos_0313.npz",
+        "CT_AMOS_amos_0364.npz",
+        "CT_AMOS_amos_0374.npz",
+        "CT_AMOS_amos_0385.npz",
+        "CT_AMOS_amos_0390.npz",
+        "CT_AMOS_amos_0395.npz",
+        "CT_AMOS_amos_0398.npz",
+        "CT_AMOS_amos_0405.npz"
+      ],
+      "reference_dataset": "CT_AMOS",
+      "reference_class_id": 15,
+      "reference_name": "Prostate/uterus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AMOS"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7839650721430187,
+        "lesion_f1": 0.7333333333333333,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.7867791574281926,
+        "lesion_f1": 0.7666666666666666,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.7039159856947277,
+        "lesion_f1": 0.4333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.002814085285173906,
+        "lesion_f1": 0.033333333333333326,
+        "correct_minus_wrong_dice": 0.08286317173346491,
+        "correct_minus_wrong_f1": 0.3333333333333333
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AbdomenAtlas__label_10__left_kidney__ref_CT_AbdomenAtlas_10",
+      "validation_dataset": "CT_AbdomenAtlas",
+      "validation_class_id": 10,
+      "name": "left kidney",
+      "mean_survey_dice": 0.7879485588235293,
+      "files": [
+        "CT_AbdomenAtlas_BDMAP_00000006.npz",
+        "CT_AbdomenAtlas_BDMAP_00000454.npz",
+        "CT_AbdomenAtlas_BDMAP_00000491.npz",
+        "CT_AbdomenAtlas_BDMAP_00000514.npz",
+        "CT_AbdomenAtlas_BDMAP_00000524.npz",
+        "CT_AbdomenAtlas_BDMAP_00000564.npz",
+        "CT_AbdomenAtlas_BDMAP_00000597.npz",
+        "CT_AbdomenAtlas_BDMAP_00000805.npz",
+        "CT_AbdomenAtlas_BDMAP_00000915.npz",
+        "CT_AbdomenAtlas_BDMAP_00001226.npz",
+        "CT_AbdomenAtlas_BDMAP_00001245.npz",
+        "CT_AbdomenAtlas_BDMAP_00001351.npz",
+        "CT_AbdomenAtlas_BDMAP_00001410.npz",
+        "CT_AbdomenAtlas_BDMAP_00001544.npz",
+        "CT_AbdomenAtlas_BDMAP_00001616.npz",
+        "CT_AbdomenAtlas_BDMAP_00001768.npz",
+        "CT_AbdomenAtlas_BDMAP_00001855.npz",
+        "CT_AbdomenAtlas_BDMAP_00002174.npz",
+        "CT_AbdomenAtlas_BDMAP_00002227.npz",
+        "CT_AbdomenAtlas_BDMAP_00002285.npz",
+        "CT_AbdomenAtlas_BDMAP_00002656.npz",
+        "CT_AbdomenAtlas_BDMAP_00002737.npz",
+        "CT_AbdomenAtlas_BDMAP_00002767.npz",
+        "CT_AbdomenAtlas_BDMAP_00002806.npz",
+        "CT_AbdomenAtlas_BDMAP_00002816.npz",
+        "CT_AbdomenAtlas_BDMAP_00002869.npz",
+        "CT_AbdomenAtlas_BDMAP_00003003.npz",
+        "CT_AbdomenAtlas_BDMAP_00003222.npz",
+        "CT_AbdomenAtlas_BDMAP_00003241.npz",
+        "CT_AbdomenAtlas_BDMAP_00003297.npz",
+        "CT_AbdomenAtlas_BDMAP_00003464.npz",
+        "CT_AbdomenAtlas_BDMAP_00003558.npz",
+        "CT_AbdomenAtlas_BDMAP_00003650.npz",
+        "CT_AbdomenAtlas_BDMAP_00003722.npz",
+        "CT_AbdomenAtlas_BDMAP_00003872.npz",
+        "CT_AbdomenAtlas_BDMAP_00003896.npz",
+        "CT_AbdomenAtlas_BDMAP_00003921.npz",
+        "CT_AbdomenAtlas_BDMAP_00004026.npz",
+        "CT_AbdomenAtlas_BDMAP_00004506.npz",
+        "CT_AbdomenAtlas_BDMAP_00004599.npz",
+        "CT_AbdomenAtlas_BDMAP_00004625.npz",
+        "CT_AbdomenAtlas_BDMAP_00004662.npz",
+        "CT_AbdomenAtlas_BDMAP_00004909.npz",
+        "CT_AbdomenAtlas_BDMAP_00005187.npz",
+        "CT_AbdomenAtlas_BDMAP_00005206.npz",
+        "CT_AbdomenAtlas_BDMAP_00005243.npz",
+        "CT_AbdomenAtlas_BDMAP_00005281.npz",
+        "CT_AbdomenAtlas_BDMAP_00005542.npz",
+        "CT_AbdomenAtlas_BDMAP_00005770.npz",
+        "CT_AbdomenAtlas_BDMAP_00005858.npz",
+        "CT_AbdomenAtlas_BDMAP_00005993.npz",
+        "CT_AbdomenAtlas_BDMAP_00006066.npz",
+        "CT_AbdomenAtlas_BDMAP_00006191.npz",
+        "CT_AbdomenAtlas_BDMAP_00006548.npz",
+        "CT_AbdomenAtlas_BDMAP_00006778.npz",
+        "CT_AbdomenAtlas_BDMAP_00006857.npz",
+        "CT_AbdomenAtlas_BDMAP_00006911.npz",
+        "CT_AbdomenAtlas_BDMAP_00006987.npz",
+        "CT_AbdomenAtlas_BDMAP_00007114.npz",
+        "CT_AbdomenAtlas_BDMAP_00007336.npz",
+        "CT_AbdomenAtlas_BDMAP_00007413.npz",
+        "CT_AbdomenAtlas_BDMAP_00007571.npz",
+        "CT_AbdomenAtlas_BDMAP_00008004.npz",
+        "CT_AbdomenAtlas_BDMAP_00008042.npz",
+        "CT_AbdomenAtlas_BDMAP_00008337.npz",
+        "CT_AbdomenAtlas_BDMAP_00008515.npz",
+        "CT_AbdomenAtlas_BDMAP_00008520.npz",
+        "CT_AbdomenAtlas_BDMAP_00008819.npz"
+      ],
+      "reference_dataset": "CT_AbdomenAtlas",
+      "reference_class_id": 10,
+      "reference_name": "Left adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AbdomenAtlas"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.709386819985828,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.6980175459486941,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.7022569049573885,
+        "lesion_f1": 0.7333333333333333,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.011369274037133836,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.004239359008694321,
+        "correct_minus_wrong_f1": -0.06666666666666665
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AbdomenAtlas__label_11__right_kidney__ref_CT_AbdomenAtlas_11",
+      "validation_dataset": "CT_AbdomenAtlas",
+      "validation_class_id": 11,
+      "name": "right kidney",
+      "mean_survey_dice": 0.7728247580645161,
+      "files": [
+        "CT_AbdomenAtlas_BDMAP_00000008.npz",
+        "CT_AbdomenAtlas_BDMAP_00000454.npz",
+        "CT_AbdomenAtlas_BDMAP_00000491.npz",
+        "CT_AbdomenAtlas_BDMAP_00000524.npz",
+        "CT_AbdomenAtlas_BDMAP_00000597.npz",
+        "CT_AbdomenAtlas_BDMAP_00000614.npz",
+        "CT_AbdomenAtlas_BDMAP_00000805.npz",
+        "CT_AbdomenAtlas_BDMAP_00000915.npz",
+        "CT_AbdomenAtlas_BDMAP_00001226.npz",
+        "CT_AbdomenAtlas_BDMAP_00001245.npz",
+        "CT_AbdomenAtlas_BDMAP_00001351.npz",
+        "CT_AbdomenAtlas_BDMAP_00001443.npz",
+        "CT_AbdomenAtlas_BDMAP_00001616.npz",
+        "CT_AbdomenAtlas_BDMAP_00001768.npz",
+        "CT_AbdomenAtlas_BDMAP_00002072.npz",
+        "CT_AbdomenAtlas_BDMAP_00002227.npz",
+        "CT_AbdomenAtlas_BDMAP_00002285.npz",
+        "CT_AbdomenAtlas_BDMAP_00002544.npz",
+        "CT_AbdomenAtlas_BDMAP_00002656.npz",
+        "CT_AbdomenAtlas_BDMAP_00002675.npz",
+        "CT_AbdomenAtlas_BDMAP_00002737.npz",
+        "CT_AbdomenAtlas_BDMAP_00002767.npz",
+        "CT_AbdomenAtlas_BDMAP_00002806.npz",
+        "CT_AbdomenAtlas_BDMAP_00002816.npz",
+        "CT_AbdomenAtlas_BDMAP_00002869.npz",
+        "CT_AbdomenAtlas_BDMAP_00003003.npz",
+        "CT_AbdomenAtlas_BDMAP_00003222.npz",
+        "CT_AbdomenAtlas_BDMAP_00003297.npz",
+        "CT_AbdomenAtlas_BDMAP_00003464.npz",
+        "CT_AbdomenAtlas_BDMAP_00003558.npz",
+        "CT_AbdomenAtlas_BDMAP_00003650.npz",
+        "CT_AbdomenAtlas_BDMAP_00003673.npz",
+        "CT_AbdomenAtlas_BDMAP_00003722.npz",
+        "CT_AbdomenAtlas_BDMAP_00003872.npz",
+        "CT_AbdomenAtlas_BDMAP_00003896.npz",
+        "CT_AbdomenAtlas_BDMAP_00003921.npz",
+        "CT_AbdomenAtlas_BDMAP_00004026.npz",
+        "CT_AbdomenAtlas_BDMAP_00004286.npz",
+        "CT_AbdomenAtlas_BDMAP_00004385.npz",
+        "CT_AbdomenAtlas_BDMAP_00004506.npz",
+        "CT_AbdomenAtlas_BDMAP_00004662.npz",
+        "CT_AbdomenAtlas_BDMAP_00004890.npz",
+        "CT_AbdomenAtlas_BDMAP_00004909.npz",
+        "CT_AbdomenAtlas_BDMAP_00005187.npz",
+        "CT_AbdomenAtlas_BDMAP_00005281.npz",
+        "CT_AbdomenAtlas_BDMAP_00005770.npz",
+        "CT_AbdomenAtlas_BDMAP_00005858.npz",
+        "CT_AbdomenAtlas_BDMAP_00005993.npz",
+        "CT_AbdomenAtlas_BDMAP_00006066.npz",
+        "CT_AbdomenAtlas_BDMAP_00006191.npz",
+        "CT_AbdomenAtlas_BDMAP_00006423.npz",
+        "CT_AbdomenAtlas_BDMAP_00006548.npz",
+        "CT_AbdomenAtlas_BDMAP_00006778.npz",
+        "CT_AbdomenAtlas_BDMAP_00006911.npz",
+        "CT_AbdomenAtlas_BDMAP_00006987.npz",
+        "CT_AbdomenAtlas_BDMAP_00007114.npz",
+        "CT_AbdomenAtlas_BDMAP_00007636.npz",
+        "CT_AbdomenAtlas_BDMAP_00008004.npz",
+        "CT_AbdomenAtlas_BDMAP_00008042.npz",
+        "CT_AbdomenAtlas_BDMAP_00008337.npz",
+        "CT_AbdomenAtlas_BDMAP_00008440.npz",
+        "CT_AbdomenAtlas_BDMAP_00008819.npz"
+      ],
+      "reference_dataset": "CT_AbdomenAtlas",
+      "reference_class_id": 11,
+      "reference_name": "Right adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AbdomenAtlas"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6301255907318246,
+        "lesion_f1": 0.1,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.61701317930226,
+        "lesion_f1": 0.1,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.6232807115105317,
+        "lesion_f1": 0.08,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.013112411429564652,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.006267532208271698,
+        "correct_minus_wrong_f1": 0.020000000000000004
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AbdomenAtlas__label_12__urinary_bladder__ref_CT_AbdomenAtlas_12",
+      "validation_dataset": "CT_AbdomenAtlas",
+      "validation_class_id": 12,
+      "name": "urinary bladder",
+      "mean_survey_dice": 0.8449222786885247,
+      "files": [
+        "CT_AbdomenAtlas_BDMAP_00000006.npz",
+        "CT_AbdomenAtlas_BDMAP_00000008.npz",
+        "CT_AbdomenAtlas_BDMAP_00000454.npz",
+        "CT_AbdomenAtlas_BDMAP_00000491.npz",
+        "CT_AbdomenAtlas_BDMAP_00000524.npz",
+        "CT_AbdomenAtlas_BDMAP_00000805.npz",
+        "CT_AbdomenAtlas_BDMAP_00000915.npz",
+        "CT_AbdomenAtlas_BDMAP_00001226.npz",
+        "CT_AbdomenAtlas_BDMAP_00001245.npz",
+        "CT_AbdomenAtlas_BDMAP_00001351.npz",
+        "CT_AbdomenAtlas_BDMAP_00001410.npz",
+        "CT_AbdomenAtlas_BDMAP_00001443.npz",
+        "CT_AbdomenAtlas_BDMAP_00001544.npz",
+        "CT_AbdomenAtlas_BDMAP_00001616.npz",
+        "CT_AbdomenAtlas_BDMAP_00001825.npz",
+        "CT_AbdomenAtlas_BDMAP_00001855.npz",
+        "CT_AbdomenAtlas_BDMAP_00002285.npz",
+        "CT_AbdomenAtlas_BDMAP_00002544.npz",
+        "CT_AbdomenAtlas_BDMAP_00002656.npz",
+        "CT_AbdomenAtlas_BDMAP_00002675.npz",
+        "CT_AbdomenAtlas_BDMAP_00002869.npz",
+        "CT_AbdomenAtlas_BDMAP_00003003.npz",
+        "CT_AbdomenAtlas_BDMAP_00003297.npz",
+        "CT_AbdomenAtlas_BDMAP_00003558.npz",
+        "CT_AbdomenAtlas_BDMAP_00003650.npz",
+        "CT_AbdomenAtlas_BDMAP_00003896.npz",
+        "CT_AbdomenAtlas_BDMAP_00004026.npz",
+        "CT_AbdomenAtlas_BDMAP_00004385.npz",
+        "CT_AbdomenAtlas_BDMAP_00004506.npz",
+        "CT_AbdomenAtlas_BDMAP_00004625.npz",
+        "CT_AbdomenAtlas_BDMAP_00004662.npz",
+        "CT_AbdomenAtlas_BDMAP_00004909.npz",
+        "CT_AbdomenAtlas_BDMAP_00005206.npz",
+        "CT_AbdomenAtlas_BDMAP_00005243.npz",
+        "CT_AbdomenAtlas_BDMAP_00005281.npz",
+        "CT_AbdomenAtlas_BDMAP_00005770.npz",
+        "CT_AbdomenAtlas_BDMAP_00005858.npz",
+        "CT_AbdomenAtlas_BDMAP_00005993.npz",
+        "CT_AbdomenAtlas_BDMAP_00006066.npz",
+        "CT_AbdomenAtlas_BDMAP_00006190.npz",
+        "CT_AbdomenAtlas_BDMAP_00006191.npz",
+        "CT_AbdomenAtlas_BDMAP_00006423.npz",
+        "CT_AbdomenAtlas_BDMAP_00006737.npz",
+        "CT_AbdomenAtlas_BDMAP_00006778.npz",
+        "CT_AbdomenAtlas_BDMAP_00006857.npz",
+        "CT_AbdomenAtlas_BDMAP_00006911.npz",
+        "CT_AbdomenAtlas_BDMAP_00006985.npz",
+        "CT_AbdomenAtlas_BDMAP_00006987.npz",
+        "CT_AbdomenAtlas_BDMAP_00007114.npz",
+        "CT_AbdomenAtlas_BDMAP_00007336.npz",
+        "CT_AbdomenAtlas_BDMAP_00007384.npz",
+        "CT_AbdomenAtlas_BDMAP_00007413.npz",
+        "CT_AbdomenAtlas_BDMAP_00007571.npz",
+        "CT_AbdomenAtlas_BDMAP_00007636.npz",
+        "CT_AbdomenAtlas_BDMAP_00008004.npz",
+        "CT_AbdomenAtlas_BDMAP_00008042.npz",
+        "CT_AbdomenAtlas_BDMAP_00008199.npz",
+        "CT_AbdomenAtlas_BDMAP_00008211.npz",
+        "CT_AbdomenAtlas_BDMAP_00008337.npz",
+        "CT_AbdomenAtlas_BDMAP_00008440.npz",
+        "CT_AbdomenAtlas_BDMAP_00008515.npz"
+      ],
+      "reference_dataset": "CT_AbdomenAtlas",
+      "reference_class_id": 12,
+      "reference_name": "Bladder",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AbdomenAtlas"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8895899951533315,
+        "lesion_f1": 0.7166666666666667,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.89694126651531,
+        "lesion_f1": 0.73,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.8805664774238655,
+        "lesion_f1": 0.7166666666666667,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.007351271361978551,
+        "lesion_f1": 0.013333333333333308,
+        "correct_minus_wrong_dice": 0.01637478909144452,
+        "correct_minus_wrong_f1": 0.013333333333333308
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_AbdomenAtlas__label_13__esophagus__ref_CT_AbdomenAtlas_13",
+      "validation_dataset": "CT_AbdomenAtlas",
+      "validation_class_id": 13,
+      "name": "esophagus",
+      "mean_survey_dice": 0.8088947752808989,
+      "files": [
+        "CT_AbdomenAtlas_BDMAP_00000006.npz",
+        "CT_AbdomenAtlas_BDMAP_00000008.npz",
+        "CT_AbdomenAtlas_BDMAP_00000454.npz",
+        "CT_AbdomenAtlas_BDMAP_00000491.npz",
+        "CT_AbdomenAtlas_BDMAP_00000514.npz",
+        "CT_AbdomenAtlas_BDMAP_00000524.npz",
+        "CT_AbdomenAtlas_BDMAP_00000564.npz",
+        "CT_AbdomenAtlas_BDMAP_00000597.npz",
+        "CT_AbdomenAtlas_BDMAP_00000614.npz",
+        "CT_AbdomenAtlas_BDMAP_00000805.npz",
+        "CT_AbdomenAtlas_BDMAP_00000915.npz",
+        "CT_AbdomenAtlas_BDMAP_00001226.npz",
+        "CT_AbdomenAtlas_BDMAP_00001245.npz",
+        "CT_AbdomenAtlas_BDMAP_00001351.npz",
+        "CT_AbdomenAtlas_BDMAP_00001410.npz",
+        "CT_AbdomenAtlas_BDMAP_00001443.npz",
+        "CT_AbdomenAtlas_BDMAP_00001544.npz",
+        "CT_AbdomenAtlas_BDMAP_00001616.npz",
+        "CT_AbdomenAtlas_BDMAP_00001768.npz",
+        "CT_AbdomenAtlas_BDMAP_00001825.npz",
+        "CT_AbdomenAtlas_BDMAP_00001855.npz",
+        "CT_AbdomenAtlas_BDMAP_00002072.npz",
+        "CT_AbdomenAtlas_BDMAP_00002174.npz",
+        "CT_AbdomenAtlas_BDMAP_00002227.npz",
+        "CT_AbdomenAtlas_BDMAP_00002285.npz",
+        "CT_AbdomenAtlas_BDMAP_00002544.npz",
+        "CT_AbdomenAtlas_BDMAP_00002656.npz",
+        "CT_AbdomenAtlas_BDMAP_00002675.npz",
+        "CT_AbdomenAtlas_BDMAP_00002737.npz",
+        "CT_AbdomenAtlas_BDMAP_00002767.npz",
+        "CT_AbdomenAtlas_BDMAP_00002806.npz",
+        "CT_AbdomenAtlas_BDMAP_00002816.npz",
+        "CT_AbdomenAtlas_BDMAP_00002869.npz",
+        "CT_AbdomenAtlas_BDMAP_00003003.npz",
+        "CT_AbdomenAtlas_BDMAP_00003222.npz",
+        "CT_AbdomenAtlas_BDMAP_00003241.npz",
+        "CT_AbdomenAtlas_BDMAP_00003297.npz",
+        "CT_AbdomenAtlas_BDMAP_00003464.npz",
+        "CT_AbdomenAtlas_BDMAP_00003558.npz",
+        "CT_AbdomenAtlas_BDMAP_00003650.npz",
+        "CT_AbdomenAtlas_BDMAP_00003673.npz",
+        "CT_AbdomenAtlas_BDMAP_00003722.npz",
+        "CT_AbdomenAtlas_BDMAP_00003872.npz",
+        "CT_AbdomenAtlas_BDMAP_00003896.npz",
+        "CT_AbdomenAtlas_BDMAP_00003921.npz",
+        "CT_AbdomenAtlas_BDMAP_00003988.npz",
+        "CT_AbdomenAtlas_BDMAP_00004026.npz",
+        "CT_AbdomenAtlas_BDMAP_00004286.npz",
+        "CT_AbdomenAtlas_BDMAP_00004308.npz",
+        "CT_AbdomenAtlas_BDMAP_00004385.npz",
+        "CT_AbdomenAtlas_BDMAP_00004506.npz",
+        "CT_AbdomenAtlas_BDMAP_00004599.npz",
+        "CT_AbdomenAtlas_BDMAP_00004625.npz",
+        "CT_AbdomenAtlas_BDMAP_00004662.npz",
+        "CT_AbdomenAtlas_BDMAP_00004890.npz",
+        "CT_AbdomenAtlas_BDMAP_00004909.npz",
+        "CT_AbdomenAtlas_BDMAP_00005187.npz",
+        "CT_AbdomenAtlas_BDMAP_00005206.npz",
+        "CT_AbdomenAtlas_BDMAP_00005243.npz",
+        "CT_AbdomenAtlas_BDMAP_00005281.npz",
+        "CT_AbdomenAtlas_BDMAP_00005542.npz",
+        "CT_AbdomenAtlas_BDMAP_00005770.npz",
+        "CT_AbdomenAtlas_BDMAP_00005858.npz",
+        "CT_AbdomenAtlas_BDMAP_00005993.npz",
+        "CT_AbdomenAtlas_BDMAP_00006066.npz",
+        "CT_AbdomenAtlas_BDMAP_00006190.npz",
+        "CT_AbdomenAtlas_BDMAP_00006191.npz",
+        "CT_AbdomenAtlas_BDMAP_00006423.npz",
+        "CT_AbdomenAtlas_BDMAP_00006548.npz",
+        "CT_AbdomenAtlas_BDMAP_00006737.npz",
+        "CT_AbdomenAtlas_BDMAP_00006778.npz",
+        "CT_AbdomenAtlas_BDMAP_00006857.npz",
+        "CT_AbdomenAtlas_BDMAP_00006911.npz",
+        "CT_AbdomenAtlas_BDMAP_00006987.npz",
+        "CT_AbdomenAtlas_BDMAP_00007114.npz",
+        "CT_AbdomenAtlas_BDMAP_00007336.npz",
+        "CT_AbdomenAtlas_BDMAP_00007384.npz",
+        "CT_AbdomenAtlas_BDMAP_00007413.npz",
+        "CT_AbdomenAtlas_BDMAP_00007571.npz",
+        "CT_AbdomenAtlas_BDMAP_00007636.npz",
+        "CT_AbdomenAtlas_BDMAP_00008004.npz",
+        "CT_AbdomenAtlas_BDMAP_00008042.npz",
+        "CT_AbdomenAtlas_BDMAP_00008199.npz",
+        "CT_AbdomenAtlas_BDMAP_00008211.npz",
+        "CT_AbdomenAtlas_BDMAP_00008337.npz",
+        "CT_AbdomenAtlas_BDMAP_00008440.npz",
+        "CT_AbdomenAtlas_BDMAP_00008515.npz",
+        "CT_AbdomenAtlas_BDMAP_00008520.npz",
+        "CT_AbdomenAtlas_BDMAP_00008819.npz"
+      ],
+      "reference_dataset": "CT_AbdomenAtlas",
+      "reference_class_id": 13,
+      "reference_name": "Esophagus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_AbdomenAtlas"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5929411121787537,
+        "lesion_f1": 0.5466666666666666,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.5995742782691922,
+        "lesion_f1": 0.5466666666666666,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.6054429513137286,
+        "lesion_f1": 0.5466666666666666,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.006633166090438514,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.005868673044536421,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_Aorta__label_1__aorta__ref_CT_Aorta_1",
+      "validation_dataset": "CT_Aorta",
+      "validation_class_id": 1,
+      "name": "aorta",
+      "mean_survey_dice": 0.70854,
+      "files": [
+        "CT_Aorta_AortaD10.npz",
+        "CT_Aorta_AortaD6.npz",
+        "CT_Aorta_AortaK12.npz",
+        "CT_Aorta_AortaR5.npz",
+        "CT_Aorta_AortaR9.npz"
+      ],
+      "reference_dataset": "CT_Aorta",
+      "reference_class_id": 1,
+      "reference_name": "Aortic vessel trees",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 0,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_Aorta"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6615999544200173,
+        "lesion_f1": 0.06153846153846154,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.6725053546679493,
+        "lesion_f1": 0.07333333333333333,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.5893307302313853,
+        "lesion_f1": 0.0,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": 0.010905400247931962,
+        "lesion_f1": 0.011794871794871792,
+        "correct_minus_wrong_dice": 0.08317462443656398,
+        "correct_minus_wrong_f1": 0.07333333333333333
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_1__left_carotid_artery__ref_CT_HaN-Seg_1",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 1,
+      "name": "left carotid artery",
+      "mean_survey_dice": 0.6161810000000001,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 1,
+      "reference_name": "Left carotid artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 10,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.3727104790996373,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.3638563092817537,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.3638750862262686,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.008854169817883561,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -1.8776944514853344e-05,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_2__right_carotid_artery__ref_CT_HaN-Seg_2",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 2,
+      "name": "right carotid artery",
+      "mean_survey_dice": 0.69461575,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 2,
+      "reference_name": "Right carotid artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.24011130970202174,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.20484557465982148,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.20484557465982148,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.035265735042200264,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_3__arytenoids__ref_CT_HaN-Seg_3",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 3,
+      "name": "arytenoids",
+      "mean_survey_dice": 0.24813100000000002,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 3,
+      "reference_name": "Arytenoids delineation",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 1.9386375113624427e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 1.9386375113624427e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 1.9386375113624427e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_5__brainstem__ref_CT_HaN-Seg_5",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 5,
+      "name": "brainstem",
+      "mean_survey_dice": 0.81475425,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 5,
+      "reference_name": "Brainstem",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6642387038799276,
+        "lesion_f1": 0.41666666666666663,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.6503094821395231,
+        "lesion_f1": 0.25,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.5427752324846905,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.013929221740404452,
+        "lesion_f1": -0.16666666666666663,
+        "correct_minus_wrong_dice": 0.1075342496548326,
+        "correct_minus_wrong_f1": 0.25
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_6__buccal_mucosa__ref_CT_HaN-Seg_6",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 6,
+      "name": "buccal mucosa",
+      "mean_survey_dice": 0.49754275,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 6,
+      "reference_name": "Buccal mucosa",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.46499126436637017,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.43920619291165136,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.43827704666109474,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.02578507145471881,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0009291462505566228,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_8__left_cochlea__ref_CT_HaN-Seg_8",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 8,
+      "name": "left cochlea",
+      "mean_survey_dice": 0.36996700000000005,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 8,
+      "reference_name": "Left cochlea",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 7.809686669705357e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 7.809686669705357e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 7.809686669705357e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_9__right_cochlea__ref_CT_HaN-Seg_9",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 9,
+      "name": "right cochlea",
+      "mean_survey_dice": 0.27679625,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 9,
+      "reference_name": "Right cochlea",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 8.618706691188594e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 8.618706691188594e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 8.618706691188594e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_10__cricopharyngeal_inlet__ref_CT_HaN-Seg_10",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 10,
+      "name": "cricopharyngeal inlet",
+      "mean_survey_dice": 0.558698,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 10,
+      "reference_name": "Cricopharyngeal inlet",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.3397965534292344,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.29091577888865056,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.2845793733646493,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.04888077454058387,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.006336405524001276,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_11__esophagus__ref_CT_HaN-Seg_11",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 11,
+      "name": "esophagus",
+      "mean_survey_dice": 0.52410175,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 11,
+      "reference_name": "Cervical esophagus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.13409346402952477,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.08455739227716512,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.0796515040130826,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.04953607175235965,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.004905888264082517,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_12__left_eyeball__ref_CT_HaN-Seg_12",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 12,
+      "name": "left eyeball",
+      "mean_survey_dice": 0.64737425,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 12,
+      "reference_name": "Left anterior segment of the eyeball",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.34505199232672296,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.3189787295700984,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.3189787295700984,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.026073262756624582,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_13__right_eyeball__ref_CT_HaN-Seg_13",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 13,
+      "name": "right eyeball",
+      "mean_survey_dice": 0.6901535,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 13,
+      "reference_name": "Right anterior segment of the eyeball",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.4580079014075438,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.38364528552183386,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.38071216587242684,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.07436261588570997,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.002933119649407012,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_16__left_lacrimal_gland__ref_CT_HaN-Seg_16",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 16,
+      "name": "left lacrimal gland",
+      "mean_survey_dice": 0.37029049999999997,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 16,
+      "reference_name": "Left lacrimal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 3.00144674862935e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 3.00144674862935e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 3.00144674862935e-09,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_17__right_lacrimal_gland__ref_CT_HaN-Seg_17",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 17,
+      "name": "right lacrimal gland",
+      "mean_survey_dice": 0.58523075,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 17,
+      "reference_name": "Right lacrimal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.13421472549054517,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.10809184494007945,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.10809184494007945,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.026122880550465716,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_18__left_submandibular_gland__ref_CT_HaN-Seg_18",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 18,
+      "name": "left submandibular gland",
+      "mean_survey_dice": 0.72527575,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 18,
+      "reference_name": "Left submandibular gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6455434573078979,
+        "lesion_f1": 0.75,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.6585839591257954,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.6572658921861706,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.01304050181789751,
+        "lesion_f1": -0.08333333333333337,
+        "correct_minus_wrong_dice": 0.0013180669396247735,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_19__right_submandibular_gland__ref_CT_HaN-Seg_19",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 19,
+      "name": "right submandibular gland",
+      "mean_survey_dice": 0.7265625,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 19,
+      "reference_name": "Right submandibular gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6467721619560434,
+        "lesion_f1": 0.5,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.6519480942331646,
+        "lesion_f1": 0.5,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.6492473476852274,
+        "lesion_f1": 0.5,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.005175932277121209,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0027007465479371717,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_20__thyroid__ref_CT_HaN-Seg_20",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 20,
+      "name": "thyroid",
+      "mean_survey_dice": 0.7573907499999999,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 20,
+      "reference_name": "Thyroid",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.593521004997725,
+        "lesion_f1": 0.25,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.5758368257306412,
+        "lesion_f1": 0.25,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.5758368257306412,
+        "lesion_f1": 0.25,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.017684179267083766,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_21__larynx_glottis__ref_CT_HaN-Seg_21",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 21,
+      "name": "larynx glottis",
+      "mean_survey_dice": 0.45416725,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 21,
+      "reference_name": "Larynx-glottis",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.46508280760206805,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.448387511405659,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.45077417334550907,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.016695296196409026,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0023866619398500433,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_22__larynx_glottis__ref_CT_HaN-Seg_22",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 22,
+      "name": "larynx glottis",
+      "mean_survey_dice": 0.71587925,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 22,
+      "reference_name": "Larynx-supraglottic",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5002631452928203,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.48550151482678916,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.4852651856808473,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.014761630466031184,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.00023632914594184928,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_23__lips__ref_CT_HaN-Seg_23",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 23,
+      "name": "lips",
+      "mean_survey_dice": 0.6034192500000001,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 23,
+      "reference_name": "Lips",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.4527589412804276,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.44161527044023563,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.43941905923970853,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.011143670840191966,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0021962112005270984,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_24__optic_chiasm__ref_CT_HaN-Seg_24",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 24,
+      "name": "optic chiasm",
+      "mean_survey_dice": 0.29025599999999996,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 24,
+      "reference_name": "Optic chiasm",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.13450561810917977,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.06361528934046044,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.06361528934046044,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.07089032876871933,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_25__left_optic_nerve__ref_CT_HaN-Seg_25",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 25,
+      "name": "left optic nerve",
+      "mean_survey_dice": 0.463097,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 25,
+      "reference_name": "Left optic nerve",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.07136084832329041,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.08953651325020986,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.08953651325020986,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.018175664926919452,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_26__right_optic_nerve__ref_CT_HaN-Seg_26",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 26,
+      "name": "right optic nerve",
+      "mean_survey_dice": 0.51691525,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 26,
+      "reference_name": "Right optic nerve",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.0080563962425087,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.0080563962425087,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.0080563962425087,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_27__left_parotid_gland__ref_CT_HaN-Seg_27",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 27,
+      "name": "left parotid gland",
+      "mean_survey_dice": 0.7866942499999999,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 27,
+      "reference_name": "Left parotid gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7327210861883444,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.7472653592414169,
+        "lesion_f1": 0.625,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.7513035316995951,
+        "lesion_f1": 0.625,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.014544273053072487,
+        "lesion_f1": -0.04166666666666663,
+        "correct_minus_wrong_dice": -0.004038172458178169,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_28__right_parotid_gland__ref_CT_HaN-Seg_28",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 28,
+      "name": "right parotid gland",
+      "mean_survey_dice": 0.8044317500000001,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 28,
+      "reference_name": "Right parotid gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7105451317203357,
+        "lesion_f1": 0.8333333333333333,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.7153875424189168,
+        "lesion_f1": 0.9166666666666666,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.7155012259785704,
+        "lesion_f1": 0.9166666666666666,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": 0.0048424106985810456,
+        "lesion_f1": 0.08333333333333337,
+        "correct_minus_wrong_dice": -0.0001136835596535768,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_29__pituitary_gland__ref_CT_HaN-Seg_29",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 29,
+      "name": "pituitary gland",
+      "mean_survey_dice": 0.53228175,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 29,
+      "reference_name": "Pituitary gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.2480078824176975,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.19552278430767855,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.19552278430767855,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.052485098110018946,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_HaN-Seg__label_30__spinal_cord__ref_CT_HaN-Seg_30",
+      "validation_dataset": "CT_HaN-Seg",
+      "validation_class_id": 30,
+      "name": "spinal cord",
+      "mean_survey_dice": 0.7604917499999999,
+      "files": [
+        "CT_HaN-Seg_case_10.npz",
+        "CT_HaN-Seg_case_14.npz",
+        "CT_HaN-Seg_case_27.npz",
+        "CT_HaN-Seg_case_37.npz"
+      ],
+      "reference_dataset": "CT_HaN-Seg",
+      "reference_class_id": 30,
+      "reference_name": "Spinal cord",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_HaN-Seg"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5471368159057796,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "correct_reference": {
+        "dice": 0.5319932158165677,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "wrong_reference": {
+        "dice": 0.53044393554763,
+        "lesion_f1": 0.0,
+        "cases": 4
+      },
+      "reference_gain": {
+        "dice": -0.015143600089211895,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0015492802689376362,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TCIA-LCTSC__label_1__esophagus__ref_CT_ThoracicOrgans-TCIA-LCTSC_1",
+      "validation_dataset": "CT_TCIA-LCTSC",
+      "validation_class_id": 1,
+      "name": "esophagus",
+      "mean_survey_dice": 0.7414866666666667,
+      "files": [
+        "CT_TCIA-LCTSC_LCTSC-Test-S2-103.npz",
+        "CT_TCIA-LCTSC_LCTSC-Test-S3-204.npz",
+        "CT_TCIA-LCTSC_LCTSC-Train-S1-002.npz",
+        "CT_TCIA-LCTSC_LCTSC-Train-S1-004.npz",
+        "CT_TCIA-LCTSC_LCTSC-Train-S2-005.npz",
+        "CT_TCIA-LCTSC_LCTSC-Train-S3-007.npz"
+      ],
+      "reference_dataset": "CT_ThoracicOrgans-TCIA-LCTSC",
+      "reference_class_id": 1,
+      "reference_name": "Esophagus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 2,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_ThoracicOrgans-TCIA-LCTSC"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.582421741804275,
+        "lesion_f1": 0.0,
+        "cases": 5
+      },
+      "correct_reference": {
+        "dice": 0.5706950163818447,
+        "lesion_f1": 0.0,
+        "cases": 5
+      },
+      "wrong_reference": {
+        "dice": 0.4683986770028704,
+        "lesion_f1": 0.0,
+        "cases": 5
+      },
+      "reference_gain": {
+        "dice": -0.01172672542243025,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.10229633937897431,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_1__heart__ref_CT_TotalSeg_cardiac_1",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 1,
+      "name": "heart",
+      "mean_survey_dice": 0.8436914255319148,
+      "files": [
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0249.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0290.npz",
+        "CT_TotalSeg_cardiac_s0356.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0445.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0655.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0671.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0782.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0943.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s0989.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 1,
+      "reference_name": "Heart",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 2,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7221995423578536,
+        "lesion_f1": 0.42857142857142855,
+        "cases": 3
+      },
+      "correct_reference": {
+        "dice": 0.7261099408164711,
+        "lesion_f1": 0.42857142857142855,
+        "cases": 3
+      },
+      "wrong_reference": {
+        "dice": 0.7226263852057002,
+        "lesion_f1": 0.5,
+        "cases": 3
+      },
+      "reference_gain": {
+        "dice": 0.0039103984586175144,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.00348355561077085,
+        "correct_minus_wrong_f1": -0.07142857142857145
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_3__pulmonary_vein__ref_CT_TotalSeg_cardiac_3",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 3,
+      "name": "pulmonary vein",
+      "mean_survey_dice": 0.7819952894736845,
+      "files": [
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0290.npz",
+        "CT_TotalSeg_cardiac_s0356.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0445.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0655.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0671.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0782.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s0989.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 3,
+      "reference_name": "Pulmonary vein",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.39307060417773493,
+        "lesion_f1": 0.375,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.39512025113189336,
+        "lesion_f1": 0.375,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.3935630263253545,
+        "lesion_f1": 0.2857142857142857,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.002049646954158435,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0015572248065388594,
+        "correct_minus_wrong_f1": 0.0892857142857143
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_4__brachiocephalic_trunk__ref_CT_TotalSeg_cardiac_4",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 4,
+      "name": "brachiocephalic trunk",
+      "mean_survey_dice": 0.7761957804878047,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0140.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1218.npz",
+        "CT_TotalSeg_cardiac_s1222.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 4,
+      "reference_name": "Brachiocephalic trunk",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.691783554782412,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.6718127322922431,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.7016974241748617,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": -0.019970822490168905,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.029884691882618553,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_4__gallbladder__ref_CT_TotalSeg_organs_4",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 4,
+      "name": "gallbladder",
+      "mean_survey_dice": 0.706978,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1048.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 4,
+      "reference_name": "Gallbladder",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8103494265390305,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7737613751549847,
+        "lesion_f1": 0.4,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7622326039141588,
+        "lesion_f1": 0.3333333333333333,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.03658805138404586,
+        "lesion_f1": -0.09999999999999998,
+        "correct_minus_wrong_dice": 0.011528771240825852,
+        "correct_minus_wrong_f1": 0.06666666666666671
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_5__whole_body_ct_showing_right_subclavian_arterial_structures__ref_CT_TotalSeg_cardiac_5",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 5,
+      "name": "Whole body CT showing right subclavian arterial structures",
+      "mean_survey_dice": 0.7799169999999999,
+      "files": [
+        "CT_TotalSeg_cardiac_s0140.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1155.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 5,
+      "reference_name": "Right subclavian artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5815008727464221,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5747886807883908,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5747886807883908,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.006712191958031299,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_5__right_subclavian_artery__ref_CT_TotalSeg_cardiac_5",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 5,
+      "name": "right subclavian artery",
+      "mean_survey_dice": 0.7633246111111112,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1218.npz",
+        "CT_TotalSeg_cardiac_s1222.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1335.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 5,
+      "reference_name": "Right subclavian artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6884057971484895,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6768648478667616,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.6761101385204346,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.011540949281727886,
+        "lesion_f1": 0.33333333333333337,
+        "correct_minus_wrong_dice": 0.0007547093463270427,
+        "correct_minus_wrong_f1": 0.33333333333333337
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_6__whole_body_ct_showing_left_subclavian_arterial_structures__ref_CT_TotalSeg_cardiac_6",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 6,
+      "name": "Whole body CT showing left subclavian arterial structures",
+      "mean_survey_dice": 0.789063,
+      "files": [
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s1222.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 6,
+      "reference_name": "Left subclavian artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5597433842395767,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5576658410245897,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5580627409031198,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0020775432149869877,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0003968998785300881,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_6__left_subclavian_artery__ref_CT_TotalSeg_cardiac_6",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 6,
+      "name": "left subclavian artery",
+      "mean_survey_dice": 0.761552475,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0140.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1218.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1335.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 6,
+      "reference_name": "Left subclavian artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6499369772373167,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6330697510169869,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.6262505955661922,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.016867226220329767,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0068191554507947005,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_6__stomach__ref_CT_TotalSeg_organs_6",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 6,
+      "name": "stomach",
+      "mean_survey_dice": 0.847602882352941,
+      "files": [
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 6,
+      "reference_name": "Stomach",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8748272833911113,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.8798010910312849,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8836817283208022,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.004973807640173633,
+        "lesion_f1": 0.5,
+        "correct_minus_wrong_dice": -0.0038806372895172636,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_7__whole_body_ct_showing_right_common_carotid_arterial_structures__ref_CT_TotalSeg_cardiac_7",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 7,
+      "name": "Whole body CT showing right common carotid arterial structures",
+      "mean_survey_dice": 0.6457968000000001,
+      "files": [
+        "CT_TotalSeg_cardiac_s0140.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1231.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 7,
+      "reference_name": "Right common carotid artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.4500228208808659,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.4467386206256506,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.44832468171386286,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0032842002552153082,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0015860610882122428,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_7__pancreas__ref_CT_TotalSeg_organs_7",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 7,
+      "name": "pancreas",
+      "mean_survey_dice": 0.7297634285714286,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1048.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 7,
+      "reference_name": "Pancreas",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.783156429448994,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7836398838409749,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8085614950091061,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.000483454391980942,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.024921611168131186,
+        "correct_minus_wrong_f1": -0.16666666666666663
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_7__right_common_carotid_artery__ref_CT_TotalSeg_cardiac_7",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 7,
+      "name": "right common carotid artery",
+      "mean_survey_dice": 0.6642227352941177,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1218.npz",
+        "CT_TotalSeg_cardiac_s1222.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1335.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 7,
+      "reference_name": "Right common carotid artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.47458840391031204,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5012028871286276,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5012028871286276,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.026614483218315554,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_8__right_femur_in_whole_body_ct__ref_CT_TotalSeg_muscles_8",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 8,
+      "name": "Right femur in whole body CT",
+      "mean_survey_dice": 0.817646,
+      "files": [
+        "CT_TotalSeg_muscles_s1050.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 8,
+      "reference_name": "Right femur",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.4929225347950991,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5121553779638863,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5436127397424748,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.019232843168787206,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.03145736177858849,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_8__left_common_carotid_artery__ref_CT_TotalSeg_cardiac_8",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 8,
+      "name": "left common carotid artery",
+      "mean_survey_dice": 0.7200420000000001,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0140.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1218.npz",
+        "CT_TotalSeg_cardiac_s1222.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1335.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 8,
+      "reference_name": "Left common carotid artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5308057172482343,
+        "lesion_f1": 0.0,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.5220427667089014,
+        "lesion_f1": 0.0,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.5203299696803348,
+        "lesion_f1": 0.0,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": -0.008762950539332959,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0017127970285665262,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_8__right_kidney__ref_CT_TotalSeg_organs_8",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 8,
+      "name": "right kidney",
+      "mean_survey_dice": 0.661185625,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 8,
+      "reference_name": "Right adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.40331076041887826,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.4028985511573199,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.41152922384985646,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0004122092615583828,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.00863067269253659,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_9__left_brachiocephalic_vein__ref_CT_TotalSeg_cardiac_9",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 9,
+      "name": "left brachiocephalic vein",
+      "mean_survey_dice": 0.8426454411764706,
+      "files": [
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 9,
+      "reference_name": "Left brachiocephalic vein",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7688089493563491,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7639221045707867,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.767513384238807,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.00488684478556245,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0035912796680203085,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_9__left_kidney__ref_CT_TotalSeg_organs_9",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 9,
+      "name": "left kidney",
+      "mean_survey_dice": 0.7335989090909091,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 9,
+      "reference_name": "Left adrenal gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6431403649313481,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6368442457759886,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.616617461148622,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0062961191553594364,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0202267846273666,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_10__whole_body_ct_showing_right_brachiocephalic_venous_structures__ref_CT_TotalSeg_cardiac_10",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 10,
+      "name": "Whole body CT showing right brachiocephalic venous structures",
+      "mean_survey_dice": 0.7328452,
+      "files": [
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s1157.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 10,
+      "reference_name": "Right brachiocephalic vein",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.3114558476661958,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.34641744589008255,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.3253822634095521,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.03496159822388678,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.021035182480530434,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_10__right_brachiocephalic_vein__ref_CT_TotalSeg_cardiac_10",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 10,
+      "name": "right brachiocephalic vein",
+      "mean_survey_dice": 0.8009375588235292,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1185.npz",
+        "CT_TotalSeg_cardiac_s1222.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 10,
+      "reference_name": "Right brachiocephalic vein",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6890871654617214,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6992494327632659,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.6864241349269876,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.010162267301544459,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.012825297836278282,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_11__left_atrial_appendage__ref_CT_TotalSeg_cardiac_11",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 11,
+      "name": "left atrial appendage",
+      "mean_survey_dice": 0.7985679687499999,
+      "files": [
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0356.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0655.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0671.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0782.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1278.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 11,
+      "reference_name": "Left atrial appendage",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5712885841324624,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5878447396353819,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5584059776940459,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.016556155502919445,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.02943876194133599,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_11__left_lung__ref_CT_TotalSeg_organs_11",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 11,
+      "name": "left lung",
+      "mean_survey_dice": 0.8441488181818181,
+      "files": [
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0254.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0504.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s0849.npz",
+        "CT_TotalSeg_organs_s0960.npz",
+        "CT_TotalSeg_organs_s1043.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1378.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 11,
+      "reference_name": "Lung lower lobe left",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.9163730510449679,
+        "lesion_f1": 0.4,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.9016499337047755,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.9087778061139699,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.014723117340192382,
+        "lesion_f1": 0.09999999999999998,
+        "correct_minus_wrong_dice": -0.007127872409194325,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_11__spinal_cord__ref_CT_TotalSeg_muscles_11",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 11,
+      "name": "spinal cord",
+      "mean_survey_dice": 0.8428274999999998,
+      "files": [
+        "CT_TotalSeg_muscles_s0039.npz",
+        "CT_TotalSeg_muscles_s0079.npz",
+        "CT_TotalSeg_muscles_s0081.npz",
+        "CT_TotalSeg_muscles_s0083.npz",
+        "CT_TotalSeg_muscles_s0129.npz",
+        "CT_TotalSeg_muscles_s0140.npz",
+        "CT_TotalSeg_muscles_s0226.npz",
+        "CT_TotalSeg_muscles_s0232.npz",
+        "CT_TotalSeg_muscles_s0245.npz",
+        "CT_TotalSeg_muscles_s0313.npz",
+        "CT_TotalSeg_muscles_s0336.npz",
+        "CT_TotalSeg_muscles_s0388.npz",
+        "CT_TotalSeg_muscles_s0411.npz",
+        "CT_TotalSeg_muscles_s0501.npz",
+        "CT_TotalSeg_muscles_s0566.npz",
+        "CT_TotalSeg_muscles_s0608.npz",
+        "CT_TotalSeg_muscles_s0627.npz",
+        "CT_TotalSeg_muscles_s0640.npz",
+        "CT_TotalSeg_muscles_s0645.npz",
+        "CT_TotalSeg_muscles_s0665.npz",
+        "CT_TotalSeg_muscles_s0693.npz",
+        "CT_TotalSeg_muscles_s0738.npz",
+        "CT_TotalSeg_muscles_s0748.npz",
+        "CT_TotalSeg_muscles_s0846.npz",
+        "CT_TotalSeg_muscles_s0867.npz",
+        "CT_TotalSeg_muscles_s0868.npz",
+        "CT_TotalSeg_muscles_s0898.npz",
+        "CT_TotalSeg_muscles_s0935.npz",
+        "CT_TotalSeg_muscles_s0958.npz",
+        "CT_TotalSeg_muscles_s1004.npz",
+        "CT_TotalSeg_muscles_s1050.npz",
+        "CT_TotalSeg_muscles_s1056.npz",
+        "CT_TotalSeg_muscles_s1115.npz",
+        "CT_TotalSeg_muscles_s1195.npz",
+        "CT_TotalSeg_muscles_s1197.npz",
+        "CT_TotalSeg_muscles_s1258.npz",
+        "CT_TotalSeg_muscles_s1260.npz",
+        "CT_TotalSeg_muscles_s1271.npz",
+        "CT_TotalSeg_muscles_s1300.npz",
+        "CT_TotalSeg_muscles_s1315.npz",
+        "CT_TotalSeg_muscles_s1426.npz",
+        "CT_TotalSeg_muscles_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 11,
+      "reference_name": "Spinal cord",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.77395894430804,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7678821879654182,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7668308703064941,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.006076756342621836,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.001051317658924078,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_12__superior_vena_cava__ref_CT_TotalSeg_cardiac_12",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 12,
+      "name": "superior vena cava",
+      "mean_survey_dice": 0.8434358260869564,
+      "files": [
+        "CT_TotalSeg_cardiac_s0036.npz",
+        "CT_TotalSeg_cardiac_s0061.npz",
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0263.npz",
+        "CT_TotalSeg_cardiac_s0289.npz",
+        "CT_TotalSeg_cardiac_s0356.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0552.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0627.npz",
+        "CT_TotalSeg_cardiac_s0655.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0671.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0782.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0925.npz",
+        "CT_TotalSeg_cardiac_s0949.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s1036.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1043.npz",
+        "CT_TotalSeg_cardiac_s1075.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1231.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1274.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 12,
+      "reference_name": "Superior vena cava",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6600039177945665,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.6683705053269482,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.6622736988875922,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.00836658753238173,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.006096806439355951,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_13__inferior_vena_cava__ref_CT_TotalSeg_cardiac_13",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 13,
+      "name": "inferior vena cava",
+      "mean_survey_dice": 0.7976935384615385,
+      "files": [
+        "CT_TotalSeg_cardiac_s0074.npz",
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0129.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0216.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0249.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0290.npz",
+        "CT_TotalSeg_cardiac_s0301.npz",
+        "CT_TotalSeg_cardiac_s0356.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0445.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0506.npz",
+        "CT_TotalSeg_cardiac_s0528.npz",
+        "CT_TotalSeg_cardiac_s0573.npz",
+        "CT_TotalSeg_cardiac_s0595.npz",
+        "CT_TotalSeg_cardiac_s0655.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0671.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0782.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0862.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s0989.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1137.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1254.npz",
+        "CT_TotalSeg_cardiac_s1258.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1286.npz",
+        "CT_TotalSeg_cardiac_s1342.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 13,
+      "reference_name": "Inferior vena cava",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6700199986811715,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.676927675196303,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.6749900265672204,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.006907676515131578,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0019376486290826334,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_13__right_lung__ref_CT_TotalSeg_organs_13",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 13,
+      "name": "right lung",
+      "mean_survey_dice": 0.8170709333333332,
+      "files": [
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0504.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 13,
+      "reference_name": "Lung middle lobe right",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8599151199742248,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.8526449082974336,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8581556073787733,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.007270211676791205,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0055106990813397205,
+        "correct_minus_wrong_f1": -0.33333333333333337
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_14__right_lung__ref_CT_TotalSeg_organs_14",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 14,
+      "name": "right lung",
+      "mean_survey_dice": 0.8268428260869564,
+      "files": [
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0254.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0504.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s0849.npz",
+        "CT_TotalSeg_organs_s0960.npz",
+        "CT_TotalSeg_organs_s1043.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1378.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 14,
+      "reference_name": "Lung lower lobe right",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.9052580720730067,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.9077788296654073,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.9072407516787232,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.0025207575924006687,
+        "lesion_f1": -0.5,
+        "correct_minus_wrong_dice": 0.000538077986684149,
+        "correct_minus_wrong_f1": -0.5
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_14__spleen__ref_CT_TotalSeg_cardiac_14",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 14,
+      "name": "spleen",
+      "mean_survey_dice": 0.6011446250000001,
+      "files": [
+        "CT_TotalSeg_cardiac_s0085.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0223.npz",
+        "CT_TotalSeg_cardiac_s0230.npz",
+        "CT_TotalSeg_cardiac_s0249.npz",
+        "CT_TotalSeg_cardiac_s0290.npz",
+        "CT_TotalSeg_cardiac_s0363.npz",
+        "CT_TotalSeg_cardiac_s0365.npz",
+        "CT_TotalSeg_cardiac_s0377.npz",
+        "CT_TotalSeg_cardiac_s0386.npz",
+        "CT_TotalSeg_cardiac_s0407.npz",
+        "CT_TotalSeg_cardiac_s0445.npz",
+        "CT_TotalSeg_cardiac_s0457.npz",
+        "CT_TotalSeg_cardiac_s0485.npz",
+        "CT_TotalSeg_cardiac_s0486.npz",
+        "CT_TotalSeg_cardiac_s0487.npz",
+        "CT_TotalSeg_cardiac_s0659.npz",
+        "CT_TotalSeg_cardiac_s0753.npz",
+        "CT_TotalSeg_cardiac_s0844.npz",
+        "CT_TotalSeg_cardiac_s0976.npz",
+        "CT_TotalSeg_cardiac_s0989.npz",
+        "CT_TotalSeg_cardiac_s1039.npz",
+        "CT_TotalSeg_cardiac_s1132.npz",
+        "CT_TotalSeg_cardiac_s1155.npz",
+        "CT_TotalSeg_cardiac_s1157.npz",
+        "CT_TotalSeg_cardiac_s1162.npz",
+        "CT_TotalSeg_cardiac_s1225.npz",
+        "CT_TotalSeg_cardiac_s1278.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 14,
+      "reference_name": "Portal vein and splenic vein",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6519844139281269,
+        "lesion_f1": 0.3333333333333333,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.6558937721407618,
+        "lesion_f1": 0.3333333333333333,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.6539744972810695,
+        "lesion_f1": 0.25,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.003909358212634939,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.0019192748596923437,
+        "correct_minus_wrong_f1": 0.08333333333333331
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_15__esophagus__ref_CT_TotalSeg_organs_15",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 15,
+      "name": "esophagus",
+      "mean_survey_dice": 0.8193815357142855,
+      "files": [
+        "CT_TotalSeg_organs_s0025.npz",
+        "CT_TotalSeg_organs_s0056.npz",
+        "CT_TotalSeg_organs_s0140.npz",
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0217.npz",
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0254.npz",
+        "CT_TotalSeg_organs_s0259.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0312.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0504.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s0849.npz",
+        "CT_TotalSeg_organs_s0851.npz",
+        "CT_TotalSeg_organs_s0960.npz",
+        "CT_TotalSeg_organs_s1043.npz",
+        "CT_TotalSeg_organs_s1122.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1275.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 15,
+      "reference_name": "Esophagus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7344703272415949,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7327856714828197,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7232033446362285,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0016846557587751887,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.009582326846591216,
+        "correct_minus_wrong_f1": -0.5
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_15__left_iliac_artery__ref_CT_TotalSeg_cardiac_15",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 15,
+      "name": "left iliac artery",
+      "mean_survey_dice": 0.6923316842105263,
+      "files": [
+        "CT_TotalSeg_cardiac_s0074.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0129.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0216.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0301.npz",
+        "CT_TotalSeg_cardiac_s0506.npz",
+        "CT_TotalSeg_cardiac_s0573.npz",
+        "CT_TotalSeg_cardiac_s0862.npz",
+        "CT_TotalSeg_cardiac_s0943.npz",
+        "CT_TotalSeg_cardiac_s1104.npz",
+        "CT_TotalSeg_cardiac_s1137.npz",
+        "CT_TotalSeg_cardiac_s1303.npz",
+        "CT_TotalSeg_cardiac_s1342.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 15,
+      "reference_name": "Left iliac artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.593528019263198,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6028257459946422,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5857385402497974,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.009297726731444245,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.01708720574484479,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_15__right_gluteus_medius__ref_CT_TotalSeg_muscles_15",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 15,
+      "name": "right gluteus medius",
+      "mean_survey_dice": 0.8496927000000001,
+      "files": [
+        "CT_TotalSeg_muscles_s0229.npz",
+        "CT_TotalSeg_muscles_s0232.npz",
+        "CT_TotalSeg_muscles_s0313.npz",
+        "CT_TotalSeg_muscles_s0566.npz",
+        "CT_TotalSeg_muscles_s0640.npz",
+        "CT_TotalSeg_muscles_s0693.npz",
+        "CT_TotalSeg_muscles_s1000.npz",
+        "CT_TotalSeg_muscles_s1050.npz",
+        "CT_TotalSeg_muscles_s1315.npz",
+        "CT_TotalSeg_muscles_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 15,
+      "reference_name": "Right gluteus medius",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.878319587251335,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.8782394279388702,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8820700936910466,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -8.015931246474484e-05,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0038306657521763876,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_16__left_gluteus_minimus__ref_CT_TotalSeg_muscles_16",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 16,
+      "name": "left gluteus minimus",
+      "mean_survey_dice": 0.8148235,
+      "files": [
+        "CT_TotalSeg_muscles_s0229.npz",
+        "CT_TotalSeg_muscles_s0232.npz",
+        "CT_TotalSeg_muscles_s0566.npz",
+        "CT_TotalSeg_muscles_s0640.npz",
+        "CT_TotalSeg_muscles_s1000.npz",
+        "CT_TotalSeg_muscles_s1050.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 16,
+      "reference_name": "Left gluteus minimus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.667465623838308,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6751498837834853,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.6738788831334535,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.007684259945177296,
+        "lesion_f1": -0.16666666666666663,
+        "correct_minus_wrong_dice": 0.0012710006500318283,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_16__right_iliac_artery__ref_CT_TotalSeg_cardiac_16",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 16,
+      "name": "right iliac artery",
+      "mean_survey_dice": 0.6842741666666666,
+      "files": [
+        "CT_TotalSeg_cardiac_s0074.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0106.npz",
+        "CT_TotalSeg_cardiac_s0129.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0216.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0301.npz",
+        "CT_TotalSeg_cardiac_s0506.npz",
+        "CT_TotalSeg_cardiac_s0573.npz",
+        "CT_TotalSeg_cardiac_s0862.npz",
+        "CT_TotalSeg_cardiac_s0943.npz",
+        "CT_TotalSeg_cardiac_s1104.npz",
+        "CT_TotalSeg_cardiac_s1137.npz",
+        "CT_TotalSeg_cardiac_s1342.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 16,
+      "reference_name": "Right iliac artery",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6683870969881374,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6507936510246073,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.6282578877721139,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.017593445963530074,
+        "lesion_f1": -1.0,
+        "correct_minus_wrong_dice": 0.0225357632524934,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_17__left_iliac_vein__ref_CT_TotalSeg_cardiac_17",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 17,
+      "name": "left iliac vein",
+      "mean_survey_dice": 0.7714355555555554,
+      "files": [
+        "CT_TotalSeg_cardiac_s0074.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0129.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0216.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0301.npz",
+        "CT_TotalSeg_cardiac_s0506.npz",
+        "CT_TotalSeg_cardiac_s0573.npz",
+        "CT_TotalSeg_cardiac_s0862.npz",
+        "CT_TotalSeg_cardiac_s0943.npz",
+        "CT_TotalSeg_cardiac_s1104.npz",
+        "CT_TotalSeg_cardiac_s1137.npz",
+        "CT_TotalSeg_cardiac_s1303.npz",
+        "CT_TotalSeg_cardiac_s1342.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz",
+        "CT_TotalSeg_cardiac_s1428.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 17,
+      "reference_name": "Left iliac vena",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.579081632921504,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.5706940876795025,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.5466405743335677,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.008387545242001582,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": 0.02405351334593475,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_17__right_gluteus_minimus__ref_CT_TotalSeg_muscles_17",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 17,
+      "name": "right gluteus minimus",
+      "mean_survey_dice": 0.8273255,
+      "files": [
+        "CT_TotalSeg_muscles_s0229.npz",
+        "CT_TotalSeg_muscles_s0232.npz",
+        "CT_TotalSeg_muscles_s0566.npz",
+        "CT_TotalSeg_muscles_s0640.npz",
+        "CT_TotalSeg_muscles_s1000.npz",
+        "CT_TotalSeg_muscles_s1050.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 17,
+      "reference_name": "Right gluteus minimus",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7952047952133198,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.779376696004466,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7896871378997812,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.015828099208853752,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.010310441895315159,
+        "correct_minus_wrong_f1": -0.33333333333333337
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_17__thyroid__ref_CT_TotalSeg_organs_17",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 17,
+      "name": "thyroid",
+      "mean_survey_dice": 0.7862855789473684,
+      "files": [
+        "CT_TotalSeg_organs_s0025.npz",
+        "CT_TotalSeg_organs_s0056.npz",
+        "CT_TotalSeg_organs_s0140.npz",
+        "CT_TotalSeg_organs_s0175.npz",
+        "CT_TotalSeg_organs_s0217.npz",
+        "CT_TotalSeg_organs_s0254.npz",
+        "CT_TotalSeg_organs_s0259.npz",
+        "CT_TotalSeg_organs_s0312.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0504.npz",
+        "CT_TotalSeg_organs_s0605.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s0849.npz",
+        "CT_TotalSeg_organs_s0851.npz",
+        "CT_TotalSeg_organs_s0960.npz",
+        "CT_TotalSeg_organs_s1043.npz",
+        "CT_TotalSeg_organs_s1275.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 17,
+      "reference_name": "Thyroid gland",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7177753879677715,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7264687303022002,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.722603286054777,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.008693342334428644,
+        "lesion_f1": 0.16666666666666663,
+        "correct_minus_wrong_dice": 0.0038654442474231887,
+        "correct_minus_wrong_f1": 0.16666666666666663
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_18__right_iliac_vein__ref_CT_TotalSeg_cardiac_18",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 18,
+      "name": "right iliac vein",
+      "mean_survey_dice": 0.8090562499999999,
+      "files": [
+        "CT_TotalSeg_cardiac_s0074.npz",
+        "CT_TotalSeg_cardiac_s0089.npz",
+        "CT_TotalSeg_cardiac_s0129.npz",
+        "CT_TotalSeg_cardiac_s0188.npz",
+        "CT_TotalSeg_cardiac_s0216.npz",
+        "CT_TotalSeg_cardiac_s0261.npz",
+        "CT_TotalSeg_cardiac_s0301.npz",
+        "CT_TotalSeg_cardiac_s0506.npz",
+        "CT_TotalSeg_cardiac_s0573.npz",
+        "CT_TotalSeg_cardiac_s0862.npz",
+        "CT_TotalSeg_cardiac_s0943.npz",
+        "CT_TotalSeg_cardiac_s1104.npz",
+        "CT_TotalSeg_cardiac_s1137.npz",
+        "CT_TotalSeg_cardiac_s1342.npz",
+        "CT_TotalSeg_cardiac_s1357.npz",
+        "CT_TotalSeg_cardiac_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_cardiac",
+      "reference_class_id": 18,
+      "reference_name": "Right iliac vena",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_cardiac"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.6675047142253271,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.6627218936906971,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.64489795939073,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.004782820534629972,
+        "lesion_f1": -1.0,
+        "correct_minus_wrong_dice": 0.017823934299967092,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_18__small_bowel__ref_CT_TotalSeg_organs_18",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 18,
+      "name": "small bowel",
+      "mean_survey_dice": 0.7562832500000001,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0525.npz",
+        "CT_TotalSeg_organs_s0601.npz",
+        "CT_TotalSeg_organs_s0818.npz",
+        "CT_TotalSeg_organs_s0873.npz",
+        "CT_TotalSeg_organs_s0944.npz",
+        "CT_TotalSeg_organs_s1048.npz",
+        "CT_TotalSeg_organs_s1137.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1378.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 18,
+      "reference_name": "Small bowel",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8264174340371502,
+        "lesion_f1": 0.11764705882352941,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.8281901270530386,
+        "lesion_f1": 0.125,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8225584003234788,
+        "lesion_f1": 0.15384615384615385,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.001772693015888449,
+        "lesion_f1": 0.00735294117647059,
+        "correct_minus_wrong_dice": 0.005631726729559805,
+        "correct_minus_wrong_f1": -0.028846153846153855
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_19__duodenum__ref_CT_TotalSeg_organs_19",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 19,
+      "name": "duodenum",
+      "mean_survey_dice": 0.6093622000000001,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0735.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s1048.npz",
+        "CT_TotalSeg_organs_s1137.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 19,
+      "reference_name": "Duodenum",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.726964173484382,
+        "lesion_f1": 0.4,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7190113829407266,
+        "lesion_f1": 0.5,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7014592274780614,
+        "lesion_f1": 1.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.007952790543655386,
+        "lesion_f1": 0.09999999999999998,
+        "correct_minus_wrong_dice": 0.017552155462665198,
+        "correct_minus_wrong_f1": -0.5
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_20__colon__ref_CT_TotalSeg_organs_20",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 20,
+      "name": "colon",
+      "mean_survey_dice": 0.7903099047619048,
+      "files": [
+        "CT_TotalSeg_organs_s0222.npz",
+        "CT_TotalSeg_organs_s0247.npz",
+        "CT_TotalSeg_organs_s0262.npz",
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0380.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0525.npz",
+        "CT_TotalSeg_organs_s0601.npz",
+        "CT_TotalSeg_organs_s0676.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0753.npz",
+        "CT_TotalSeg_organs_s0818.npz",
+        "CT_TotalSeg_organs_s0873.npz",
+        "CT_TotalSeg_organs_s0944.npz",
+        "CT_TotalSeg_organs_s1048.npz",
+        "CT_TotalSeg_organs_s1137.npz",
+        "CT_TotalSeg_organs_s1257.npz",
+        "CT_TotalSeg_organs_s1280.npz",
+        "CT_TotalSeg_organs_s1312.npz",
+        "CT_TotalSeg_organs_s1378.npz",
+        "CT_TotalSeg_organs_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 20,
+      "reference_name": "Colon",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.8438991138382435,
+        "lesion_f1": 0.25,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.8369546038482659,
+        "lesion_f1": 0.18181818181818182,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.8422397382047412,
+        "lesion_f1": 0.2,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.006944509989977532,
+        "lesion_f1": -0.06818181818181818,
+        "correct_minus_wrong_dice": -0.005285134356475263,
+        "correct_minus_wrong_f1": -0.018181818181818188
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_20__left_iliopsoas__ref_CT_TotalSeg_muscles_20",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 20,
+      "name": "left iliopsoas",
+      "mean_survey_dice": 0.8223116470588234,
+      "files": [
+        "CT_TotalSeg_muscles_s0039.npz",
+        "CT_TotalSeg_muscles_s0129.npz",
+        "CT_TotalSeg_muscles_s0229.npz",
+        "CT_TotalSeg_muscles_s0232.npz",
+        "CT_TotalSeg_muscles_s0245.npz",
+        "CT_TotalSeg_muscles_s0313.npz",
+        "CT_TotalSeg_muscles_s0566.npz",
+        "CT_TotalSeg_muscles_s0640.npz",
+        "CT_TotalSeg_muscles_s0665.npz",
+        "CT_TotalSeg_muscles_s0693.npz",
+        "CT_TotalSeg_muscles_s0898.npz",
+        "CT_TotalSeg_muscles_s1000.npz",
+        "CT_TotalSeg_muscles_s1050.npz",
+        "CT_TotalSeg_muscles_s1271.npz",
+        "CT_TotalSeg_muscles_s1315.npz",
+        "CT_TotalSeg_muscles_s1426.npz",
+        "CT_TotalSeg_muscles_s1427.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_muscles",
+      "reference_class_id": 20,
+      "reference_name": "Left iliopsoas",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_muscles"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7772052045429828,
+        "lesion_f1": 0.3333333333333333,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.7762976297663322,
+        "lesion_f1": 0.4,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.7762407474854958,
+        "lesion_f1": 0.8,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": -0.0009075747766505993,
+        "lesion_f1": 0.06666666666666671,
+        "correct_minus_wrong_dice": 5.688228083644553e-05,
+        "correct_minus_wrong_f1": -0.4
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_TotalSeg__label_21__urinary_bladder__ref_CT_TotalSeg_organs_21",
+      "validation_dataset": "CT_TotalSeg",
+      "validation_class_id": 21,
+      "name": "urinary bladder",
+      "mean_survey_dice": 0.6885255555555555,
+      "files": [
+        "CT_TotalSeg_organs_s0353.npz",
+        "CT_TotalSeg_organs_s0383.npz",
+        "CT_TotalSeg_organs_s0601.npz",
+        "CT_TotalSeg_organs_s0679.npz",
+        "CT_TotalSeg_organs_s0818.npz",
+        "CT_TotalSeg_organs_s0873.npz",
+        "CT_TotalSeg_organs_s0944.npz",
+        "CT_TotalSeg_organs_s1137.npz",
+        "CT_TotalSeg_organs_s1378.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg_organs",
+      "reference_class_id": 21,
+      "reference_name": "Urinary_bladder",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg_organs"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.2588794770012068,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "correct_reference": {
+        "dice": 0.2608200456633229,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "wrong_reference": {
+        "dice": 0.26163441559865114,
+        "lesion_f1": 0.0,
+        "cases": 1
+      },
+      "reference_gain": {
+        "dice": 0.0019405686621161156,
+        "lesion_f1": 0.0,
+        "correct_minus_wrong_dice": -0.0008143699353282408,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_totalseg-vertebrae__label_1__sacrum__ref_CT_TotalSeg-vertebrae_1",
+      "validation_dataset": "CT_totalseg-vertebrae",
+      "validation_class_id": 1,
+      "name": "sacrum",
+      "mean_survey_dice": 0.8340879999999999,
+      "files": [
+        "CT_totalseg-vertebrae_s0590.npz",
+        "CT_totalseg-vertebrae_s1256.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg-vertebrae",
+      "reference_class_id": 1,
+      "reference_name": "Sacrum",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 2,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg-vertebrae"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7457987436592246,
+        "lesion_f1": 0.1,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.7463868126527915,
+        "lesion_f1": 0.1111111111111111,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.7443673777598281,
+        "lesion_f1": 0.1111111111111111,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.0005880689935668926,
+        "lesion_f1": 0.0111111111111111,
+        "correct_minus_wrong_dice": 0.002019434892963412,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_totalseg-vertebrae__label_3__vertebra_l5__ref_CT_TotalSeg-vertebrae_3",
+      "validation_dataset": "CT_totalseg-vertebrae",
+      "validation_class_id": 3,
+      "name": "vertebra L5",
+      "mean_survey_dice": 0.7712665000000001,
+      "files": [
+        "CT_totalseg-vertebrae_s0590.npz",
+        "CT_totalseg-vertebrae_s1256.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg-vertebrae",
+      "reference_class_id": 3,
+      "reference_name": "Vertebrae L5",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg-vertebrae"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.7947920776629982,
+        "lesion_f1": 0.6666666666666666,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.7974043029631995,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.7967687949014529,
+        "lesion_f1": 0.5,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.002612225300201332,
+        "lesion_f1": -0.16666666666666663,
+        "correct_minus_wrong_dice": 0.0006355080617466147,
+        "correct_minus_wrong_f1": 0.0
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_totalseg-vertebrae__label_4__vertebra_l4__ref_CT_TotalSeg-vertebrae_4",
+      "validation_dataset": "CT_totalseg-vertebrae",
+      "validation_class_id": 4,
+      "name": "vertebra L4",
+      "mean_survey_dice": 0.2780835,
+      "files": [
+        "CT_totalseg-vertebrae_s0590.npz",
+        "CT_totalseg-vertebrae_s1256.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg-vertebrae",
+      "reference_class_id": 4,
+      "reference_name": "Vertebrae L4",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg-vertebrae"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.5349057664388507,
+        "lesion_f1": 0.0,
+        "cases": 2
+      },
+      "correct_reference": {
+        "dice": 0.6127174109705116,
+        "lesion_f1": 0.25,
+        "cases": 2
+      },
+      "wrong_reference": {
+        "dice": 0.6447430887541141,
+        "lesion_f1": 0.16666666666666666,
+        "cases": 2
+      },
+      "reference_gain": {
+        "dice": 0.0778116445316609,
+        "lesion_f1": 0.25,
+        "correct_minus_wrong_dice": -0.032025677783602546,
+        "correct_minus_wrong_f1": 0.08333333333333334
+      }
+    }
+  },
+  {
+    "task": {
+      "task_id": "CT_totalseg-vertebrae__label_5__vertebra_l3__ref_CT_TotalSeg-vertebrae_5",
+      "validation_dataset": "CT_totalseg-vertebrae",
+      "validation_class_id": 5,
+      "name": "vertebra L3",
+      "mean_survey_dice": 0.2447433333333333,
+      "files": [
+        "CT_totalseg-vertebrae_s0102.npz",
+        "CT_totalseg-vertebrae_s0590.npz",
+        "CT_totalseg-vertebrae_s1256.npz"
+      ],
+      "reference_dataset": "CT_TotalSeg-vertebrae",
+      "reference_class_id": 5,
+      "reference_name": "Vertebrae L3",
+      "prompt_match_score": 1.0,
+      "wrong_reference_class_id": 1,
+      "index_dir": "/media/data2/wujingming/biomedsegfm_challenge/BiomedParse_runtime/reference_indices_compact/CT__CT_TotalSeg-vertebrae"
+    },
+    "metrics": {
+      "text_only": {
+        "dice": 0.2726913403084435,
+        "lesion_f1": 0.09523809523809523,
+        "cases": 3
+      },
+      "correct_reference": {
+        "dice": 0.3067288086693562,
+        "lesion_f1": 0.06060606060606061,
+        "cases": 3
+      },
+      "wrong_reference": {
+        "dice": 0.30314189817798404,
+        "lesion_f1": 0.09523809523809523,
+        "cases": 3
+      },
+      "reference_gain": {
+        "dice": 0.034037468360912704,
+        "lesion_f1": -0.034632034632034625,
+        "correct_minus_wrong_dice": 0.003586910491372164,
+        "correct_minus_wrong_f1": -0.034632034632034625
+      }
+    }
+  }
+]

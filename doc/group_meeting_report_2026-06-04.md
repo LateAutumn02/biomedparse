@@ -16,6 +16,15 @@
 
 ## 2. 已完成工作
 
+> **2026-06-11 统计修正：** 原逐标签脚本对多标签数据中的所有 prompt
+> 都计算 Dice，即使该验证文件的 GT 并不包含对应标签。这产生了 396 条
+> 结构性无效的 Dice 0，并错误压低 ACDC、TotalSeg、AbdomenAtlas 等结果。
+> 修正后仅统计 GT 中真实存在的标签；真实目标存在但模型漏检产生的 133 条
+> Dice 0 仍保留。当前权威结果见
+> `BiomedParse_runtime/eval_outputs/per_label_survey/PER_LABEL_REPORT.md`。
+> 修正后去重 `Dice > 0.85` 的器官/结构为 47 种，数据集-器官组合为
+> 83 个；本文后续保留的旧数字仅代表 2026-06-04 当时的未修正统计。
+
 ### 2.1 全面测试结果整理
 
 已经对 `BiomedParse_runtime/eval_outputs/full_survey` 和后续 `per_label_survey` 结果进行了整理，并生成逐标签报告：

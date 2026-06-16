@@ -240,3 +240,38 @@ prompt_chunk_size, peak_memory_mb, seconds, DSC
 ```text
 验证 prompt 分组推理能够降低多标签 3D 病例的显存压力，已完成 30 个原始 OOM 病例补跑，并在两个对照病例上保持整体 Dice 近似无损。
 ```
+
+## 2026-06-16 Reference Attention 进度
+
+### 已完成
+
+- `ratio_025`、`ratio_050` 两组 reference dense attention full finetune 均已训练完成。
+- 训练使用 56 个 indexed train datasets，每组 5 epochs。
+- 完成低 Dice 任务 manifest：
+  `BiomedParse_runtime/eval_outputs/reference_full_finetune_20260614/eval_manifest_low_dice.json`
+- Manifest 覆盖 17 个验证数据集、170 个 `dataset x label` 任务。
+- 评估改为 sample5：每个验证数据集最多 5 个病例，batch size 16。
+- `ratio_025_sample5_bs16` 已完成 162 个覆盖任务。
+
+### 阶段性结果
+
+`ratio_025_sample5_bs16`：
+
+```text
+Dice mean gain: -0.0063
+lesion F1 mean gain: -0.0127
+Dice positive/negative tasks: 66 / 95
+correct > wrong Dice tasks: 89
+```
+
+`ratio_050_sample5_bs16`：
+
+```text
+截至 2026-06-16 10:30 完成 84 个任务，续跑中。
+Dice mean gain: -0.0041
+lesion F1 mean gain: -0.0179
+```
+
+### 当前判断
+
+当前 reference attention 实验没有证明该方法有效。correct reference 的优势不稳定，wrong reference 仍经常接近或超过 correct reference。该方向目前应记录为负结果和失败分析，后续若继续，需要新增 reference quality gate、top-k support set、wrong-reference suppression 以及 decoder-adapter-only baseline。

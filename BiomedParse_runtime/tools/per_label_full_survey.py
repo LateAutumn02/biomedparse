@@ -292,6 +292,11 @@ def per_label_rows(filename, gt, pred, prompts, source, case_metric):
     rows = []
     ids = sorted(int(k) for k in prompts if k != "instance_label")
     for label_id in ids:
+        # Some validation files contain prompts for the full dataset taxonomy
+        # but only annotate a subset of those labels. Such absent labels are
+        # undefined for per-label Dice and must not be counted as model misses.
+        if not np.any(gt == label_id):
+            continue
         prompt = str(prompts[str(label_id)])
         dsc = dice_binary(gt == label_id, pred == label_id)
         if math.isnan(dsc):

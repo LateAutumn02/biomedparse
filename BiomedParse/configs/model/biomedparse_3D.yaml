@@ -1,6 +1,8 @@
 defaults:
   - backbone: d2focal
   - sem_seg_head: biomedparse_3d_maskformer_head
+  - reference_prompt@reference_prompt_encoder: reference_prompt_encoder
+  - _self_
 _target_: src.model.biomedparse_3D.BiomedParseModel
 convolute_outputs: False
 out_channels_1: 16

@@ -59,7 +59,17 @@ class MaskFormerHead(nn.Module):
             "background",
         ]
 
-    def forward(self, image_features, text=None, image=None, classes=None, mask=None):
+    def forward(
+        self,
+        image_features,
+        text=None,
+        image=None,
+        classes=None,
+        mask=None,
+        reference_prompt_encoder=None,
+        reference_image=None,
+        reference_mask=None,
+    ):
         if hasattr(self.predictor, "language_encoder"):
             self.predictor.language_encoder.get_text_embeddings(
                 self.classes, is_eval=False
@@ -101,6 +111,16 @@ class MaskFormerHead(nn.Module):
 
                 extra["grounding_tokens"] = query_emb    # [seq_len, batch_size, dim]
                 extra["grounding_nonzero_mask"] = non_zero_query_mask.t()    # [batch_size, seq_len]
+                if (
+                    reference_prompt_encoder is not None
+                    and reference_image is not None
+                    and reference_mask is not None
+                ):
+                    query_emb, reference_tokens = reference_prompt_encoder(
+                        query_emb, reference_image, reference_mask
+                    )
+                    extra["grounding_tokens"] = query_emb
+                    extra["reference_tokens"] = reference_tokens
                 
                 t2 = time.time()
                 # print("language encoder time: ", t2 - t1)
@@ -129,7 +149,16 @@ class MaskFormerHead(nn.Module):
         return predictions
 
     def forward_eval(
-        self, image_features, text=None, image=None, classes=None, mask=None, mask_file=None
+        self,
+        image_features,
+        text=None,
+        image=None,
+        classes=None,
+        mask=None,
+        mask_file=None,
+        reference_prompt_encoder=None,
+        reference_image=None,
+        reference_mask=None,
     ):
         if hasattr(self.predictor, "language_encoder"):
             self.predictor.language_encoder.get_text_embeddings(
@@ -170,6 +199,16 @@ class MaskFormerHead(nn.Module):
                 # )
                 extra["grounding_tokens"] = query_emb
                 extra["grounding_nonzero_mask"] = non_zero_query_mask.t()
+                if (
+                    reference_prompt_encoder is not None
+                    and reference_image is not None
+                    and reference_mask is not None
+                ):
+                    query_emb, reference_tokens = reference_prompt_encoder(
+                        query_emb, reference_image, reference_mask
+                    )
+                    extra["grounding_tokens"] = query_emb
+                    extra["reference_tokens"] = reference_tokens
 
         num_prompts = num_prompts.to(mask_features.device)
         
@@ -210,6 +249,7 @@ class BiomedParseModel(nn.Module):
         convolute_outputs=True,  # for upscaling the output of the model
         out_channels_1=10,  # Parameter for upscaling
         edge_queries=0,    # Number of queries used for edge detection
+        reference_prompt_encoder=None,
     ):
         super().__init__()
         self.backbone = backbone
@@ -227,6 +267,7 @@ class BiomedParseModel(nn.Module):
         self.register_buffer("pixel_std",  torch.tensor(pixel_std).view(1,3,1,1))
         
         self.edge_queries = edge_queries
+        self.reference_prompt_encoder = reference_prompt_encoder
         
         self.convolute_outputs = convolute_outputs
         if self.convolute_outputs:
@@ -305,7 +346,11 @@ class BiomedParseModel(nn.Module):
         # print("backbone time: ", t1 - t0)
         
         outputs = self.sem_seg_head.forward(
-            image_features=image_embedding, text=text
+            image_features=image_embedding,
+            text=text,
+            reference_prompt_encoder=self.reference_prompt_encoder,
+            reference_image=inputs.get("reference_image"),
+            reference_mask=inputs.get("reference_mask"),
         )
         t2 = time.time()
         # print("sem_seg_head time: ", t2 - t1)
@@ -344,7 +389,11 @@ class BiomedParseModel(nn.Module):
         image_embedding = self.backbone(image)
         
         outputs = self.sem_seg_head.forward_eval(
-            image_features=image_embedding, text=text
+            image_features=image_embedding,
+            text=text,
+            reference_prompt_encoder=self.reference_prompt_encoder,
+            reference_image=inputs.get("reference_image"),
+            reference_mask=inputs.get("reference_mask"),
         )
         
         text, num_prompts = process_multi_prompts(text)
