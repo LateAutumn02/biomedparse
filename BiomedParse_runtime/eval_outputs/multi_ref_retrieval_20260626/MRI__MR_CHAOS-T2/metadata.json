@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_CHAOS-T2",
+  "status": "ok",
+  "prompt": "Liver mapped through magnetic resonance imaging of the abdomen",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_CHAOS-T2_34_T2SPIR.npz",
+  "query_slice": 15,
+  "num_same_class_candidates": 309,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_CHAOS-T2/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9864748120307922,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_39_T2SPIR.npz",
+      "slice_id": 15
+    },
+    {
+      "slot": 2,
+      "rank": 35,
+      "score": 0.9725183248519897,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_31_T2SPIR.npz",
+      "slice_id": 10
+    },
+    {
+      "slot": 3,
+      "rank": 69,
+      "score": 0.9678886532783508,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_21_T2SPIR.npz",
+      "slice_id": 13
+    },
+    {
+      "slot": 4,
+      "rank": 104,
+      "score": 0.9648354053497314,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_21_T2SPIR.npz",
+      "slice_id": 16
+    },
+    {
+      "slot": 5,
+      "rank": 138,
+      "score": 0.9616435170173645,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_39_T2SPIR.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 6,
+      "rank": 172,
+      "score": 0.9577704071998596,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_22_T2SPIR.npz",
+      "slice_id": 23
+    },
+    {
+      "slot": 7,
+      "rank": 206,
+      "score": 0.9535572528839111,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_1_T2SPIR.npz",
+      "slice_id": 17
+    },
+    {
+      "slot": 8,
+      "rank": 241,
+      "score": 0.9440199732780457,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_32_T2SPIR.npz",
+      "slice_id": 8
+    },
+    {
+      "slot": 9,
+      "rank": 275,
+      "score": 0.9303905963897705,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_33_T2SPIR.npz",
+      "slice_id": 14
+    },
+    {
+      "slot": 10,
+      "rank": 309,
+      "score": 0.9006529450416565,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_36_T2SPIR.npz",
+      "slice_id": 2
+    }
+  ]
+}

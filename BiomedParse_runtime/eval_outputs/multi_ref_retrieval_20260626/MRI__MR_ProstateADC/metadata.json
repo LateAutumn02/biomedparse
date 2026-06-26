@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_ProstateADC",
+  "status": "ok",
+  "prompt": "Transition zone analysis in ADC-weighted pelvis MR scans",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_ProstateADC_ADC-MSD-prostate_06.npz",
+  "query_slice": 8,
+  "num_same_class_candidates": 2927,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_ProstateADC/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9481868743896484,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-MSD-prostate_19.npz",
+      "slice_id": 7
+    },
+    {
+      "slot": 2,
+      "rank": 326,
+      "score": 0.8622506260871887,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0118.npz",
+      "slice_id": 11
+    },
+    {
+      "slot": 3,
+      "rank": 651,
+      "score": 0.8436429500579834,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0302.npz",
+      "slice_id": 1
+    },
+    {
+      "slot": 4,
+      "rank": 976,
+      "score": 0.8324747085571289,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0213.npz",
+      "slice_id": 13
+    },
+    {
+      "slot": 5,
+      "rank": 1301,
+      "score": 0.8242801427841187,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0033.npz",
+      "slice_id": 0
+    },
+    {
+      "slot": 6,
+      "rank": 1627,
+      "score": 0.8170017004013062,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0227.npz",
+      "slice_id": 11
+    },
+    {
+      "slot": 7,
+      "rank": 1952,
+      "score": 0.8082308173179626,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0185.npz",
+      "slice_id": 5
+    },
+    {
+      "slot": 8,
+      "rank": 2277,
+      "score": 0.7982318997383118,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0140.npz",
+      "slice_id": 12
+    },
+    {
+      "slot": 9,
+      "rank": 2602,
+      "score": 0.7832952737808228,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0115.npz",
+      "slice_id": 1
+    },
+    {
+      "slot": 10,
+      "rank": 2927,
+      "score": 0.6864325404167175,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-MSD-prostate_00.npz",
+      "slice_id": 0
+    }
+  ]
+}

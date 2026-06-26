@@ -1,0 +1,83 @@
+{
+  "dataset": "US3D__US_Cardiac",
+  "status": "ok",
+  "prompt": "Cardiac Ultrasound depicting left ventricular chamber",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/US_Cardiac_patient0027_2CH_half_sequence.npz",
+  "query_slice": 9,
+  "num_same_class_candidates": 14638,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/US3D__US_Cardiac/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9807075262069702,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0315_2CH_half_sequence.npz",
+      "slice_id": 4
+    },
+    {
+      "slot": 2,
+      "rank": 1627,
+      "score": 0.9656531810760498,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0305_4CH_half_sequence.npz",
+      "slice_id": 10
+    },
+    {
+      "slot": 3,
+      "rank": 3254,
+      "score": 0.9607320427894592,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0327_4CH_half_sequence.npz",
+      "slice_id": 12
+    },
+    {
+      "slot": 4,
+      "rank": 4880,
+      "score": 0.9571126103401184,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0184_4CH_half_sequence.npz",
+      "slice_id": 17
+    },
+    {
+      "slot": 5,
+      "rank": 6506,
+      "score": 0.9535542726516724,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0078_2CH_half_sequence.npz",
+      "slice_id": 13
+    },
+    {
+      "slot": 6,
+      "rank": 8133,
+      "score": 0.9498825073242188,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0366_2CH_half_sequence.npz",
+      "slice_id": 10
+    },
+    {
+      "slot": 7,
+      "rank": 9759,
+      "score": 0.9460001587867737,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0292_2CH_half_sequence.npz",
+      "slice_id": 20
+    },
+    {
+      "slot": 8,
+      "rank": 11385,
+      "score": 0.9412611126899719,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0393_4CH_half_sequence.npz",
+      "slice_id": 8
+    },
+    {
+      "slot": 9,
+      "rank": 13012,
+      "score": 0.9345779418945312,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0207_2CH_half_sequence.npz",
+      "slice_id": 7
+    },
+    {
+      "slot": 10,
+      "rank": 14638,
+      "score": 0.8932557106018066,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0147_2CH_half_sequence.npz",
+      "slice_id": 12
+    }
+  ]
+}

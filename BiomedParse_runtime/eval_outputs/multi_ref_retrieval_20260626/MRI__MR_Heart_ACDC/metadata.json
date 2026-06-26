@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_Heart_ACDC",
+  "status": "ok",
+  "prompt": "Right ventricle cavity mapping in chest MR acquisitions",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_heart-ACDC_ACDC_patient006_frame01_lvrv.npz",
+  "query_slice": 5,
+  "num_same_class_candidates": 1837,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_Heart_ACDC/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9986283779144287,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient006_frame16.npz",
+      "slice_id": 5
+    },
+    {
+      "slot": 2,
+      "rank": 205,
+      "score": 0.9340436458587646,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient045_frame13.npz",
+      "slice_id": 1
+    },
+    {
+      "slot": 3,
+      "rank": 409,
+      "score": 0.9266071319580078,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient131_frame01.npz",
+      "slice_id": 7
+    },
+    {
+      "slot": 4,
+      "rank": 613,
+      "score": 0.9208729863166809,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient060_frame01.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 5,
+      "rank": 817,
+      "score": 0.9157570004463196,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient097_frame01.npz",
+      "slice_id": 1
+    },
+    {
+      "slot": 6,
+      "rank": 1021,
+      "score": 0.9100240468978882,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient116_frame09.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 7,
+      "rank": 1225,
+      "score": 0.9036599397659302,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient059_frame09.npz",
+      "slice_id": 6
+    },
+    {
+      "slot": 8,
+      "rank": 1429,
+      "score": 0.8939526081085205,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient111_frame01.npz",
+      "slice_id": 4
+    },
+    {
+      "slot": 9,
+      "rank": 1633,
+      "score": 0.874421238899231,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient135_frame01.npz",
+      "slice_id": 0
+    },
+    {
+      "slot": 10,
+      "rank": 1837,
+      "score": 0.8005531430244446,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient140_frame01.npz",
+      "slice_id": 0
+    }
+  ]
+}

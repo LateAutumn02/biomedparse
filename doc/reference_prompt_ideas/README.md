@@ -32,8 +32,52 @@ Text-guided Domain-robust Reference Correspondence
 | [提高dice.md](提高dice.md) | reference 如何真正提高 Dice | 必须引入边界、局部结构、前景背景对比或 decoder 级 refinement |
 | [wrong ref.md](wrong ref.md) | wrong reference 应如何训练 | wrong ref 不参与主分割监督，只用于 ranking、gate suppression 和消融 |
 | [多ref.md](多ref.md) | 多 reference 是否是创新 | 多 ref 本身不是创新，可靠性感知聚合才有价值 |
-| [ref位置vs外观平衡.md](ref位置vs外观平衡.md) | 位置先验和外观先验如何平衡 | 用动态 gate 在 position prior 和 appearance prior 之间自适应分配权重 |
+| [ref位置vs外观平衡.md](ref位置vs外观平衡.md) | 位置先验和外观先验如何平衡 | 用 fixedness/mobility 统计决定位置和外观权重，肿瘤类位置权重要低 |
 | [设备差异的影响.md](设备差异的影响.md) | reference matching 是否会匹配设备风格 | 需要文本锚点、特征标准化、域不变投影和跨域 reference 消融 |
+
+## 2026-06-26 新增实证结果
+
+已完成两项与新方案直接相关的分析。
+
+### 多 Reference 检索可视化
+
+输出目录：
+
+```text
+BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/
+```
+
+结论：
+
+```text
+1. 成功生成 25 个数据集的 10-reference 可视化。
+2. 检索必须先用 text/class 过滤，否则 reference 语义会跑偏。
+3. 整图 GAP 检索可作为正式可用检索方式，但只能保证整体相似，不保证目标区域最相似。
+```
+
+### Reference 位置稳定性分析
+
+输出目录：
+
+```text
+BiomedParse_runtime/eval_outputs/reference_spatial_stability_20260626/
+```
+
+统计结果：
+
+```text
+fixed-position: 2
+mixed: 18
+mobile/variable: 5
+```
+
+结论：
+
+```text
+BraTS 肿瘤类属于 mobile/variable，不能强用位置热力图。
+多数器官类是 mixed，XY 位置有价值，但 Z 和尺寸变化明显。
+后续 heatmap 应拆成 appearance prior 和 position prior，并按 fixedness/mobility 动态加权。
+```
 
 ## 推荐讨论顺序
 
@@ -61,7 +105,11 @@ multi-scale features
 
 Text-conditioned reference prototypes
         ↓
-query-reference similarity heatmap
+query-reference appearance heatmap
+        ↓
+position prior heatmap
+        ↓
+fixedness / mobility adaptive fusion
         ↓
 logit-level fusion / candidate generation
         ↓

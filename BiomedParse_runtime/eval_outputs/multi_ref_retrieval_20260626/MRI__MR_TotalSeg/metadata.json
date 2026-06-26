@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_TotalSeg",
+  "status": "ok",
+  "prompt": "MR imaging of the spleen in the whole body region",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_totalseg_mr_s0001.npz",
+  "query_slice": 41,
+  "num_same_class_candidates": 3691,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_TotalSeg/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9484057426452637,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0180.npz",
+      "slice_id": 42
+    },
+    {
+      "slot": 2,
+      "rank": 411,
+      "score": 0.904710054397583,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0195.npz",
+      "slice_id": 42
+    },
+    {
+      "slot": 3,
+      "rank": 821,
+      "score": 0.887316107749939,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0015.npz",
+      "slice_id": 105
+    },
+    {
+      "slot": 4,
+      "rank": 1231,
+      "score": 0.8743908405303955,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0289.npz",
+      "slice_id": 28
+    },
+    {
+      "slot": 5,
+      "rank": 1641,
+      "score": 0.851665198802948,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0010.npz",
+      "slice_id": 114
+    },
+    {
+      "slot": 6,
+      "rank": 2051,
+      "score": 0.8000409603118896,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0131.npz",
+      "slice_id": 43
+    },
+    {
+      "slot": 7,
+      "rank": 2461,
+      "score": 0.7738946676254272,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0244.npz",
+      "slice_id": 505
+    },
+    {
+      "slot": 8,
+      "rank": 2871,
+      "score": 0.7588748931884766,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0244.npz",
+      "slice_id": 496
+    },
+    {
+      "slot": 9,
+      "rank": 3281,
+      "score": 0.741174578666687,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0245.npz",
+      "slice_id": 253
+    },
+    {
+      "slot": 10,
+      "rank": 3691,
+      "score": 0.6751070022583008,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0035.npz",
+      "slice_id": 158
+    }
+  ]
+}

@@ -260,3 +260,146 @@ Dice + lesion F1 + FP/case
 ```
 
 不要一开始做复杂 Transformer gate。先证明位置和外观动态权重确实比单一路径更稳。
+
+## 2026-06-26 Reference 位置稳定性分析
+
+已对 10-reference 可视化中成功的 `25` 个 dataset/prompt 做了位置稳定性分析。
+分析只使用训练 reference bank 中的 mask，不使用 test/query GT。
+
+输出目录：
+
+```text
+BiomedParse_runtime/eval_outputs/reference_spatial_stability_20260626/
+```
+
+主要文件：
+
+```text
+REPORT.md
+spatial_stability.csv
+spatial_stability.json
+```
+
+评分定义：
+
+```text
+mobility = 0.65 * XY centroid spread
+         + 0.25 * Z spread
+         + 0.10 * size variation
+
+fixedness = 1 - mobility
+```
+
+本轮统计结果：
+
+```text
+fixed-position: 2
+mixed: 18
+mobile/variable: 5
+```
+
+最固定的目标：
+
+| Dataset | Target | Fixedness | Mobility |
+|---|---|---:|---:|
+| `PET__autoPET` | whole-body PET lesion | 0.800 | 0.200 |
+| `CT__CT_TotalSeg_muscles` | left femur | 0.729 | 0.271 |
+| `CT__CT_HaN-Seg` | left carotid artery | 0.671 | 0.329 |
+| `MRI__MR_ProstateADC` | prostate transition zone | 0.644 | 0.356 |
+| `CT__CT_AMOS` | spleen | 0.640 | 0.360 |
+
+最移动的目标：
+
+| Dataset | Target | Fixedness | Mobility |
+|---|---|---:|---:|
+| `MRI__MR_BraTS-T2f` | FLAIR hyperintensity | 0.404 | 0.596 |
+| `MRI__MR_BraTS-T2w` | FLAIR hyperintensity | 0.419 | 0.581 |
+| `MRI__MR_BraTS-T1n` | non-enhancing tumor core | 0.425 | 0.575 |
+| `MRI__MR_TotalSeg` | spleen in whole-body MR | 0.427 | 0.573 |
+| `MRI__MR_BraTS-T1c` | non-enhancing tumor core | 0.428 | 0.572 |
+
+结论：
+
+```text
+1. BraTS 肿瘤类确实是 mobile/variable。
+2. 对肿瘤不能强加位置热力图，应主要依赖 appearance prototype。
+3. 多数器官类是 mixed，不是绝对固定。
+4. mixed 的原因通常是 XY 相对稳定，但 Z 方向和尺度变化较大。
+```
+
+因此后续权重最好拆成：
+
+```text
+XY position weight
+Z/slice position weight
+appearance weight
+size/shape plausibility weight
+```
+
+而不是一个单独的 position weight。
+
+## 动态权重的可执行规则
+
+第一版可以先不用学习复杂 gate，直接根据统计分数设置目标级权重：
+
+```text
+appearance_weight = 0.30 + 0.60 * mobility
+position_weight   = 0.10 + 0.70 * fixedness
+```
+
+归一化后用于：
+
+```text
+S_final(x) =
+    w_app * S_app(x)
+  + w_pos * S_pos(x)
+```
+
+对不同类型：
+
+```text
+fixed-position:
+    w_pos 高，w_app 中等
+
+mixed:
+    w_pos 和 w_app 接近，加入 reference reliability gate
+
+mobile/variable:
+    w_app 高，w_pos 低
+```
+
+特别是 BraTS / lesion：
+
+```text
+position prior 只能作为弱约束。
+不能把全脑所有可能肿瘤区域都抬高。
+应该用 reference mask 外观 prototype 扫 query 全图 patch。
+```
+
+## 下一版实验建议
+
+先做一个不训练或轻训练版本：
+
+```text
+1. text-only BiomedParse 得到 L_text
+2. 整图检索 top-k reference
+3. 每个 reference 生成 S_app 和 S_pos
+4. 用 fixedness/mobility 计算 w_app/w_pos
+5. L_final = L_text + lambda * S_final
+```
+
+消融：
+
+```text
+appearance only
+position only
+fixed alpha/beta
+spatial-stability adaptive alpha/beta
+top-1 vs top-k weighted
+```
+
+这组实验能直接回答：
+
+```text
+位置/外观动态平衡是否比单独 appearance 或单独 position 更稳。
+```

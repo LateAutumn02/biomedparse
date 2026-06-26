@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_AirwayTree",
+  "status": "ok",
+  "prompt": "Delineation of bronchial branches within the chest CT",
+  "class_id": 2,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AirwayTree_ATM_005.npz",
+  "query_slice": 242,
+  "num_same_class_candidates": 102890,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AirwayTree/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9910821914672852,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_679.npz",
+      "slice_id": 324
+    },
+    {
+      "slot": 2,
+      "rank": 11433,
+      "score": 0.9802560806274414,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_146.npz",
+      "slice_id": 198
+    },
+    {
+      "slot": 3,
+      "rank": 22865,
+      "score": 0.9766905903816223,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_060.npz",
+      "slice_id": 340
+    },
+    {
+      "slot": 4,
+      "rank": 34297,
+      "score": 0.97259521484375,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_108.npz",
+      "slice_id": 209
+    },
+    {
+      "slot": 5,
+      "rank": 45729,
+      "score": 0.9680148363113403,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_274.npz",
+      "slice_id": 88
+    },
+    {
+      "slot": 6,
+      "rank": 57162,
+      "score": 0.9628531336784363,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_600.npz",
+      "slice_id": 386
+    },
+    {
+      "slot": 7,
+      "rank": 68594,
+      "score": 0.9563097953796387,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_501.npz",
+      "slice_id": 98
+    },
+    {
+      "slot": 8,
+      "rank": 80026,
+      "score": 0.9484437704086304,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_212.npz",
+      "slice_id": 268
+    },
+    {
+      "slot": 9,
+      "rank": 91458,
+      "score": 0.9362731575965881,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_255.npz",
+      "slice_id": 433
+    },
+    {
+      "slot": 10,
+      "rank": 102890,
+      "score": 0.8279939293861389,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_244.npz",
+      "slice_id": 0
+    }
+  ]
+}

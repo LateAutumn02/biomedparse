@@ -78,6 +78,78 @@ foreground target = labels > 0
 
 因此这些任务的 `wrong reference` 有时只能退化为同前景备用 reference，不能严格解释为真实 wrong-class 对照。
 
+### 3.1 多 Reference 检索可视化
+
+新增完成 10-reference 可视化分析：
+
+```text
+BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/
+```
+
+设置：
+
+```text
+每个成功数据集选一个 test prompt / class_id
+先用 class_id 硬过滤 reference
+再用 query 整张 2.5D 图像的 FocalNet res5 GAP 向量检索
+从最相似到最不像按 rank 比例抽 10 张 reference
+```
+
+结果：
+
+```text
+成功数据集: 25
+每个数据集输出: multi_ref_quantile_grid.png 和 metadata.json
+```
+
+结论：
+
+```text
+整图检索是正式测试可用的，因为它不依赖 query GT。
+但整图 GAP 主要匹配整体解剖、模态和层面，不保证目标区域外观最优。
+因此 top-k reference 后续必须做 reliability-aware aggregation，不能简单平均或拼接。
+```
+
+### 3.2 Reference 位置稳定性分析
+
+新增对上述 25 个 dataset/prompt 的 reference mask 位置稳定性分析：
+
+```text
+BiomedParse_runtime/eval_outputs/reference_spatial_stability_20260626/
+```
+
+分析只使用训练 reference bank 的 mask，不使用 test/query GT。
+
+评分：
+
+```text
+mobility = 0.65 * XY centroid spread
+         + 0.25 * Z spread
+         + 0.10 * size variation
+
+fixedness = 1 - mobility
+```
+
+结果：
+
+```text
+fixed-position: 2
+mixed: 18
+mobile/variable: 5
+```
+
+最移动的主要是 BraTS 肿瘤类：
+
+```text
+MRI__MR_BraTS-T2f: fixedness 0.404 / mobility 0.596
+MRI__MR_BraTS-T2w: fixedness 0.419 / mobility 0.581
+MRI__MR_BraTS-T1n: fixedness 0.425 / mobility 0.575
+MRI__MR_BraTS-T1c: fixedness 0.428 / mobility 0.572
+```
+
+这说明肿瘤类 reference 不能强依赖位置先验，应主要依赖外观 prototype 扫描 query 全图。
+固定器官和 mixed 目标可以使用位置先验，但应拆分 XY、Z 和尺度因素。
+
 ## 4. 方法 A：直接 Reference / 输入级融合
 
 ### 4.1 核心思路
@@ -441,7 +513,13 @@ Query image
         ↓
 multi-scale features
 
-Text-conditioned reference-query similarity heatmap
+Text-constrained full-image reference retrieval
+        ↓
+Reference-to-query appearance heatmap
+        ↓
+Position prior heatmap
+        ↓
+Fixedness / mobility adaptive fusion
         ↓
 reference reliability gate
         ↓
@@ -452,10 +530,10 @@ final segmentation
 
 优先做四件事：
 
-1. **Target-aware retrieval**：用 text-only coarse mask 或 foreground feature 检索 reference，避免只用整图 GAP。
+1. **Text-constrained full-image retrieval**：测试时没有 query GT，coarse mask 也可能不准；正式检索应先用 text/label 限定类别，再用整图 2.5D feature 匹配 reference。
 2. **Reference reliability gate**：低质量 reference 自动降权或退回 text-only。
 3. **Correct/wrong 对比训练**：wrong reference 不做主分割监督，只做 ranking / suppression。
-4. **Boundary-aware refinement**：加入 foreground、background、boundary prototypes，避免只提高 recall 不提高 Dice。
+4. **Task-adaptive spatial prompt**：固定器官可以使用位置先验；肿瘤等位置变化目标应主要使用外观/纹理相似度，空间热力图只能低权重、局部化，不能把所有可能区域整体抬高。
 
 ## 12. 可用于 PPT 的一句话总结
 

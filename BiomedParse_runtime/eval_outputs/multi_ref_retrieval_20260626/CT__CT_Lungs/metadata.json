@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_Lungs",
+  "status": "ok",
+  "prompt": "Left pulmonary structure identified via thoracic computed tomography",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_LungMasks_LUNG1-005.npz",
+  "query_slice": 34,
+  "num_same_class_candidates": 37817,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_Lungs/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9884922504425049,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-055.npz",
+      "slice_id": 41
+    },
+    {
+      "slot": 2,
+      "rank": 4203,
+      "score": 0.9696829319000244,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-067.npz",
+      "slice_id": 34
+    },
+    {
+      "slot": 3,
+      "rank": 8405,
+      "score": 0.961708128452301,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-046.npz",
+      "slice_id": 59
+    },
+    {
+      "slot": 4,
+      "rank": 12606,
+      "score": 0.9547234773635864,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-387.npz",
+      "slice_id": 39
+    },
+    {
+      "slot": 5,
+      "rank": 16808,
+      "score": 0.9486085176467896,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_084.npz",
+      "slice_id": 153
+    },
+    {
+      "slot": 6,
+      "rank": 21010,
+      "score": 0.9424428343772888,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_080.npz",
+      "slice_id": 276
+    },
+    {
+      "slot": 7,
+      "rank": 25212,
+      "score": 0.9355986714363098,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-395.npz",
+      "slice_id": 2
+    },
+    {
+      "slot": 8,
+      "rank": 29413,
+      "score": 0.9277746081352234,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-121.npz",
+      "slice_id": 11
+    },
+    {
+      "slot": 9,
+      "rank": 33615,
+      "score": 0.9158536791801453,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_080.npz",
+      "slice_id": 338
+    },
+    {
+      "slot": 10,
+      "rank": 37817,
+      "score": 0.8440670967102051,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_093.npz",
+      "slice_id": 2
+    }
+  ]
+}

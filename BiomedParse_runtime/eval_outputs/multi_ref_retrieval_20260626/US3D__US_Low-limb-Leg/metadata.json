@@ -1,0 +1,83 @@
+{
+  "dataset": "US3D__US_Low-limb-Leg",
+  "status": "ok",
+  "prompt": "Ultrasound-based localization of the Soleus in the low-limb leg",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/US_Low-limb-Leg10.npz",
+  "query_slice": 610,
+  "num_same_class_candidates": 28468,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/US3D__US_Low-limb-Leg/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9865752458572388,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg13.npz",
+      "slice_id": 711
+    },
+    {
+      "slot": 2,
+      "rank": 3164,
+      "score": 0.9765936732292175,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg25.npz",
+      "slice_id": 182
+    },
+    {
+      "slot": 3,
+      "rank": 6327,
+      "score": 0.9735316038131714,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg41.npz",
+      "slice_id": 485
+    },
+    {
+      "slot": 4,
+      "rank": 9490,
+      "score": 0.9713457226753235,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg33.npz",
+      "slice_id": 338
+    },
+    {
+      "slot": 5,
+      "rank": 12653,
+      "score": 0.9689586758613586,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg23.npz",
+      "slice_id": 680
+    },
+    {
+      "slot": 6,
+      "rank": 15816,
+      "score": 0.9660520553588867,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg04.npz",
+      "slice_id": 578
+    },
+    {
+      "slot": 7,
+      "rank": 18979,
+      "score": 0.9614017605781555,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg21.npz",
+      "slice_id": 751
+    },
+    {
+      "slot": 8,
+      "rank": 22142,
+      "score": 0.9552347660064697,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg20.npz",
+      "slice_id": 269
+    },
+    {
+      "slot": 9,
+      "rank": 25305,
+      "score": 0.9477616548538208,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg31.npz",
+      "slice_id": 1089
+    },
+    {
+      "slot": 10,
+      "rank": 28468,
+      "score": 0.8928759098052979,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg01.npz",
+      "slice_id": 987
+    }
+  ]
+}

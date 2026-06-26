@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_AbdomenAtlas",
+  "status": "ok",
+  "prompt": "Aorta in abdominal CT",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AbdomenAtlas_BDMAP_00000006.npz",
+  "query_slice": 130,
+  "num_same_class_candidates": 1026414,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AbdomenAtlas/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9858262538909912,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00004318.npz",
+      "slice_id": 72
+    },
+    {
+      "slot": 2,
+      "rank": 114047,
+      "score": 0.9295195937156677,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00002903.npz",
+      "slice_id": 212
+    },
+    {
+      "slot": 3,
+      "rank": 228093,
+      "score": 0.9171224236488342,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00006249.npz",
+      "slice_id": 116
+    },
+    {
+      "slot": 4,
+      "rank": 342139,
+      "score": 0.9075934886932373,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00005766.npz",
+      "slice_id": 112
+    },
+    {
+      "slot": 5,
+      "rank": 456185,
+      "score": 0.8995181918144226,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00007969.npz",
+      "slice_id": 471
+    },
+    {
+      "slot": 6,
+      "rank": 570230,
+      "score": 0.8918849229812622,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00008461.npz",
+      "slice_id": 240
+    },
+    {
+      "slot": 7,
+      "rank": 684276,
+      "score": 0.8840319514274597,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00003265.npz",
+      "slice_id": 59
+    },
+    {
+      "slot": 8,
+      "rank": 798322,
+      "score": 0.87481689453125,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00002442.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 9,
+      "rank": 912368,
+      "score": 0.8616275787353516,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00007017.npz",
+      "slice_id": 647
+    },
+    {
+      "slot": 10,
+      "rank": 1026414,
+      "score": 0.7041268944740295,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00003749.npz",
+      "slice_id": 173
+    }
+  ]
+}

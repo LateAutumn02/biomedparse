@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_BraTS-T1n",
+  "status": "ok",
+  "prompt": "Non-enhancing tumor core observed in head MR naive T1",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T1n_bratsgli_0032.npz",
+  "query_slice": 46,
+  "num_same_class_candidates": 9615,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T1n/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.986680269241333,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_1135.npz",
+      "slice_id": 21
+    },
+    {
+      "slot": 2,
+      "rank": 1069,
+      "score": 0.9607610702514648,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0937.npz",
+      "slice_id": 30
+    },
+    {
+      "slot": 3,
+      "rank": 2137,
+      "score": 0.9545181393623352,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0834.npz",
+      "slice_id": 41
+    },
+    {
+      "slot": 4,
+      "rank": 3206,
+      "score": 0.9499996304512024,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0134.npz",
+      "slice_id": 53
+    },
+    {
+      "slot": 5,
+      "rank": 4274,
+      "score": 0.9461844563484192,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0998.npz",
+      "slice_id": 48
+    },
+    {
+      "slot": 6,
+      "rank": 5342,
+      "score": 0.9422839879989624,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0275.npz",
+      "slice_id": 58
+    },
+    {
+      "slot": 7,
+      "rank": 6410,
+      "score": 0.9381110668182373,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0613.npz",
+      "slice_id": 33
+    },
+    {
+      "slot": 8,
+      "rank": 7479,
+      "score": 0.9321499466896057,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_1202.npz",
+      "slice_id": 73
+    },
+    {
+      "slot": 9,
+      "rank": 8547,
+      "score": 0.923736572265625,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0385.npz",
+      "slice_id": 65
+    },
+    {
+      "slot": 10,
+      "rank": 9615,
+      "score": 0.8683053851127625,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0689.npz",
+      "slice_id": 60
+    }
+  ]
+}

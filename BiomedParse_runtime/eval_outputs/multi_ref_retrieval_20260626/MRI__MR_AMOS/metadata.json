@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_AMOS",
+  "status": "ok",
+  "prompt": "Splenic parenchyma characterized by abdominal MRI",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_AMOSMR_amos_0530.npz",
+  "query_slice": 32,
+  "num_same_class_candidates": 2697,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_AMOS/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9476967453956604,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0556.npz",
+      "slice_id": 41
+    },
+    {
+      "slot": 2,
+      "rank": 301,
+      "score": 0.9168278574943542,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0563.npz",
+      "slice_id": 36
+    },
+    {
+      "slot": 3,
+      "rank": 600,
+      "score": 0.8955158591270447,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0572.npz",
+      "slice_id": 46
+    },
+    {
+      "slot": 4,
+      "rank": 900,
+      "score": 0.8740037083625793,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0600.npz",
+      "slice_id": 63
+    },
+    {
+      "slot": 5,
+      "rank": 1199,
+      "score": 0.8596274256706238,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0596.npz",
+      "slice_id": 222
+    },
+    {
+      "slot": 6,
+      "rank": 1499,
+      "score": 0.8521683812141418,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0588.npz",
+      "slice_id": 250
+    },
+    {
+      "slot": 7,
+      "rank": 1798,
+      "score": 0.8417897820472717,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0583.npz",
+      "slice_id": 130
+    },
+    {
+      "slot": 8,
+      "rank": 2098,
+      "score": 0.8300063610076904,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0578.npz",
+      "slice_id": 155
+    },
+    {
+      "slot": 9,
+      "rank": 2397,
+      "score": 0.8181102275848389,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0578.npz",
+      "slice_id": 216
+    },
+    {
+      "slot": 10,
+      "rank": 2697,
+      "score": 0.7560591697692871,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0508.npz",
+      "slice_id": 91
+    }
+  ]
+}

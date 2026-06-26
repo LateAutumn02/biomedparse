@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_TotalSeg_muscles",
+  "status": "ok",
+  "prompt": "Left femur delineation in whole body CT imaging",
+  "class_id": 7,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_muscles_s0016.npz",
+  "query_slice": 34,
+  "num_same_class_candidates": 35763,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_muscles/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9897629618644714,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1379.npz",
+      "slice_id": 32
+    },
+    {
+      "slot": 2,
+      "rank": 3975,
+      "score": 0.9711257815361023,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0188.npz",
+      "slice_id": 77
+    },
+    {
+      "slot": 3,
+      "rank": 7948,
+      "score": 0.9627289772033691,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1405.npz",
+      "slice_id": 59
+    },
+    {
+      "slot": 4,
+      "rank": 11922,
+      "score": 0.9563735723495483,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0257.npz",
+      "slice_id": 60
+    },
+    {
+      "slot": 5,
+      "rank": 15895,
+      "score": 0.9493933320045471,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0341.npz",
+      "slice_id": 7
+    },
+    {
+      "slot": 6,
+      "rank": 19869,
+      "score": 0.9419394135475159,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0096.npz",
+      "slice_id": 54
+    },
+    {
+      "slot": 7,
+      "rank": 23842,
+      "score": 0.9331744909286499,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0484.npz",
+      "slice_id": 75
+    },
+    {
+      "slot": 8,
+      "rank": 27816,
+      "score": 0.919372022151947,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1103.npz",
+      "slice_id": 303
+    },
+    {
+      "slot": 9,
+      "rank": 31789,
+      "score": 0.8982940912246704,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0561.npz",
+      "slice_id": 65
+    },
+    {
+      "slot": 10,
+      "rank": 35763,
+      "score": 0.7767618894577026,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0208.npz",
+      "slice_id": 127
+    }
+  ]
+}

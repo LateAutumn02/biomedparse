@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_HaN-Seg",
+  "status": "ok",
+  "prompt": "CT scan of the head and neck showing the left carotid artery",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_HaN-Seg_case_10.npz",
+  "query_slice": 41,
+  "num_same_class_candidates": 3118,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_HaN-Seg/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9951689839363098,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_24.npz",
+      "slice_id": 54
+    },
+    {
+      "slot": 2,
+      "rank": 347,
+      "score": 0.9883729219436646,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_16.npz",
+      "slice_id": 31
+    },
+    {
+      "slot": 3,
+      "rank": 694,
+      "score": 0.9852389693260193,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_39.npz",
+      "slice_id": 41
+    },
+    {
+      "slot": 4,
+      "rank": 1040,
+      "score": 0.9811484813690186,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_03.npz",
+      "slice_id": 36
+    },
+    {
+      "slot": 5,
+      "rank": 1386,
+      "score": 0.975824773311615,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_21.npz",
+      "slice_id": 106
+    },
+    {
+      "slot": 6,
+      "rank": 1733,
+      "score": 0.9693881273269653,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_40.npz",
+      "slice_id": 104
+    },
+    {
+      "slot": 7,
+      "rank": 2079,
+      "score": 0.9618288278579712,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_30.npz",
+      "slice_id": 32
+    },
+    {
+      "slot": 8,
+      "rank": 2425,
+      "score": 0.9476327896118164,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_04.npz",
+      "slice_id": 2
+    },
+    {
+      "slot": 9,
+      "rank": 2772,
+      "score": 0.9330011010169983,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_13.npz",
+      "slice_id": 1
+    },
+    {
+      "slot": 10,
+      "rank": 3118,
+      "score": 0.8825860023498535,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_08.npz",
+      "slice_id": 1
+    }
+  ]
+}

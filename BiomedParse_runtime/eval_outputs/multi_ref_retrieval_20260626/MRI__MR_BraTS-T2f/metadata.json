@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_BraTS-T2f",
+  "status": "ok",
+  "prompt": "Surrounding non-enhancing FLAIR hyperintensity in head MR T2 FLAIR",
+  "class_id": 2,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T2f_bratsgli_0006.npz",
+  "query_slice": 25,
+  "num_same_class_candidates": 70183,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T2f/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9964056611061096,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0004.npz",
+      "slice_id": 17
+    },
+    {
+      "slot": 2,
+      "rank": 7799,
+      "score": 0.9685418009757996,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0834.npz",
+      "slice_id": 16
+    },
+    {
+      "slot": 3,
+      "rank": 15597,
+      "score": 0.961209774017334,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0901.npz",
+      "slice_id": 29
+    },
+    {
+      "slot": 4,
+      "rank": 23395,
+      "score": 0.9557222127914429,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_1138.npz",
+      "slice_id": 81
+    },
+    {
+      "slot": 5,
+      "rank": 31193,
+      "score": 0.9501086473464966,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_1259.npz",
+      "slice_id": 77
+    },
+    {
+      "slot": 6,
+      "rank": 38991,
+      "score": 0.9439975023269653,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0408.npz",
+      "slice_id": 58
+    },
+    {
+      "slot": 7,
+      "rank": 46789,
+      "score": 0.9373818635940552,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0392.npz",
+      "slice_id": 44
+    },
+    {
+      "slot": 8,
+      "rank": 54587,
+      "score": 0.9298651814460754,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0248.npz",
+      "slice_id": 65
+    },
+    {
+      "slot": 9,
+      "rank": 62385,
+      "score": 0.9188748002052307,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0459.npz",
+      "slice_id": 32
+    },
+    {
+      "slot": 10,
+      "rank": 70183,
+      "score": 0.8527251482009888,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0796.npz",
+      "slice_id": 91
+    }
+  ]
+}

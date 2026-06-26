@@ -249,3 +249,110 @@ low Q reference 是否被 gate 抑制
 可靠性感知聚合避免低质量 reference 造成负迁移；
 当 reference 集合不可靠时退回 text-only。
 ```
+
+## 2026-06-26 实证补充：10-Reference 可视化
+
+已完成一轮多 reference 检索可视化，用于观察同一个 test prompt 下，整图向量检索出来的
+reference 从最相似到最不像时是否仍然保持类别一致。
+
+输出目录：
+
+```text
+BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/
+```
+
+每个成功数据集包含：
+
+```text
+multi_ref_quantile_grid.png
+metadata.json
+```
+
+本轮成功生成 `25` 个数据集的 10-reference 可视化。检索规则是：
+
+```text
+1. 先用 text prompt / class_id 做硬过滤。
+2. 只在同一数据集、同一 class_id 的训练 reference bank 内检索。
+3. 用 query 整张 2.5D 图像的 BiomedParse FocalNet res5 GAP 向量做 cosine 排序。
+4. 从 rank 最高到最低按比例抽 10 张 reference。
+```
+
+这个结果说明两点：
+
+```text
+1. text/class 过滤是必须的，否则最不像的 reference 可能跨语义类别。
+2. 整图 GAP 检索能保证模态和大体结构相似，但不一定保证目标区域外观最相似。
+```
+
+因此多 ref 后续不能简单做 mean/top-k concat，而要加入 reference reliability。
+
+## 多 Ref 的正式使用方式
+
+推荐把 top-k reference 分成三层使用：
+
+```text
+top-1:
+    最强单 ref baseline。
+
+top-k global:
+    用整图相似度、text consistency、mask plausibility 计算全局权重。
+
+top-k local:
+    每个 reference 生成自己的 query heatmap，再按局部响应和全局可靠性加权。
+```
+
+对应公式：
+
+```text
+S_i(x) = appearance_similarity(query_patch_x, ref_i_mask_prototype)
+
+w_i(x) = softmax(
+    a * global_similarity_i
+  + b * text_consistency_i
+  + c * local_match_i(x)
+  - d * domain_gap_i
+)
+
+S_multi(x) = sum_i w_i(x) * S_i(x)
+```
+
+第一版不要直接让 `K=10` 全部进入 decoder。建议先做：
+
+```text
+K = 1, 3, 5, 10
+aggregation = max / mean / global-weighted / local-weighted
+```
+
+需要重点观察：
+
+```text
+weighted top-k 是否高于 top-1
+mean top-k 是否被坏 reference 拉低
+max top-k 是否提高 recall 但增加 FP
+correct top-k 是否明显优于 random/wrong top-k
+```
+
+## 和位置/外观平衡的关系
+
+多 ref 不只是提高样本数量，也可以估计位置稳定性。
+
+如果 top-k reference 的 mask centroid 很集中：
+
+```text
+position prior 权重可以提高。
+```
+
+如果 top-k reference 的 mask centroid 分散，但外观相似：
+
+```text
+appearance prior 权重应提高，position prior 降低。
+```
+
+因此多 ref 后续最好同时输出：
+
+```text
+1. 每个 ref 的 appearance heatmap
+2. top-k mask centroid 分布
+3. multi-ref agreement map
+4. final weighted heatmap
+```

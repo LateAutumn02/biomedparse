@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_TotalSeg-vertebrae",
+  "status": "ok",
+  "prompt": "Sacrum segmentation in whole body CT",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_totalseg-vertebrae_s0011.npz",
+  "query_slice": 50,
+  "num_same_class_candidates": 34159,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg-vertebrae/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9880170822143555,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0072.npz",
+      "slice_id": 38
+    },
+    {
+      "slot": 2,
+      "rank": 3796,
+      "score": 0.9713610410690308,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0913.npz",
+      "slice_id": 82
+    },
+    {
+      "slot": 3,
+      "rank": 7592,
+      "score": 0.9662138223648071,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s1405.npz",
+      "slice_id": 41
+    },
+    {
+      "slot": 4,
+      "rank": 11387,
+      "score": 0.962203860282898,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s1187.npz",
+      "slice_id": 73
+    },
+    {
+      "slot": 5,
+      "rank": 15182,
+      "score": 0.958058774471283,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0227.npz",
+      "slice_id": 77
+    },
+    {
+      "slot": 6,
+      "rank": 18978,
+      "score": 0.9539961814880371,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0545.npz",
+      "slice_id": 5
+    },
+    {
+      "slot": 7,
+      "rank": 22773,
+      "score": 0.9492865204811096,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0584.npz",
+      "slice_id": 49
+    },
+    {
+      "slot": 8,
+      "rank": 26568,
+      "score": 0.9433630108833313,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0639.npz",
+      "slice_id": 19
+    },
+    {
+      "slot": 9,
+      "rank": 30364,
+      "score": 0.9332543611526489,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0151.npz",
+      "slice_id": 85
+    },
+    {
+      "slot": 10,
+      "rank": 34159,
+      "score": 0.7999434471130371,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0191.npz",
+      "slice_id": 34
+    }
+  ]
+}

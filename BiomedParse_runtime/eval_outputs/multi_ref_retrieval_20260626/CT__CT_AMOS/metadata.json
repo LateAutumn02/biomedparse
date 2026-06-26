@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_AMOS",
+  "status": "ok",
+  "prompt": "CT imaging of the spleen within the abdomen",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AMOS_amos_0018.npz",
+  "query_slice": 41,
+  "num_same_class_candidates": 6506,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AMOS/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9873592257499695,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0174.npz",
+      "slice_id": 38
+    },
+    {
+      "slot": 2,
+      "rank": 724,
+      "score": 0.9718174934387207,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0176.npz",
+      "slice_id": 43
+    },
+    {
+      "slot": 3,
+      "rank": 1447,
+      "score": 0.9654170870780945,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0006.npz",
+      "slice_id": 55
+    },
+    {
+      "slot": 4,
+      "rank": 2169,
+      "score": 0.9601501822471619,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0396.npz",
+      "slice_id": 27
+    },
+    {
+      "slot": 5,
+      "rank": 2892,
+      "score": 0.955356240272522,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0348.npz",
+      "slice_id": 107
+    },
+    {
+      "slot": 6,
+      "rank": 3615,
+      "score": 0.9503575563430786,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0276.npz",
+      "slice_id": 98
+    },
+    {
+      "slot": 7,
+      "rank": 4338,
+      "score": 0.9445533156394958,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0299.npz",
+      "slice_id": 68
+    },
+    {
+      "slot": 8,
+      "rank": 5060,
+      "score": 0.9382696151733398,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0336.npz",
+      "slice_id": 99
+    },
+    {
+      "slot": 9,
+      "rank": 5783,
+      "score": 0.9285009503364563,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0206.npz",
+      "slice_id": 68
+    },
+    {
+      "slot": 10,
+      "rank": 6506,
+      "score": 0.8525556921958923,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0346.npz",
+      "slice_id": 16
+    }
+  ]
+}

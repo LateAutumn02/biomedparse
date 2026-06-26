@@ -1,0 +1,83 @@
+{
+  "dataset": "MRI__MR_ProstateT2",
+  "status": "ok",
+  "prompt": "Zonal characterization of the prostate using pelvis T2 MRI protocols",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_ProstateT2_NCI-Prostate3T-01-0018.npz",
+  "query_slice": 5,
+  "num_same_class_candidates": 4649,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_ProstateT2/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9773316383361816,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0022.npz",
+      "slice_id": 4
+    },
+    {
+      "slot": 2,
+      "rank": 517,
+      "score": 0.9482925534248352,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0003.npz",
+      "slice_id": 2
+    },
+    {
+      "slot": 3,
+      "rank": 1034,
+      "score": 0.9399858713150024,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0025.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 4,
+      "rank": 1550,
+      "score": 0.9323680400848389,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0246_4.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 5,
+      "rank": 2067,
+      "score": 0.9227737188339233,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0132.npz",
+      "slice_id": 11
+    },
+    {
+      "slot": 6,
+      "rank": 2583,
+      "score": 0.9117112755775452,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0187.npz",
+      "slice_id": 6
+    },
+    {
+      "slot": 7,
+      "rank": 3100,
+      "score": 0.8997740149497986,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0135.npz",
+      "slice_id": 0
+    },
+    {
+      "slot": 8,
+      "rank": 3616,
+      "score": 0.8876288533210754,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0266_4.npz",
+      "slice_id": 0
+    },
+    {
+      "slot": 9,
+      "rank": 4133,
+      "score": 0.8670880794525146,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0137.npz",
+      "slice_id": 12
+    },
+    {
+      "slot": 10,
+      "rank": 4649,
+      "score": 0.7914772033691406,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00006_1_1_MR.npz",
+      "slice_id": 0
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_Aorta",
+  "status": "ok",
+  "prompt": "Presence of aortic vessel trees detected in whole-body CTA imaging",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_Aorta_AortaD10.npz",
+  "query_slice": 95,
+  "num_same_class_candidates": 16599,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_Aorta/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9650341868400574,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaD12.npz",
+      "slice_id": 38
+    },
+    {
+      "slot": 2,
+      "rank": 1845,
+      "score": 0.8836379647254944,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK4.npz",
+      "slice_id": 249
+    },
+    {
+      "slot": 3,
+      "rank": 3689,
+      "score": 0.8535418510437012,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK1.npz",
+      "slice_id": 567
+    },
+    {
+      "slot": 4,
+      "rank": 5534,
+      "score": 0.8472278118133545,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR7.npz",
+      "slice_id": 362
+    },
+    {
+      "slot": 5,
+      "rank": 7378,
+      "score": 0.8429722189903259,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR13.npz",
+      "slice_id": 457
+    },
+    {
+      "slot": 6,
+      "rank": 9222,
+      "score": 0.8387569785118103,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR8.npz",
+      "slice_id": 600
+    },
+    {
+      "slot": 7,
+      "rank": 11066,
+      "score": 0.8346402645111084,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR7.npz",
+      "slice_id": 792
+    },
+    {
+      "slot": 8,
+      "rank": 12911,
+      "score": 0.8307729959487915,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR11.npz",
+      "slice_id": 167
+    },
+    {
+      "slot": 9,
+      "rank": 14755,
+      "score": 0.8251090049743652,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR4.npz",
+      "slice_id": 995
+    },
+    {
+      "slot": 10,
+      "rank": 16599,
+      "score": 0.7730394601821899,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK17.npz",
+      "slice_id": 110
+    }
+  ]
+}

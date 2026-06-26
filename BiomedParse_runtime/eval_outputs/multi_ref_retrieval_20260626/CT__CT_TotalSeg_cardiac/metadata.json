@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_TotalSeg_cardiac",
+  "status": "ok",
+  "prompt": "Aorta in whole body CT",
+  "class_id": 2,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_cardiac_s0036.npz",
+  "query_slice": 7,
+  "num_same_class_candidates": 130904,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_cardiac/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9620198011398315,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0526.npz",
+      "slice_id": 32
+    },
+    {
+      "slot": 2,
+      "rank": 14546,
+      "score": 0.8613897562026978,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s1135.npz",
+      "slice_id": 331
+    },
+    {
+      "slot": 3,
+      "rank": 29091,
+      "score": 0.8512405157089233,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0329.npz",
+      "slice_id": 151
+    },
+    {
+      "slot": 4,
+      "rank": 43635,
+      "score": 0.8446140885353088,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0674.npz",
+      "slice_id": 3
+    },
+    {
+      "slot": 5,
+      "rank": 58180,
+      "score": 0.8389644622802734,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0476.npz",
+      "slice_id": 150
+    },
+    {
+      "slot": 6,
+      "rank": 72725,
+      "score": 0.8336138725280762,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s1384.npz",
+      "slice_id": 144
+    },
+    {
+      "slot": 7,
+      "rank": 87270,
+      "score": 0.8278347253799438,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0108.npz",
+      "slice_id": 263
+    },
+    {
+      "slot": 8,
+      "rank": 101814,
+      "score": 0.8210235834121704,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0975.npz",
+      "slice_id": 48
+    },
+    {
+      "slot": 9,
+      "rank": 116359,
+      "score": 0.8112961649894714,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0355.npz",
+      "slice_id": 247
+    },
+    {
+      "slot": 10,
+      "rank": 130904,
+      "score": 0.6987400054931641,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0424.npz",
+      "slice_id": 15
+    }
+  ]
+}

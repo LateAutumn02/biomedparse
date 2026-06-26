@@ -1,0 +1,2348 @@
+[
+  {
+    "dataset": "CT__CT_AMOS",
+    "status": "ok",
+    "prompt": "CT imaging of the spleen within the abdomen",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AMOS_amos_0018.npz",
+    "query_slice": 41,
+    "num_same_class_candidates": 6506,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AMOS/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9873592257499695,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0174.npz",
+        "slice_id": 38
+      },
+      {
+        "slot": 2,
+        "rank": 724,
+        "score": 0.9718174934387207,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0176.npz",
+        "slice_id": 43
+      },
+      {
+        "slot": 3,
+        "rank": 1447,
+        "score": 0.9654170870780945,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0006.npz",
+        "slice_id": 55
+      },
+      {
+        "slot": 4,
+        "rank": 2169,
+        "score": 0.9601501822471619,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0396.npz",
+        "slice_id": 27
+      },
+      {
+        "slot": 5,
+        "rank": 2892,
+        "score": 0.955356240272522,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0348.npz",
+        "slice_id": 107
+      },
+      {
+        "slot": 6,
+        "rank": 3615,
+        "score": 0.9503575563430786,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0276.npz",
+        "slice_id": 98
+      },
+      {
+        "slot": 7,
+        "rank": 4338,
+        "score": 0.9445533156394958,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0299.npz",
+        "slice_id": 68
+      },
+      {
+        "slot": 8,
+        "rank": 5060,
+        "score": 0.9382696151733398,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0336.npz",
+        "slice_id": 99
+      },
+      {
+        "slot": 9,
+        "rank": 5783,
+        "score": 0.9285009503364563,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0206.npz",
+        "slice_id": 68
+      },
+      {
+        "slot": 10,
+        "rank": 6506,
+        "score": 0.8525556921958923,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AMOS/CT_AMOS_amos_0346.npz",
+        "slice_id": 16
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_Abdomen1K",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_AbdomenAtlas",
+    "status": "ok",
+    "prompt": "Aorta in abdominal CT",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AbdomenAtlas_BDMAP_00000006.npz",
+    "query_slice": 130,
+    "num_same_class_candidates": 1026414,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AbdomenAtlas/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9858262538909912,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00004318.npz",
+        "slice_id": 72
+      },
+      {
+        "slot": 2,
+        "rank": 114047,
+        "score": 0.9295195937156677,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00002903.npz",
+        "slice_id": 212
+      },
+      {
+        "slot": 3,
+        "rank": 228093,
+        "score": 0.9171224236488342,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00006249.npz",
+        "slice_id": 116
+      },
+      {
+        "slot": 4,
+        "rank": 342139,
+        "score": 0.9075934886932373,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00005766.npz",
+        "slice_id": 112
+      },
+      {
+        "slot": 5,
+        "rank": 456185,
+        "score": 0.8995181918144226,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00007969.npz",
+        "slice_id": 471
+      },
+      {
+        "slot": 6,
+        "rank": 570230,
+        "score": 0.8918849229812622,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00008461.npz",
+        "slice_id": 240
+      },
+      {
+        "slot": 7,
+        "rank": 684276,
+        "score": 0.8840319514274597,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00003265.npz",
+        "slice_id": 59
+      },
+      {
+        "slot": 8,
+        "rank": 798322,
+        "score": 0.87481689453125,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00002442.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 9,
+        "rank": 912368,
+        "score": 0.8616275787353516,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00007017.npz",
+        "slice_id": 647
+      },
+      {
+        "slot": 10,
+        "rank": 1026414,
+        "score": 0.7041268944740295,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AbdomenAtlas/CT_AbdomenAtlas_BDMAP_00003749.npz",
+        "slice_id": 173
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_AdrenalTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_Aeropath",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_AirwayTree",
+    "status": "ok",
+    "prompt": "Delineation of bronchial branches within the chest CT",
+    "class_id": 2,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_AirwayTree_ATM_005.npz",
+    "query_slice": 242,
+    "num_same_class_candidates": 102890,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_AirwayTree/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9910821914672852,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_679.npz",
+        "slice_id": 324
+      },
+      {
+        "slot": 2,
+        "rank": 11433,
+        "score": 0.9802560806274414,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_146.npz",
+        "slice_id": 198
+      },
+      {
+        "slot": 3,
+        "rank": 22865,
+        "score": 0.9766905903816223,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_060.npz",
+        "slice_id": 340
+      },
+      {
+        "slot": 4,
+        "rank": 34297,
+        "score": 0.97259521484375,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_108.npz",
+        "slice_id": 209
+      },
+      {
+        "slot": 5,
+        "rank": 45729,
+        "score": 0.9680148363113403,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_274.npz",
+        "slice_id": 88
+      },
+      {
+        "slot": 6,
+        "rank": 57162,
+        "score": 0.9628531336784363,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_600.npz",
+        "slice_id": 386
+      },
+      {
+        "slot": 7,
+        "rank": 68594,
+        "score": 0.9563097953796387,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_501.npz",
+        "slice_id": 98
+      },
+      {
+        "slot": 8,
+        "rank": 80026,
+        "score": 0.9484437704086304,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_212.npz",
+        "slice_id": 268
+      },
+      {
+        "slot": 9,
+        "rank": 91458,
+        "score": 0.9362731575965881,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_255.npz",
+        "slice_id": 433
+      },
+      {
+        "slot": 10,
+        "rank": 102890,
+        "score": 0.8279939293861389,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_AirwayTree/CT_Vessel_AirwayTree_ATM_244.npz",
+        "slice_id": 0
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_Aorta",
+    "status": "ok",
+    "prompt": "Presence of aortic vessel trees detected in whole-body CTA imaging",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_Aorta_AortaD10.npz",
+    "query_slice": 95,
+    "num_same_class_candidates": 16599,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_Aorta/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9650341868400574,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaD12.npz",
+        "slice_id": 38
+      },
+      {
+        "slot": 2,
+        "rank": 1845,
+        "score": 0.8836379647254944,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK4.npz",
+        "slice_id": 249
+      },
+      {
+        "slot": 3,
+        "rank": 3689,
+        "score": 0.8535418510437012,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK1.npz",
+        "slice_id": 567
+      },
+      {
+        "slot": 4,
+        "rank": 5534,
+        "score": 0.8472278118133545,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR7.npz",
+        "slice_id": 362
+      },
+      {
+        "slot": 5,
+        "rank": 7378,
+        "score": 0.8429722189903259,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR13.npz",
+        "slice_id": 457
+      },
+      {
+        "slot": 6,
+        "rank": 9222,
+        "score": 0.8387569785118103,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR8.npz",
+        "slice_id": 600
+      },
+      {
+        "slot": 7,
+        "rank": 11066,
+        "score": 0.8346402645111084,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR7.npz",
+        "slice_id": 792
+      },
+      {
+        "slot": 8,
+        "rank": 12911,
+        "score": 0.8307729959487915,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR11.npz",
+        "slice_id": 167
+      },
+      {
+        "slot": 9,
+        "rank": 14755,
+        "score": 0.8251090049743652,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaR4.npz",
+        "slice_id": 995
+      },
+      {
+        "slot": 10,
+        "rank": 16599,
+        "score": 0.7730394601821899,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Aorta/CT_Vessel_Aorta_AortaK17.npz",
+        "slice_id": 110
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_Aortic-Dissection",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_COVID19-Infection",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_CURVAS",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_ColonTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_DeepLesion",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_HaN-Seg",
+    "status": "ok",
+    "prompt": "CT scan of the head and neck showing the left carotid artery",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_HaN-Seg_case_10.npz",
+    "query_slice": 41,
+    "num_same_class_candidates": 3118,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_HaN-Seg/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9951689839363098,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_24.npz",
+        "slice_id": 54
+      },
+      {
+        "slot": 2,
+        "rank": 347,
+        "score": 0.9883729219436646,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_16.npz",
+        "slice_id": 31
+      },
+      {
+        "slot": 3,
+        "rank": 694,
+        "score": 0.9852389693260193,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_39.npz",
+        "slice_id": 41
+      },
+      {
+        "slot": 4,
+        "rank": 1040,
+        "score": 0.9811484813690186,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_03.npz",
+        "slice_id": 36
+      },
+      {
+        "slot": 5,
+        "rank": 1386,
+        "score": 0.975824773311615,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_21.npz",
+        "slice_id": 106
+      },
+      {
+        "slot": 6,
+        "rank": 1733,
+        "score": 0.9693881273269653,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_40.npz",
+        "slice_id": 104
+      },
+      {
+        "slot": 7,
+        "rank": 2079,
+        "score": 0.9618288278579712,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_30.npz",
+        "slice_id": 32
+      },
+      {
+        "slot": 8,
+        "rank": 2425,
+        "score": 0.9476327896118164,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_04.npz",
+        "slice_id": 2
+      },
+      {
+        "slot": 9,
+        "rank": 2772,
+        "score": 0.9330011010169983,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_13.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 10,
+        "rank": 3118,
+        "score": 0.8825860023498535,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_HaN-Seg/CT_HaN-Seg_case_08.npz",
+        "slice_id": 1
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_KidneyTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_LiverTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_LungLesion",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 16
+  },
+  {
+    "dataset": "CT__CT_Lungs",
+    "status": "ok",
+    "prompt": "Left pulmonary structure identified via thoracic computed tomography",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_LungMasks_LUNG1-005.npz",
+    "query_slice": 34,
+    "num_same_class_candidates": 37817,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_Lungs/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9884922504425049,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-055.npz",
+        "slice_id": 41
+      },
+      {
+        "slot": 2,
+        "rank": 4203,
+        "score": 0.9696829319000244,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-067.npz",
+        "slice_id": 34
+      },
+      {
+        "slot": 3,
+        "rank": 8405,
+        "score": 0.961708128452301,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-046.npz",
+        "slice_id": 59
+      },
+      {
+        "slot": 4,
+        "rank": 12606,
+        "score": 0.9547234773635864,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-387.npz",
+        "slice_id": 39
+      },
+      {
+        "slot": 5,
+        "rank": 16808,
+        "score": 0.9486085176467896,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_084.npz",
+        "slice_id": 153
+      },
+      {
+        "slot": 6,
+        "rank": 21010,
+        "score": 0.9424428343772888,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_080.npz",
+        "slice_id": 276
+      },
+      {
+        "slot": 7,
+        "rank": 25212,
+        "score": 0.9355986714363098,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-395.npz",
+        "slice_id": 2
+      },
+      {
+        "slot": 8,
+        "rank": 29413,
+        "score": 0.9277746081352234,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_LUNG1-121.npz",
+        "slice_id": 11
+      },
+      {
+        "slot": 9,
+        "rank": 33615,
+        "score": 0.9158536791801453,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_080.npz",
+        "slice_id": 338
+      },
+      {
+        "slot": 10,
+        "rank": 37817,
+        "score": 0.8440670967102051,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_Lungs/CT_LungMasks_lung_093.npz",
+        "slice_id": 2
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_LymphNode",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_MedSeg",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_MedSegIVC",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_MedSegLiver",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_PancreasTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_SegRap_HeadNeckTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_ThoracicOrgans-TCIA-LCTSC",
+    "status": "ok",
+    "prompt": "Esophageal structure identified via thoracic computed tomography",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TCIA-LCTSC_LCTSC-Test-S2-103.npz",
+    "query_slice": 65,
+    "num_same_class_candidates": 4213,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_ThoracicOrgans-TCIA-LCTSC/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9856148958206177,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S2-201.npz",
+        "slice_id": 73
+      },
+      {
+        "slot": 2,
+        "rank": 469,
+        "score": 0.9745908975601196,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S2-001.npz",
+        "slice_id": 85
+      },
+      {
+        "slot": 3,
+        "rank": 937,
+        "score": 0.958764374256134,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S2-202.npz",
+        "slice_id": 102
+      },
+      {
+        "slot": 4,
+        "rank": 1405,
+        "score": 0.9410682320594788,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S2-002.npz",
+        "slice_id": 124
+      },
+      {
+        "slot": 5,
+        "rank": 1873,
+        "score": 0.9329273700714111,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-011.npz",
+        "slice_id": 77
+      },
+      {
+        "slot": 6,
+        "rank": 2341,
+        "score": 0.9255075454711914,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-104.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 7,
+        "rank": 2809,
+        "score": 0.9187161922454834,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-203.npz",
+        "slice_id": 12
+      },
+      {
+        "slot": 8,
+        "rank": 3277,
+        "score": 0.9111208319664001,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-102.npz",
+        "slice_id": 20
+      },
+      {
+        "slot": 9,
+        "rank": 3745,
+        "score": 0.8978866338729858,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-008.npz",
+        "slice_id": 165
+      },
+      {
+        "slot": 10,
+        "rank": 4213,
+        "score": 0.8594108819961548,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-008.npz",
+        "slice_id": 189
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_TopCoW24",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "CT__CT_TotalSeg-vertebrae",
+    "status": "ok",
+    "prompt": "Sacrum segmentation in whole body CT",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_totalseg-vertebrae_s0011.npz",
+    "query_slice": 50,
+    "num_same_class_candidates": 34159,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg-vertebrae/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9880170822143555,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0072.npz",
+        "slice_id": 38
+      },
+      {
+        "slot": 2,
+        "rank": 3796,
+        "score": 0.9713610410690308,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0913.npz",
+        "slice_id": 82
+      },
+      {
+        "slot": 3,
+        "rank": 7592,
+        "score": 0.9662138223648071,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s1405.npz",
+        "slice_id": 41
+      },
+      {
+        "slot": 4,
+        "rank": 11387,
+        "score": 0.962203860282898,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s1187.npz",
+        "slice_id": 73
+      },
+      {
+        "slot": 5,
+        "rank": 15182,
+        "score": 0.958058774471283,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0227.npz",
+        "slice_id": 77
+      },
+      {
+        "slot": 6,
+        "rank": 18978,
+        "score": 0.9539961814880371,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0545.npz",
+        "slice_id": 5
+      },
+      {
+        "slot": 7,
+        "rank": 22773,
+        "score": 0.9492865204811096,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0584.npz",
+        "slice_id": 49
+      },
+      {
+        "slot": 8,
+        "rank": 26568,
+        "score": 0.9433630108833313,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0639.npz",
+        "slice_id": 19
+      },
+      {
+        "slot": 9,
+        "rank": 30364,
+        "score": 0.9332543611526489,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0151.npz",
+        "slice_id": 85
+      },
+      {
+        "slot": 10,
+        "rank": 34159,
+        "score": 0.7999434471130371,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg-vertebrae/CT_totalseg-vertebrae_s0191.npz",
+        "slice_id": 34
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_TotalSeg_cardiac",
+    "status": "ok",
+    "prompt": "Aorta in whole body CT",
+    "class_id": 2,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_cardiac_s0036.npz",
+    "query_slice": 7,
+    "num_same_class_candidates": 130904,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_cardiac/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9620198011398315,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0526.npz",
+        "slice_id": 32
+      },
+      {
+        "slot": 2,
+        "rank": 14546,
+        "score": 0.8613897562026978,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s1135.npz",
+        "slice_id": 331
+      },
+      {
+        "slot": 3,
+        "rank": 29091,
+        "score": 0.8512405157089233,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0329.npz",
+        "slice_id": 151
+      },
+      {
+        "slot": 4,
+        "rank": 43635,
+        "score": 0.8446140885353088,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0674.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 5,
+        "rank": 58180,
+        "score": 0.8389644622802734,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0476.npz",
+        "slice_id": 150
+      },
+      {
+        "slot": 6,
+        "rank": 72725,
+        "score": 0.8336138725280762,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s1384.npz",
+        "slice_id": 144
+      },
+      {
+        "slot": 7,
+        "rank": 87270,
+        "score": 0.8278347253799438,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0108.npz",
+        "slice_id": 263
+      },
+      {
+        "slot": 8,
+        "rank": 101814,
+        "score": 0.8210235834121704,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0975.npz",
+        "slice_id": 48
+      },
+      {
+        "slot": 9,
+        "rank": 116359,
+        "score": 0.8112961649894714,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0355.npz",
+        "slice_id": 247
+      },
+      {
+        "slot": 10,
+        "rank": 130904,
+        "score": 0.6987400054931641,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_cardiac/CT_TotalSeg_cardiac_s0424.npz",
+        "slice_id": 15
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_TotalSeg_muscles",
+    "status": "ok",
+    "prompt": "Left femur delineation in whole body CT imaging",
+    "class_id": 7,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_muscles_s0016.npz",
+    "query_slice": 34,
+    "num_same_class_candidates": 35763,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_muscles/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9897629618644714,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1379.npz",
+        "slice_id": 32
+      },
+      {
+        "slot": 2,
+        "rank": 3975,
+        "score": 0.9711257815361023,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0188.npz",
+        "slice_id": 77
+      },
+      {
+        "slot": 3,
+        "rank": 7948,
+        "score": 0.9627289772033691,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1405.npz",
+        "slice_id": 59
+      },
+      {
+        "slot": 4,
+        "rank": 11922,
+        "score": 0.9563735723495483,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0257.npz",
+        "slice_id": 60
+      },
+      {
+        "slot": 5,
+        "rank": 15895,
+        "score": 0.9493933320045471,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0341.npz",
+        "slice_id": 7
+      },
+      {
+        "slot": 6,
+        "rank": 19869,
+        "score": 0.9419394135475159,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0096.npz",
+        "slice_id": 54
+      },
+      {
+        "slot": 7,
+        "rank": 23842,
+        "score": 0.9331744909286499,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0484.npz",
+        "slice_id": 75
+      },
+      {
+        "slot": 8,
+        "rank": 27816,
+        "score": 0.919372022151947,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s1103.npz",
+        "slice_id": 303
+      },
+      {
+        "slot": 9,
+        "rank": 31789,
+        "score": 0.8982940912246704,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0561.npz",
+        "slice_id": 65
+      },
+      {
+        "slot": 10,
+        "rank": 35763,
+        "score": 0.7767618894577026,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_muscles/CT_TotalSeg_muscles_s0208.npz",
+        "slice_id": 127
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_TotalSeg_organs",
+    "status": "ok",
+    "prompt": "Spleen delineation in whole body CT imaging",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_organs_s0006.npz",
+    "query_slice": 201,
+    "num_same_class_candidates": 37910,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_organs/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9703432321548462,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0450.npz",
+        "slice_id": 199
+      },
+      {
+        "slot": 2,
+        "rank": 4213,
+        "score": 0.9378789663314819,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0440.npz",
+        "slice_id": 208
+      },
+      {
+        "slot": 3,
+        "rank": 8425,
+        "score": 0.9287190437316895,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0680.npz",
+        "slice_id": 228
+      },
+      {
+        "slot": 4,
+        "rank": 12637,
+        "score": 0.9214748740196228,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0365.npz",
+        "slice_id": 32
+      },
+      {
+        "slot": 5,
+        "rank": 16849,
+        "score": 0.9142521619796753,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s1329.npz",
+        "slice_id": 24
+      },
+      {
+        "slot": 6,
+        "rank": 21062,
+        "score": 0.906191885471344,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0536.npz",
+        "slice_id": 206
+      },
+      {
+        "slot": 7,
+        "rank": 25274,
+        "score": 0.8968123197555542,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0206.npz",
+        "slice_id": 205
+      },
+      {
+        "slot": 8,
+        "rank": 29486,
+        "score": 0.8858124613761902,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0979.npz",
+        "slice_id": 255
+      },
+      {
+        "slot": 9,
+        "rank": 33698,
+        "score": 0.8676266670227051,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0452.npz",
+        "slice_id": 34
+      },
+      {
+        "slot": 10,
+        "rank": 37910,
+        "score": 0.688373863697052,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0424.npz",
+        "slice_id": 32
+      }
+    ]
+  },
+  {
+    "dataset": "CT__CT_WholeBodyTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_AMOS",
+    "status": "ok",
+    "prompt": "Splenic parenchyma characterized by abdominal MRI",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_AMOSMR_amos_0530.npz",
+    "query_slice": 32,
+    "num_same_class_candidates": 2697,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_AMOS/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9476967453956604,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0556.npz",
+        "slice_id": 41
+      },
+      {
+        "slot": 2,
+        "rank": 301,
+        "score": 0.9168278574943542,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0563.npz",
+        "slice_id": 36
+      },
+      {
+        "slot": 3,
+        "rank": 600,
+        "score": 0.8955158591270447,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0572.npz",
+        "slice_id": 46
+      },
+      {
+        "slot": 4,
+        "rank": 900,
+        "score": 0.8740037083625793,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0600.npz",
+        "slice_id": 63
+      },
+      {
+        "slot": 5,
+        "rank": 1199,
+        "score": 0.8596274256706238,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0596.npz",
+        "slice_id": 222
+      },
+      {
+        "slot": 6,
+        "rank": 1499,
+        "score": 0.8521683812141418,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0588.npz",
+        "slice_id": 250
+      },
+      {
+        "slot": 7,
+        "rank": 1798,
+        "score": 0.8417897820472717,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0583.npz",
+        "slice_id": 130
+      },
+      {
+        "slot": 8,
+        "rank": 2098,
+        "score": 0.8300063610076904,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0578.npz",
+        "slice_id": 155
+      },
+      {
+        "slot": 9,
+        "rank": 2397,
+        "score": 0.8181102275848389,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0578.npz",
+        "slice_id": 216
+      },
+      {
+        "slot": 10,
+        "rank": 2697,
+        "score": 0.7560591697692871,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_AMOS/MR_AMOSMR_amos_0508.npz",
+        "slice_id": 91
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_BraTS-T1c",
+    "status": "ok",
+    "prompt": "Visualization of non-enhancing tumor core in head post-contrast T1-weighted MR",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T1c_bratsgli_0017.npz",
+    "query_slice": 40,
+    "num_same_class_candidates": 9472,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T1c/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9785837531089783,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0025.npz",
+        "slice_id": 48
+      },
+      {
+        "slot": 2,
+        "rank": 1053,
+        "score": 0.9578855633735657,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_1156.npz",
+        "slice_id": 42
+      },
+      {
+        "slot": 3,
+        "rank": 2106,
+        "score": 0.952020525932312,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_1133.npz",
+        "slice_id": 53
+      },
+      {
+        "slot": 4,
+        "rank": 3158,
+        "score": 0.9479080438613892,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_1321.npz",
+        "slice_id": 28
+      },
+      {
+        "slot": 5,
+        "rank": 4210,
+        "score": 0.9443859457969666,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0507.npz",
+        "slice_id": 20
+      },
+      {
+        "slot": 6,
+        "rank": 5263,
+        "score": 0.9412326216697693,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_1149.npz",
+        "slice_id": 23
+      },
+      {
+        "slot": 7,
+        "rank": 6315,
+        "score": 0.9374343156814575,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0241.npz",
+        "slice_id": 37
+      },
+      {
+        "slot": 8,
+        "rank": 7367,
+        "score": 0.9332828521728516,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0881.npz",
+        "slice_id": 72
+      },
+      {
+        "slot": 9,
+        "rank": 8420,
+        "score": 0.9262422323226929,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0415.npz",
+        "slice_id": 45
+      },
+      {
+        "slot": 10,
+        "rank": 9472,
+        "score": 0.8889983892440796,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1c/MR_BraTS-T1c_bratsgli_0819.npz",
+        "slice_id": 14
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_BraTS-T1n",
+    "status": "ok",
+    "prompt": "Non-enhancing tumor core observed in head MR naive T1",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T1n_bratsgli_0032.npz",
+    "query_slice": 46,
+    "num_same_class_candidates": 9615,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T1n/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.986680269241333,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_1135.npz",
+        "slice_id": 21
+      },
+      {
+        "slot": 2,
+        "rank": 1069,
+        "score": 0.9607610702514648,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0937.npz",
+        "slice_id": 30
+      },
+      {
+        "slot": 3,
+        "rank": 2137,
+        "score": 0.9545181393623352,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0834.npz",
+        "slice_id": 41
+      },
+      {
+        "slot": 4,
+        "rank": 3206,
+        "score": 0.9499996304512024,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0134.npz",
+        "slice_id": 53
+      },
+      {
+        "slot": 5,
+        "rank": 4274,
+        "score": 0.9461844563484192,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0998.npz",
+        "slice_id": 48
+      },
+      {
+        "slot": 6,
+        "rank": 5342,
+        "score": 0.9422839879989624,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0275.npz",
+        "slice_id": 58
+      },
+      {
+        "slot": 7,
+        "rank": 6410,
+        "score": 0.9381110668182373,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0613.npz",
+        "slice_id": 33
+      },
+      {
+        "slot": 8,
+        "rank": 7479,
+        "score": 0.9321499466896057,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_1202.npz",
+        "slice_id": 73
+      },
+      {
+        "slot": 9,
+        "rank": 8547,
+        "score": 0.923736572265625,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0385.npz",
+        "slice_id": 65
+      },
+      {
+        "slot": 10,
+        "rank": 9615,
+        "score": 0.8683053851127625,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T1n/MR_BraTS-T1n_bratsgli_0689.npz",
+        "slice_id": 60
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_BraTS-T2f",
+    "status": "ok",
+    "prompt": "Surrounding non-enhancing FLAIR hyperintensity in head MR T2 FLAIR",
+    "class_id": 2,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T2f_bratsgli_0006.npz",
+    "query_slice": 25,
+    "num_same_class_candidates": 70183,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T2f/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9964056611061096,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0004.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 2,
+        "rank": 7799,
+        "score": 0.9685418009757996,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0834.npz",
+        "slice_id": 16
+      },
+      {
+        "slot": 3,
+        "rank": 15597,
+        "score": 0.961209774017334,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0901.npz",
+        "slice_id": 29
+      },
+      {
+        "slot": 4,
+        "rank": 23395,
+        "score": 0.9557222127914429,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_1138.npz",
+        "slice_id": 81
+      },
+      {
+        "slot": 5,
+        "rank": 31193,
+        "score": 0.9501086473464966,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_1259.npz",
+        "slice_id": 77
+      },
+      {
+        "slot": 6,
+        "rank": 38991,
+        "score": 0.9439975023269653,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0408.npz",
+        "slice_id": 58
+      },
+      {
+        "slot": 7,
+        "rank": 46789,
+        "score": 0.9373818635940552,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0392.npz",
+        "slice_id": 44
+      },
+      {
+        "slot": 8,
+        "rank": 54587,
+        "score": 0.9298651814460754,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0248.npz",
+        "slice_id": 65
+      },
+      {
+        "slot": 9,
+        "rank": 62385,
+        "score": 0.9188748002052307,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0459.npz",
+        "slice_id": 32
+      },
+      {
+        "slot": 10,
+        "rank": 70183,
+        "score": 0.8527251482009888,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2f/MR_BraTS-T2f_bratsgli_0796.npz",
+        "slice_id": 91
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_BraTS-T2w",
+    "status": "ok",
+    "prompt": "Identification of surrounding non-enhancing FLAIR hyperintensity in head T2 weighted MR",
+    "class_id": 2,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_BraTS-T2w_bratsgli_0006.npz",
+    "query_slice": 25,
+    "num_same_class_candidates": 71578,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_BraTS-T2w/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9951683282852173,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0004.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 2,
+        "rank": 7954,
+        "score": 0.9714654088020325,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0311.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 3,
+        "rank": 15907,
+        "score": 0.9640479683876038,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0589.npz",
+        "slice_id": 36
+      },
+      {
+        "slot": 4,
+        "rank": 23860,
+        "score": 0.959174633026123,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0877.npz",
+        "slice_id": 19
+      },
+      {
+        "slot": 5,
+        "rank": 31813,
+        "score": 0.9547872543334961,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0855.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 6,
+        "rank": 39766,
+        "score": 0.9503995776176453,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0080.npz",
+        "slice_id": 27
+      },
+      {
+        "slot": 7,
+        "rank": 47719,
+        "score": 0.9453454613685608,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0778.npz",
+        "slice_id": 4
+      },
+      {
+        "slot": 8,
+        "rank": 55672,
+        "score": 0.9390684366226196,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0964.npz",
+        "slice_id": 34
+      },
+      {
+        "slot": 9,
+        "rank": 63625,
+        "score": 0.9290731549263,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0514.npz",
+        "slice_id": 5
+      },
+      {
+        "slot": 10,
+        "rank": 71578,
+        "score": 0.8510236740112305,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_BraTS-T2w/MR_BraTS-T2w_bratsgli_0755.npz",
+        "slice_id": 53
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_CHAOS-T1",
+    "status": "ok",
+    "prompt": "Liver mapped through magnetic resonance T1 imaging of the abdomen",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_CHAOS-T1_20_T1DUAL.npz",
+    "query_slice": 11,
+    "num_same_class_candidates": 377,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_CHAOS-T1/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9775478839874268,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_13_T1DUAL.npz",
+        "slice_id": 16
+      },
+      {
+        "slot": 2,
+        "rank": 43,
+        "score": 0.9538279175758362,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_15_T1DUAL.npz",
+        "slice_id": 16
+      },
+      {
+        "slot": 3,
+        "rank": 85,
+        "score": 0.9484926462173462,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_2_T1DUAL.npz",
+        "slice_id": 6
+      },
+      {
+        "slot": 4,
+        "rank": 126,
+        "score": 0.9422433376312256,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_37_T1DUAL.npz",
+        "slice_id": 10
+      },
+      {
+        "slot": 5,
+        "rank": 168,
+        "score": 0.9359552264213562,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_10_T1DUAL.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 6,
+        "rank": 210,
+        "score": 0.9286290407180786,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_19_T1DUAL.npz",
+        "slice_id": 19
+      },
+      {
+        "slot": 7,
+        "rank": 252,
+        "score": 0.9222297072410583,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_10_T1DUAL.npz",
+        "slice_id": 13
+      },
+      {
+        "slot": 8,
+        "rank": 293,
+        "score": 0.9129911661148071,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_39_T1DUAL.npz",
+        "slice_id": 19
+      },
+      {
+        "slot": 9,
+        "rank": 335,
+        "score": 0.9042902588844299,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_36_T1DUAL.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 10,
+        "rank": 377,
+        "score": 0.849913477897644,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T1/MR_CHAOS-T1_39_T1DUAL.npz",
+        "slice_id": 0
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_CHAOS-T2",
+    "status": "ok",
+    "prompt": "Liver mapped through magnetic resonance imaging of the abdomen",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_CHAOS-T2_34_T2SPIR.npz",
+    "query_slice": 15,
+    "num_same_class_candidates": 309,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_CHAOS-T2/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9864748120307922,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_39_T2SPIR.npz",
+        "slice_id": 15
+      },
+      {
+        "slot": 2,
+        "rank": 35,
+        "score": 0.9725183248519897,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_31_T2SPIR.npz",
+        "slice_id": 10
+      },
+      {
+        "slot": 3,
+        "rank": 69,
+        "score": 0.9678886532783508,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_21_T2SPIR.npz",
+        "slice_id": 13
+      },
+      {
+        "slot": 4,
+        "rank": 104,
+        "score": 0.9648354053497314,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_21_T2SPIR.npz",
+        "slice_id": 16
+      },
+      {
+        "slot": 5,
+        "rank": 138,
+        "score": 0.9616435170173645,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_39_T2SPIR.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 6,
+        "rank": 172,
+        "score": 0.9577704071998596,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_22_T2SPIR.npz",
+        "slice_id": 23
+      },
+      {
+        "slot": 7,
+        "rank": 206,
+        "score": 0.9535572528839111,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_1_T2SPIR.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 8,
+        "rank": 241,
+        "score": 0.9440199732780457,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_32_T2SPIR.npz",
+        "slice_id": 8
+      },
+      {
+        "slot": 9,
+        "rank": 275,
+        "score": 0.9303905963897705,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_33_T2SPIR.npz",
+        "slice_id": 14
+      },
+      {
+        "slot": 10,
+        "rank": 309,
+        "score": 0.9006529450416565,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_CHAOS-T2/MR_CHAOS-T2_36_T2SPIR.npz",
+        "slice_id": 2
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_CervicalCancer",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_EMIDEC",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_HNTS-MRG_HeadTumor",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_HVSMR",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_HeadHaN",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_Heart_ACDC",
+    "status": "ok",
+    "prompt": "Right ventricle cavity mapping in chest MR acquisitions",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_heart-ACDC_ACDC_patient006_frame01_lvrv.npz",
+    "query_slice": 5,
+    "num_same_class_candidates": 1837,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_Heart_ACDC/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9986283779144287,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient006_frame16.npz",
+        "slice_id": 5
+      },
+      {
+        "slot": 2,
+        "rank": 205,
+        "score": 0.9340436458587646,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient045_frame13.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 3,
+        "rank": 409,
+        "score": 0.9266071319580078,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient131_frame01.npz",
+        "slice_id": 7
+      },
+      {
+        "slot": 4,
+        "rank": 613,
+        "score": 0.9208729863166809,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient060_frame01.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 5,
+        "rank": 817,
+        "score": 0.9157570004463196,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient097_frame01.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 6,
+        "rank": 1021,
+        "score": 0.9100240468978882,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient116_frame09.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 7,
+        "rank": 1225,
+        "score": 0.9036599397659302,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient059_frame09.npz",
+        "slice_id": 6
+      },
+      {
+        "slot": 8,
+        "rank": 1429,
+        "score": 0.8939526081085205,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient111_frame01.npz",
+        "slice_id": 4
+      },
+      {
+        "slot": 9,
+        "rank": 1633,
+        "score": 0.874421238899231,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient135_frame01.npz",
+        "slice_id": 0
+      },
+      {
+        "slot": 10,
+        "rank": 1837,
+        "score": 0.8005531430244446,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_Heart_ACDC/MR_heart-ACDC_ACDC_patient140_frame01.npz",
+        "slice_id": 0
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_IBD",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_ISLES_ADC",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 23
+  },
+  {
+    "dataset": "MRI__MR_ISLES_DWI",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 23
+  },
+  {
+    "dataset": "MRI__MR_LeftAtrium",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_LiverTumor_LLD",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_ProstateADC",
+    "status": "ok",
+    "prompt": "Transition zone analysis in ADC-weighted pelvis MR scans",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_ProstateADC_ADC-MSD-prostate_06.npz",
+    "query_slice": 8,
+    "num_same_class_candidates": 2927,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_ProstateADC/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9481868743896484,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-MSD-prostate_19.npz",
+        "slice_id": 7
+      },
+      {
+        "slot": 2,
+        "rank": 326,
+        "score": 0.8622506260871887,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0118.npz",
+        "slice_id": 11
+      },
+      {
+        "slot": 3,
+        "rank": 651,
+        "score": 0.8436429500579834,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0302.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 4,
+        "rank": 976,
+        "score": 0.8324747085571289,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0213.npz",
+        "slice_id": 13
+      },
+      {
+        "slot": 5,
+        "rank": 1301,
+        "score": 0.8242801427841187,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0033.npz",
+        "slice_id": 0
+      },
+      {
+        "slot": 6,
+        "rank": 1627,
+        "score": 0.8170017004013062,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0227.npz",
+        "slice_id": 11
+      },
+      {
+        "slot": 7,
+        "rank": 1952,
+        "score": 0.8082308173179626,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0185.npz",
+        "slice_id": 5
+      },
+      {
+        "slot": 8,
+        "rank": 2277,
+        "score": 0.7982318997383118,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0140.npz",
+        "slice_id": 12
+      },
+      {
+        "slot": 9,
+        "rank": 2602,
+        "score": 0.7832952737808228,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-ProstateX-0115.npz",
+        "slice_id": 1
+      },
+      {
+        "slot": 10,
+        "rank": 2927,
+        "score": 0.6864325404167175,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateADC/MR_ProstateADC_ADC-MSD-prostate_00.npz",
+        "slice_id": 0
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_ProstateT2",
+    "status": "ok",
+    "prompt": "Zonal characterization of the prostate using pelvis T2 MRI protocols",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_ProstateT2_NCI-Prostate3T-01-0018.npz",
+    "query_slice": 5,
+    "num_same_class_candidates": 4649,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_ProstateT2/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9773316383361816,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0022.npz",
+        "slice_id": 4
+      },
+      {
+        "slot": 2,
+        "rank": 517,
+        "score": 0.9482925534248352,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0003.npz",
+        "slice_id": 2
+      },
+      {
+        "slot": 3,
+        "rank": 1034,
+        "score": 0.9399858713150024,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_NCI-Prostate3T-01-0025.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 4,
+        "rank": 1550,
+        "score": 0.9323680400848389,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0246_4.npz",
+        "slice_id": 3
+      },
+      {
+        "slot": 5,
+        "rank": 2067,
+        "score": 0.9227737188339233,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0132.npz",
+        "slice_id": 11
+      },
+      {
+        "slot": 6,
+        "rank": 2583,
+        "score": 0.9117112755775452,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0187.npz",
+        "slice_id": 6
+      },
+      {
+        "slot": 7,
+        "rank": 3100,
+        "score": 0.8997740149497986,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0135.npz",
+        "slice_id": 0
+      },
+      {
+        "slot": 8,
+        "rank": 3616,
+        "score": 0.8876288533210754,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0266_4.npz",
+        "slice_id": 0
+      },
+      {
+        "slot": 9,
+        "rank": 4133,
+        "score": 0.8670880794525146,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_ProstateT2_T2-ProstateX-0137.npz",
+        "slice_id": 12
+      },
+      {
+        "slot": 10,
+        "rank": 4649,
+        "score": 0.7914772033691406,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_ProstateT2/MR_QIN-PROSTATE-Prostate_PCAMPMRI-00006_1_1_MR.npz",
+        "slice_id": 0
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_QIN-PROSTATE-Lesion",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 6
+  },
+  {
+    "dataset": "MRI__MR_RESECT",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_SegThy",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_Spider_IVD",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_Spider_Spine",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_Spider_Vertebrae",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_Spine2014",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_T1c_crossMoDA_Tumor_Cochlea",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_TopCoW24",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "MRI__MR_TotalSeg",
+    "status": "ok",
+    "prompt": "MR imaging of the spleen in the whole body region",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/MR_totalseg_mr_s0001.npz",
+    "query_slice": 41,
+    "num_same_class_candidates": 3691,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/MRI__MR_TotalSeg/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9484057426452637,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0180.npz",
+        "slice_id": 42
+      },
+      {
+        "slot": 2,
+        "rank": 411,
+        "score": 0.904710054397583,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0195.npz",
+        "slice_id": 42
+      },
+      {
+        "slot": 3,
+        "rank": 821,
+        "score": 0.887316107749939,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0015.npz",
+        "slice_id": 105
+      },
+      {
+        "slot": 4,
+        "rank": 1231,
+        "score": 0.8743908405303955,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0289.npz",
+        "slice_id": 28
+      },
+      {
+        "slot": 5,
+        "rank": 1641,
+        "score": 0.851665198802948,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0010.npz",
+        "slice_id": 114
+      },
+      {
+        "slot": 6,
+        "rank": 2051,
+        "score": 0.8000409603118896,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0131.npz",
+        "slice_id": 43
+      },
+      {
+        "slot": 7,
+        "rank": 2461,
+        "score": 0.7738946676254272,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0244.npz",
+        "slice_id": 505
+      },
+      {
+        "slot": 8,
+        "rank": 2871,
+        "score": 0.7588748931884766,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0244.npz",
+        "slice_id": 496
+      },
+      {
+        "slot": 9,
+        "rank": 3281,
+        "score": 0.741174578666687,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0245.npz",
+        "slice_id": 253
+      },
+      {
+        "slot": 10,
+        "rank": 3691,
+        "score": 0.6751070022583008,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/MRI/MR_TotalSeg/MR_totalseg_mr_s0035.npz",
+        "slice_id": 158
+      }
+    ]
+  },
+  {
+    "dataset": "MRI__MR_WMH_FLAIR",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 17
+  },
+  {
+    "dataset": "MRI__MR_WMH_T1",
+    "status": "skipped",
+    "reason": "no positive query class also present in index",
+    "matched_test_files": 17
+  },
+  {
+    "dataset": "Microscopy__Microscopy_AxonEM",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_MUCIC-HL60",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_NIS3D",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_SELMA3D_ADplaques",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_SELMA3D_neural_activity_marker",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_SELMA3D_nuceus",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_SELMA3D_vessel",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_cremi",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_nucmm",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_urocell_Endolysosomes",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "Microscopy__Microscopy_urocell_Mitochondria",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "PET__autoPET",
+    "status": "ok",
+    "prompt": "Lesion segmentation in whole body PET",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/PET_autoPET_psma_d221fa198555e92e_2017-10-22.npz",
+    "query_slice": 321,
+    "num_same_class_candidates": 12,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/PET__autoPET/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.94683837890625,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 199
+      },
+      {
+        "slot": 2,
+        "rank": 2,
+        "score": 0.9452407956123352,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 204
+      },
+      {
+        "slot": 3,
+        "rank": 3,
+        "score": 0.9449952840805054,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 203
+      },
+      {
+        "slot": 4,
+        "rank": 5,
+        "score": 0.944915771484375,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 200
+      },
+      {
+        "slot": 5,
+        "rank": 6,
+        "score": 0.9439116716384888,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 207
+      },
+      {
+        "slot": 6,
+        "rank": 7,
+        "score": 0.943860650062561,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 201
+      },
+      {
+        "slot": 7,
+        "rank": 8,
+        "score": 0.9436966776847839,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+        "slice_id": 206
+      },
+      {
+        "slot": 8,
+        "rank": 10,
+        "score": 0.9303410649299622,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+        "slice_id": 75
+      },
+      {
+        "slot": 9,
+        "rank": 11,
+        "score": 0.9299471974372864,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+        "slice_id": 74
+      },
+      {
+        "slot": 10,
+        "rank": 12,
+        "score": 0.9270559549331665,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+        "slice_id": 76
+      }
+    ]
+  },
+  {
+    "dataset": "US3D__US_Cardiac",
+    "status": "ok",
+    "prompt": "Cardiac Ultrasound depicting left ventricular chamber",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/US_Cardiac_patient0027_2CH_half_sequence.npz",
+    "query_slice": 9,
+    "num_same_class_candidates": 14638,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/US3D__US_Cardiac/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9807075262069702,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0315_2CH_half_sequence.npz",
+        "slice_id": 4
+      },
+      {
+        "slot": 2,
+        "rank": 1627,
+        "score": 0.9656531810760498,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0305_4CH_half_sequence.npz",
+        "slice_id": 10
+      },
+      {
+        "slot": 3,
+        "rank": 3254,
+        "score": 0.9607320427894592,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0327_4CH_half_sequence.npz",
+        "slice_id": 12
+      },
+      {
+        "slot": 4,
+        "rank": 4880,
+        "score": 0.9571126103401184,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0184_4CH_half_sequence.npz",
+        "slice_id": 17
+      },
+      {
+        "slot": 5,
+        "rank": 6506,
+        "score": 0.9535542726516724,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0078_2CH_half_sequence.npz",
+        "slice_id": 13
+      },
+      {
+        "slot": 6,
+        "rank": 8133,
+        "score": 0.9498825073242188,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0366_2CH_half_sequence.npz",
+        "slice_id": 10
+      },
+      {
+        "slot": 7,
+        "rank": 9759,
+        "score": 0.9460001587867737,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0292_2CH_half_sequence.npz",
+        "slice_id": 20
+      },
+      {
+        "slot": 8,
+        "rank": 11385,
+        "score": 0.9412611126899719,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0393_4CH_half_sequence.npz",
+        "slice_id": 8
+      },
+      {
+        "slot": 9,
+        "rank": 13012,
+        "score": 0.9345779418945312,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0207_2CH_half_sequence.npz",
+        "slice_id": 7
+      },
+      {
+        "slot": 10,
+        "rank": 14638,
+        "score": 0.8932557106018066,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Cardiac/US_Cardiac_patient0147_2CH_half_sequence.npz",
+        "slice_id": 12
+      }
+    ]
+  },
+  {
+    "dataset": "US3D__US_Low-limb-Leg",
+    "status": "ok",
+    "prompt": "Ultrasound-based localization of the Soleus in the low-limb leg",
+    "class_id": 1,
+    "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/US_Low-limb-Leg10.npz",
+    "query_slice": 610,
+    "num_same_class_candidates": 28468,
+    "sampling": "even ranks from most similar to least similar within same class_id",
+    "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/US3D__US_Low-limb-Leg/multi_ref_quantile_grid.png",
+    "references": [
+      {
+        "slot": 1,
+        "rank": 1,
+        "score": 0.9865752458572388,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg13.npz",
+        "slice_id": 711
+      },
+      {
+        "slot": 2,
+        "rank": 3164,
+        "score": 0.9765936732292175,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg25.npz",
+        "slice_id": 182
+      },
+      {
+        "slot": 3,
+        "rank": 6327,
+        "score": 0.9735316038131714,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg41.npz",
+        "slice_id": 485
+      },
+      {
+        "slot": 4,
+        "rank": 9490,
+        "score": 0.9713457226753235,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg33.npz",
+        "slice_id": 338
+      },
+      {
+        "slot": 5,
+        "rank": 12653,
+        "score": 0.9689586758613586,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg23.npz",
+        "slice_id": 680
+      },
+      {
+        "slot": 6,
+        "rank": 15816,
+        "score": 0.9660520553588867,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg04.npz",
+        "slice_id": 578
+      },
+      {
+        "slot": 7,
+        "rank": 18979,
+        "score": 0.9614017605781555,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg21.npz",
+        "slice_id": 751
+      },
+      {
+        "slot": 8,
+        "rank": 22142,
+        "score": 0.9552347660064697,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg20.npz",
+        "slice_id": 269
+      },
+      {
+        "slot": 9,
+        "rank": 25305,
+        "score": 0.9477616548538208,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg31.npz",
+        "slice_id": 1089
+      },
+      {
+        "slot": 10,
+        "rank": 28468,
+        "score": 0.8928759098052979,
+        "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/US3D/US_Low-limb-Leg/US_Low-limb-Leg01.npz",
+        "slice_id": 987
+      }
+    ]
+  },
+  {
+    "dataset": "US3D__US_RESECT",
+    "status": "skipped",
+    "reason": "no matching test files"
+  },
+  {
+    "dataset": "US3D__US_SegThy",
+    "status": "skipped",
+    "reason": "no matching test files"
+  }
+]

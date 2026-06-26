@@ -314,13 +314,43 @@ reference attention 方向有信号，特别是在 BraTS 和部分非 BraTS 低 
 
 ## 下一步必须改的点
 
-优先级 1：target-aware retrieval。
+优先级 1：text-constrained full-image retrieval。
 
 ```text
-先用 text-only/coarse mask 得到 query 目标区域。
-用目标区域 feature 检索 reference mask 内 feature。
-不要只用整图 GAP 相似度。
+测试时不能使用 query GT 目标区域。
+coarse mask 也不能作为强检索依据，否则会把 text-only 的错误闭环放大。
+
+正式方案先采用：
+text prompt / label 过滤类别
+query 全图 2.5D feature 检索同类 reference
+reference mask 只用于 reference 侧特征和后续融合，不用于 query 侧 oracle 区域。
 ```
+
+已补充多 reference 检索可视化：
+
+```text
+BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/
+```
+
+该分析说明：正式检索应保留整图 2.5D feature matching，但必须先用 text/class 过滤类别。
+整图 GAP 不足以判断目标区域外观质量，因此后续 top-k 需要 reliability-aware weighting。
+
+已补充 reference 位置稳定性分析：
+
+```text
+BiomedParse_runtime/eval_outputs/reference_spatial_stability_20260626/
+```
+
+结果：
+
+```text
+fixed-position: 2
+mixed: 18
+mobile/variable: 5
+```
+
+BraTS 肿瘤类属于 mobile/variable，应降低 position prior，提高 appearance prior。
+器官类多数是 mixed，说明位置先验有用，但不能只靠一个固定位置图。
 
 优先级 2：reference quality gate。
 

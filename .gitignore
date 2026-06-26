@@ -27,6 +27,7 @@ BiomedParse_runtime/eval_outputs/**
 !BiomedParse_runtime/eval_outputs/**/*.md
 !BiomedParse_runtime/eval_outputs/**/*.json
 !BiomedParse_runtime/eval_outputs/**/*.tsv
+!BiomedParse_runtime/eval_outputs/**/*.csv
 !BiomedParse_runtime/eval_outputs/**/*.txt
 !BiomedParse_runtime/eval_outputs/per_label_survey/per_case_label.jsonl
 BiomedParse_runtime/eval_outputs/*/preds/
@@ -41,6 +42,7 @@ BiomedParse_runtime/eval_outputs/**/*.pid
 BiomedParse_runtime/eval_outputs/**/*.log
 !BiomedParse_runtime/eval_outputs/**/*.summary.json
 !BiomedParse_runtime/eval_outputs/**/summary.json
+BiomedParse_runtime/eval_outputs/target_aware_ref_retrieval_*/
 BiomedParse_runtime/.cache/
 BiomedParse_runtime/local_hf/
 BiomedParse_runtime/biomedparse_v2.ckpt
@@ -94,3 +96,10 @@ BiomedParse_runtime/eval_outputs/tumor_f1_research/conservative_expert_router/
 
 # Locally cloned third-party repositories are references, not project source.
 reference/
+
+# PPT Master projects: keep source/spec/exported PPTX, ignore generated intermediates.
+projects/*/backup/
+projects/*/svg_output/
+projects/*/svg_final/
+projects/*/notes/
+projects/*/images/

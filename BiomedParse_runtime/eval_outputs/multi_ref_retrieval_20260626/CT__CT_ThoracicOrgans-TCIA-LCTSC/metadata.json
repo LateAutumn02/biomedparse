@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_ThoracicOrgans-TCIA-LCTSC",
+  "status": "ok",
+  "prompt": "Esophageal structure identified via thoracic computed tomography",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TCIA-LCTSC_LCTSC-Test-S2-103.npz",
+  "query_slice": 65,
+  "num_same_class_candidates": 4213,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_ThoracicOrgans-TCIA-LCTSC/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9856148958206177,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S2-201.npz",
+      "slice_id": 73
+    },
+    {
+      "slot": 2,
+      "rank": 469,
+      "score": 0.9745908975601196,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S2-001.npz",
+      "slice_id": 85
+    },
+    {
+      "slot": 3,
+      "rank": 937,
+      "score": 0.958764374256134,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S2-202.npz",
+      "slice_id": 102
+    },
+    {
+      "slot": 4,
+      "rank": 1405,
+      "score": 0.9410682320594788,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S2-002.npz",
+      "slice_id": 124
+    },
+    {
+      "slot": 5,
+      "rank": 1873,
+      "score": 0.9329273700714111,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-011.npz",
+      "slice_id": 77
+    },
+    {
+      "slot": 6,
+      "rank": 2341,
+      "score": 0.9255075454711914,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-104.npz",
+      "slice_id": 17
+    },
+    {
+      "slot": 7,
+      "rank": 2809,
+      "score": 0.9187161922454834,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-203.npz",
+      "slice_id": 12
+    },
+    {
+      "slot": 8,
+      "rank": 3277,
+      "score": 0.9111208319664001,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Test-S3-102.npz",
+      "slice_id": 20
+    },
+    {
+      "slot": 9,
+      "rank": 3745,
+      "score": 0.8978866338729858,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-008.npz",
+      "slice_id": 165
+    },
+    {
+      "slot": 10,
+      "rank": 4213,
+      "score": 0.8594108819961548,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_ThoracicOrgans-TCIA-LCTSC/CT_TCIA-LCTSC_LCTSC-Train-S3-008.npz",
+      "slice_id": 189
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "dataset": "PET__autoPET",
+  "status": "ok",
+  "prompt": "Lesion segmentation in whole body PET",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/PET_autoPET_psma_d221fa198555e92e_2017-10-22.npz",
+  "query_slice": 321,
+  "num_same_class_candidates": 12,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/PET__autoPET/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.94683837890625,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 199
+    },
+    {
+      "slot": 2,
+      "rank": 2,
+      "score": 0.9452407956123352,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 204
+    },
+    {
+      "slot": 3,
+      "rank": 3,
+      "score": 0.9449952840805054,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 203
+    },
+    {
+      "slot": 4,
+      "rank": 5,
+      "score": 0.944915771484375,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 200
+    },
+    {
+      "slot": 5,
+      "rank": 6,
+      "score": 0.9439116716384888,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 207
+    },
+    {
+      "slot": 6,
+      "rank": 7,
+      "score": 0.943860650062561,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 201
+    },
+    {
+      "slot": 7,
+      "rank": 8,
+      "score": 0.9436966776847839,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_ea051a3e6c_10-22-2004-NA-PET-CT_Ganzkoerper__primaer_mit_KM-19249.npz",
+      "slice_id": 206
+    },
+    {
+      "slot": 8,
+      "rank": 10,
+      "score": 0.9303410649299622,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+      "slice_id": 75
+    },
+    {
+      "slot": 9,
+      "rank": 11,
+      "score": 0.9299471974372864,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+      "slice_id": 74
+    },
+    {
+      "slot": 10,
+      "rank": 12,
+      "score": 0.9270559549331665,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/PET/autoPET/PET_autoPET_fdg_1285b86bea_02-24-2006-NA-PET-CT_Ganzkoerper__primaer_mit_KM-49419.npz",
+      "slice_id": 76
+    }
+  ]
+}

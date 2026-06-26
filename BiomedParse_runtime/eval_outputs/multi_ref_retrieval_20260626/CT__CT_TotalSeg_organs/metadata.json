@@ -1,0 +1,83 @@
+{
+  "dataset": "CT__CT_TotalSeg_organs",
+  "status": "ok",
+  "prompt": "Spleen delineation in whole body CT imaging",
+  "class_id": 1,
+  "query_file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_val_npz/CT_TotalSeg_organs_s0006.npz",
+  "query_slice": 201,
+  "num_same_class_candidates": 37910,
+  "sampling": "even ranks from most similar to least similar within same class_id",
+  "grid": "BiomedParse_runtime/eval_outputs/multi_ref_retrieval_20260626/CT__CT_TotalSeg_organs/multi_ref_quantile_grid.png",
+  "references": [
+    {
+      "slot": 1,
+      "rank": 1,
+      "score": 0.9703432321548462,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0450.npz",
+      "slice_id": 199
+    },
+    {
+      "slot": 2,
+      "rank": 4213,
+      "score": 0.9378789663314819,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0440.npz",
+      "slice_id": 208
+    },
+    {
+      "slot": 3,
+      "rank": 8425,
+      "score": 0.9287190437316895,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0680.npz",
+      "slice_id": 228
+    },
+    {
+      "slot": 4,
+      "rank": 12637,
+      "score": 0.9214748740196228,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0365.npz",
+      "slice_id": 32
+    },
+    {
+      "slot": 5,
+      "rank": 16849,
+      "score": 0.9142521619796753,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s1329.npz",
+      "slice_id": 24
+    },
+    {
+      "slot": 6,
+      "rank": 21062,
+      "score": 0.906191885471344,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0536.npz",
+      "slice_id": 206
+    },
+    {
+      "slot": 7,
+      "rank": 25274,
+      "score": 0.8968123197555542,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0206.npz",
+      "slice_id": 205
+    },
+    {
+      "slot": 8,
+      "rank": 29486,
+      "score": 0.8858124613761902,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0979.npz",
+      "slice_id": 255
+    },
+    {
+      "slot": 9,
+      "rank": 33698,
+      "score": 0.8676266670227051,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0452.npz",
+      "slice_id": 34
+    },
+    {
+      "slot": 10,
+      "rank": 37910,
+      "score": 0.688373863697052,
+      "file": "/media/data2/wujingming/biomedsegfm_challenge/dataset/3D_train_npz_all/CT/CT_TotalSeg_organs/CT_TotalSeg_organs_s0424.npz",
+      "slice_id": 32
+    }
+  ]
+}
