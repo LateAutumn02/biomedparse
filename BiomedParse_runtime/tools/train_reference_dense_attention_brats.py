@@ -46,6 +46,36 @@ TRAIN_PROMPT = (
 )
 
 PROFILES = {
+    "brats_t2w_core": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz_all/MRI/MR_BraTS-T2w",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_BraTS-T2w",
+        "val_pattern": "MR_BraTS-T2w*.npz",
+        "class_id": 1,
+        "wrong_class_id": 2,
+        "train_prompt": "non-enhancing tumor core in head T2 weighted MR",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_brats_t2w_core_20260617",
+        "survey_dice": 0.319731,
+    },
+    "brats_t1n_core": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz_all/MRI/MR_BraTS-T1n",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_BraTS-T1n",
+        "val_pattern": "MR_BraTS-T1n*.npz",
+        "class_id": 1,
+        "wrong_class_id": 2,
+        "train_prompt": "non-enhancing tumor core in head MR naive T1",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_brats_t1n_core_20260617",
+        "survey_dice": 0.321620,
+    },
+    "brats_t2f_core": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz_all/MRI/MR_BraTS-T2f",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_BraTS-T2f",
+        "val_pattern": "MR_BraTS-T2f*.npz",
+        "class_id": 1,
+        "wrong_class_id": 2,
+        "train_prompt": "non-enhancing tumor core in head MR T2 FLAIR",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_brats_t2f_core_20260617",
+        "survey_dice": 0.354890,
+    },
     "brats_t1c_core": {
         "train_dir": TRAIN_DIR,
         "index_dir": INDEX_DIR,
@@ -66,6 +96,16 @@ PROFILES = {
         "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_brats_t2f_enhancing",
         "survey_dice": 0.520694,
     },
+    "brats_t1n_enhancing": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz_all/MRI/MR_BraTS-T1n",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_BraTS-T1n",
+        "val_pattern": "MR_BraTS-T1n*.npz",
+        "class_id": 3,
+        "wrong_class_id": 2,
+        "train_prompt": "enhancing tissue in head MR naive T1",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_brats_t1n_enhancing_20260617",
+        "survey_dice": 0.533330,
+    },
     "brats_t1n_cavity": {
         "train_dir": WORKSPACE / "dataset/3D_train_npz_all/MRI/MR_BraTS-T1n",
         "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices/MRI__MR_BraTS-T1n",
@@ -85,6 +125,61 @@ PROFILES = {
         "train_prompt": "extra-meatal region of vestibular schwannoma in brain MR",
         "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_crossmoda_extra_meatal",
         "survey_dice": 0.739119,
+    },
+    "pet_autopet_lesion": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz/PET/autoPET",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/PET__autoPET",
+        "val_pattern": "PET_autoPET*.npz",
+        "class_id": 1,
+        "wrong_class_id": 0,
+        "train_prompt": "lesion in whole body PET imaging",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_pet_autopet_lesion",
+        "survey_dice": 0.304352,
+        "foreground_target": True,
+    },
+    "mr_isles_dwi_stroke": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz/MRI/MR_ISLES_DWI",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_ISLES_DWI",
+        "val_pattern": "MR_ISLES2022_DWI*.npz",
+        "class_id": 1,
+        "wrong_class_id": 0,
+        "train_prompt": "stroke lesion in brain diffusion-weighted MR",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_mr_isles_dwi_stroke",
+        "survey_dice": 0.326446,
+        "foreground_target": True,
+    },
+    "ct_lung_lesion": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz/CT/CT_LungLesion",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/CT__CT_LungLesion",
+        "val_pattern": "CT_LungLesions*.npz",
+        "class_id": 1,
+        "wrong_class_id": 0,
+        "train_prompt": "lung lesion in chest CT imaging",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_ct_lung_lesion",
+        "survey_dice": 0.391456,
+        "foreground_target": True,
+    },
+    "ct_lymph_node": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz/CT/CT_LymphNode",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/CT__CT_LymphNode",
+        "val_pattern": "CT_LNQ*.npz",
+        "class_id": 1,
+        "wrong_class_id": 0,
+        "train_prompt": "lymph node in CT imaging",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_ct_lymph_node",
+        "survey_dice": 0.293974,
+        "foreground_target": True,
+    },
+    "mr_wmh_flair": {
+        "train_dir": WORKSPACE / "dataset/3D_train_npz/MRI/MR_WMH_FLAIR",
+        "index_dir": WORKSPACE / "BiomedParse_runtime/reference_indices_compact/MRI__MR_WMH_FLAIR",
+        "val_pattern": "MR_WMH_FLAIR*.npz",
+        "class_id": 1,
+        "wrong_class_id": 0,
+        "train_prompt": "white matter hyperintensities in brain FLAIR MRI",
+        "output_dir": WORKSPACE / "BiomedParse_runtime/train_outputs/reference_dense_attention_mr_wmh_flair",
+        "survey_dice": 0.254191,
+        "foreground_target": True,
     },
 }
 
@@ -122,16 +217,68 @@ def pack_25d(image: np.ndarray, center: int) -> np.ndarray:
     )
 
 
-def positive_slices(labels: np.ndarray, class_id: int) -> np.ndarray:
+def target_mask(labels: np.ndarray, class_id: int, foreground_target: bool) -> np.ndarray:
+    return labels > 0 if foreground_target else labels == class_id
+
+
+def positive_slices(
+    labels: np.ndarray,
+    class_id: int,
+    foreground_target: bool = False,
+) -> np.ndarray:
     return np.flatnonzero(
-        (labels == class_id).reshape(labels.shape[0], -1).any(axis=1)
+        target_mask(labels, class_id, foreground_target)
+        .reshape(labels.shape[0], -1)
+        .any(axis=1)
     )
+
+
+def search_reference(
+    index: SliceVectorIndex,
+    query_vector: np.ndarray,
+    class_id: int,
+    top_k: int,
+    foreground_target: bool,
+    exclude_file: str | Path | None = None,
+) -> list[dict]:
+    if not foreground_target:
+        return index.search(
+            query_vector,
+            class_id=class_id,
+            exclude_file=exclude_file,
+            top_k=top_k,
+        )
+    candidate = index.label_words.any(axis=1)
+    candidate &= index._candidate_mask(exclude_file, None)
+    candidate_ids = np.flatnonzero(candidate)
+    if len(candidate_ids) == 0:
+        return []
+    query = np.asarray(query_vector, dtype=np.float32)
+    query /= max(float(np.linalg.norm(query)), 1e-12)
+    scores = np.asarray(index.vectors[candidate_ids], dtype=np.float32) @ query
+    keep = min(int(top_k), len(candidate_ids))
+    local_ids = np.argpartition(scores, -keep)[-keep:]
+    local_ids = local_ids[np.argsort(scores[local_ids])[::-1]]
+    rows = []
+    for local_id in local_ids:
+        row_id = int(candidate_ids[int(local_id)])
+        file_id = int(index.file_ids[row_id])
+        rows.append(
+            {
+                "score": float(scores[int(local_id)]),
+                "file": index.files[file_id],
+                "slice_id": int(index.slice_ids[row_id]),
+                "row_id": row_id,
+            }
+        )
+    return rows
 
 
 def load_reference(
     result: dict,
     class_id: int,
     image_size: int,
+    foreground_target: bool = False,
 ) -> tuple[torch.Tensor, torch.Tensor]:
     with np.load(result["file"]) as data:
         image = data["imgs"]
@@ -141,7 +288,9 @@ def load_reference(
         pack_25d(image, center).astype(np.float32), image_size, False
     ).clamp(0, 255)
     reference_mask = square_resize(
-        (labels[center] == class_id).astype(np.float32), image_size, True
+        target_mask(labels[center], class_id, foreground_target).astype(np.float32),
+        image_size,
+        True,
     )
     return reference_image.to(torch.uint8), (reference_mask > 0).to(torch.uint8)
 
@@ -156,14 +305,33 @@ class BraTSReferenceDataset(Dataset):
         top_k: int,
         seed: int,
         class_id: int,
+        wrong_class_id: int,
+        foreground_target: bool = False,
     ):
-        self.files = sorted(root.glob("*.npz"))
+        root = root.resolve()
+        indexed_files = [
+            Path(path)
+            for path in index.files
+            if Path(path).parent.resolve() == root
+        ]
+        self.files = sorted(indexed_files)
+        if not self.files:
+            indexed_names = {Path(path).name for path in index.files}
+            self.files = sorted(
+                path for path in root.glob("*.npz") if path.name in indexed_names
+            )
+        if not self.files:
+            raise RuntimeError(
+                f"No indexed npz files under {root}; rebuild the index or use a matching train root"
+            )
         self.index = index
         self.image_size = image_size
         self.length = length
         self.top_k = top_k
         self.seed = seed
         self.class_id = int(class_id)
+        self.wrong_class_id = int(wrong_class_id)
+        self.foreground_target = bool(foreground_target)
         self.epoch = 0
 
     def set_epoch(self, epoch: int):
@@ -181,7 +349,11 @@ class BraTSReferenceDataset(Dataset):
             with np.load(query_path) as data:
                 query_image = data["imgs"]
                 query_labels = data["gts"]
-            positives = positive_slices(query_labels, self.class_id)
+            positives = positive_slices(
+                query_labels,
+                self.class_id,
+                self.foreground_target,
+            )
             if len(positives):
                 break
         else:
@@ -189,17 +361,39 @@ class BraTSReferenceDataset(Dataset):
 
         center = int(rng.choice(positives.tolist()))
         query_vector = self.index.vector_for(query_path, center)
-        candidates = self.index.search(
+        candidates = search_reference(
+            self.index,
             query_vector,
             class_id=self.class_id,
-            exclude_file=query_path,
             top_k=self.top_k,
+            foreground_target=self.foreground_target,
+            exclude_file=query_path,
         )
         if not candidates:
             return self[(item + 1) % self.length]
         selected = rng.choice(candidates)
         reference_image, reference_mask = load_reference(
-            selected, self.class_id, self.image_size
+            selected,
+            self.class_id,
+            self.image_size,
+            self.foreground_target,
+        )
+        wrong_candidates = (
+            self.index.search(
+                query_vector,
+                class_id=self.wrong_class_id,
+                exclude_file=query_path,
+                top_k=self.top_k,
+            )
+            if self.wrong_class_id > 0
+            else []
+        )
+        wrong_selected = rng.choice(wrong_candidates) if wrong_candidates else selected
+        wrong_reference_image, wrong_reference_mask = load_reference(
+            wrong_selected,
+            self.wrong_class_id if wrong_candidates else self.class_id,
+            self.image_size,
+            False if wrong_candidates else self.foreground_target,
         )
         query_image = square_resize(
             pack_25d(query_image, center).astype(np.float32),
@@ -207,7 +401,11 @@ class BraTSReferenceDataset(Dataset):
             False,
         ).clamp(0, 255)
         target = square_resize(
-            (query_labels[center] == self.class_id).astype(np.float32),
+            target_mask(
+                query_labels[center],
+                self.class_id,
+                self.foreground_target,
+            ).astype(np.float32),
             self.image_size,
             True,
         )
@@ -216,20 +414,28 @@ class BraTSReferenceDataset(Dataset):
             "target": (target > 0).to(torch.float32),
             "reference_image": reference_image,
             "reference_mask": reference_mask.to(torch.float32),
+            "wrong_reference_image": wrong_reference_image,
+            "wrong_reference_mask": wrong_reference_mask.to(torch.float32),
             "query_file": query_path.name,
             "query_slice": center,
             "reference_file": Path(selected["file"]).name,
             "reference_slice": int(selected["slice_id"]),
             "reference_score": float(selected["score"]),
+            "wrong_reference_file": Path(wrong_selected["file"]).name,
+            "wrong_reference_slice": int(wrong_selected["slice_id"]),
+            "wrong_reference_score": float(wrong_selected["score"]),
         }
 
 
-def collate_one(batch):
-    item = batch[0]
-    return {
-        key: value.unsqueeze(0) if torch.is_tensor(value) else value
-        for key, value in item.items()
-    }
+def collate_batch(batch):
+    output = {}
+    for key in batch[0]:
+        values = [item[key] for item in batch]
+        if torch.is_tensor(values[0]):
+            output[key] = torch.stack(values)
+        else:
+            output[key] = values
+    return output
 
 
 def build_model(
@@ -321,7 +527,7 @@ def forward_slice(
     if reference_image is not None:
         inputs["reference_image"] = reference_image
         inputs["reference_mask"] = reference_mask
-    output = model(inputs, mode="train", slice_batch_size=1)
+    output = model(inputs, mode="train", slice_batch_size=image.shape[0])
     logits = output["predictions"]["pred_gmasks"][:, 0, 0].unsqueeze(1)
     if return_existence:
         existence = output["predictions"]["object_existence"][:, 0, 0]
@@ -356,6 +562,28 @@ def dice_from_logits(logits: torch.Tensor, target: torch.Tensor, threshold: floa
     return (2.0 * intersection + 1e-6) / (denominator + 1e-6)
 
 
+def metrics_from_logits(logits: torch.Tensor, target: torch.Tensor, threshold: float):
+    if logits.shape[-2:] != target.shape[-2:]:
+        logits = F.interpolate(
+            logits, target.shape[-2:], mode="bilinear", align_corners=False
+        )
+    prediction = logits.sigmoid() > threshold
+    target = target.bool()
+    intersection = (prediction & target).flatten(1).sum(dim=1).float()
+    pred_sum = prediction.flatten(1).sum(dim=1).float()
+    target_sum = target.flatten(1).sum(dim=1).float()
+    dice = (2.0 * intersection + 1e-6) / (pred_sum + target_sum + 1e-6)
+    precision = (intersection + 1e-6) / (pred_sum + 1e-6)
+    recall = (intersection + 1e-6) / (target_sum + 1e-6)
+    f1 = (2.0 * precision * recall + 1e-6) / (precision + recall + 1e-6)
+    return {
+        "dice": dice,
+        "precision": precision,
+        "recall": recall,
+        "f1": f1,
+    }
+
+
 def retrieval_vector(model, image: np.ndarray, center: int, device):
     packed = square_resize(
         pack_25d(image, center).astype(np.float32), 224, False
@@ -378,6 +606,7 @@ def validation_samples(
     val_pattern: str,
     class_id: int,
     wrong_class_id: int,
+    foreground_target: bool = False,
 ):
     files = sorted(VAL_IMAGE_DIR.glob(val_pattern))
     samples = []
@@ -390,47 +619,82 @@ def validation_samples(
             prompts = data["text_prompts"].item()
         with np.load(gt_path) as data:
             labels = data["gts"]
-        positives = positive_slices(labels, class_id)
+        positives = positive_slices(labels, class_id, foreground_target)
         if not len(positives):
             continue
         areas = np.asarray(
-            [(labels[z] == class_id).sum() for z in positives]
+            [
+                target_mask(labels[z], class_id, foreground_target).sum()
+                for z in positives
+            ]
         )
         center = int(positives[int(areas.argmax())])
         vector = retrieval_vector(model, image, center, device)
-        correct = index.search(vector, class_id=class_id, top_k=1)
-        wrong = index.search(vector, class_id=wrong_class_id, top_k=1)
-        if not correct or not wrong:
+        correct = search_reference(
+            index,
+            vector,
+            class_id=class_id,
+            top_k=2,
+            foreground_target=foreground_target,
+        )
+        wrong = (
+            index.search(vector, class_id=wrong_class_id, top_k=1)
+            if wrong_class_id > 0
+            else []
+        )
+        if not correct:
             continue
         query = square_resize(
             pack_25d(image, center).astype(np.float32), image_size, False
         ).clamp(0, 255)
         target = square_resize(
-            (labels[center] == class_id).astype(np.float32), image_size, True
+            target_mask(labels[center], class_id, foreground_target).astype(np.float32),
+            image_size,
+            True,
         )
+        correct_row = correct[0]
+        if wrong:
+            wrong_row = wrong[0]
+            wrong_mask_class_id = wrong_class_id
+        else:
+            wrong_row = correct[1] if len(correct) > 1 else correct[0]
+            wrong_mask_class_id = class_id
         correct_image, correct_mask = load_reference(
-            correct[0], class_id, image_size
+            correct_row,
+            class_id,
+            image_size,
+            foreground_target,
         )
         wrong_image, wrong_mask = load_reference(
-            wrong[0], wrong_class_id, image_size
+            wrong_row,
+            wrong_mask_class_id,
+            image_size,
+            False if wrong else foreground_target,
         )
+        prompt = prompts.get(str(class_id))
+        if prompt is None:
+            prompt = next(
+                value
+                for key, value in prompts.items()
+                if key != "instance_label"
+            )
         samples.append(
             {
                 "file": image_path.name,
                 "slice": center,
-                "prompt": prompts[str(class_id)],
+                "prompt": prompt,
                 "image": query.to(torch.uint8),
                 "target": (target > 0).to(torch.float32),
                 "correct_image": correct_image,
                 "correct_mask": correct_mask.to(torch.float32),
-                "correct_file": Path(correct[0]["file"]).name,
-                "correct_slice": int(correct[0]["slice_id"]),
-                "correct_score": float(correct[0]["score"]),
+                "correct_file": Path(correct_row["file"]).name,
+                "correct_slice": int(correct_row["slice_id"]),
+                "correct_score": float(correct_row["score"]),
                 "wrong_image": wrong_image,
                 "wrong_mask": wrong_mask.to(torch.float32),
-                "wrong_file": Path(wrong[0]["file"]).name,
-                "wrong_slice": int(wrong[0]["slice_id"]),
-                "wrong_score": float(wrong[0]["score"]),
+                "wrong_file": Path(wrong_row["file"]).name,
+                "wrong_slice": int(wrong_row["slice_id"]),
+                "wrong_score": float(wrong_row["score"]),
             }
         )
         if max_cases > 0 and len(samples) >= max_cases:
@@ -438,68 +702,79 @@ def validation_samples(
     return samples
 
 
-def evaluate(model, samples, device, threshold: float):
+def evaluate(model, samples, device, threshold: float, batch_size: int):
     rows = []
     model.eval()
     with torch.inference_mode():
-        for sample in samples:
-            image = sample["image"].unsqueeze(0).to(device)
-            target = sample["target"].unsqueeze(0).to(device)
+        for start in range(0, len(samples), batch_size):
+            chunk = samples[start : start + batch_size]
+            image = torch.stack([sample["image"] for sample in chunk]).to(device)
+            target = torch.stack([sample["target"] for sample in chunk]).to(device)
+            prompts = [sample["prompt"] for sample in chunk]
             conditions = {
                 "text_only": (None, None),
                 "correct_reference": (
-                    sample["correct_image"].unsqueeze(0).to(device),
-                    sample["correct_mask"].unsqueeze(0).to(device),
+                    torch.stack([sample["correct_image"] for sample in chunk]).to(device),
+                    torch.stack([sample["correct_mask"] for sample in chunk]).to(device),
                 ),
                 "wrong_reference": (
-                    sample["wrong_image"].unsqueeze(0).to(device),
-                    sample["wrong_mask"].unsqueeze(0).to(device),
+                    torch.stack([sample["wrong_image"] for sample in chunk]).to(device),
+                    torch.stack([sample["wrong_mask"] for sample in chunk]).to(device),
                 ),
             }
             for condition, (reference_image, reference_mask) in conditions.items():
                 logits = forward_slice(
                     model,
                     image,
-                    sample["prompt"],
+                    prompts,
                     reference_image,
                     reference_mask,
                 )
-                dice = float(
-                    dice_from_logits(logits, target, threshold)[0].cpu()
-                )
-                rows.append(
-                    {
-                        "file": sample["file"],
-                        "slice": sample["slice"],
-                        "condition": condition,
-                        "dice": dice,
-                        "reference_file": (
-                            sample["correct_file"]
-                            if condition == "correct_reference"
-                            else sample["wrong_file"]
-                            if condition == "wrong_reference"
-                            else ""
-                        ),
-                    }
-                )
+                metrics = metrics_from_logits(logits, target, threshold)
+                for index, sample in enumerate(chunk):
+                    rows.append(
+                        {
+                            "file": sample["file"],
+                            "slice": sample["slice"],
+                            "condition": condition,
+                            "dice": float(metrics["dice"][index].cpu()),
+                            "precision": float(metrics["precision"][index].cpu()),
+                            "recall": float(metrics["recall"][index].cpu()),
+                            "f1": float(metrics["f1"][index].cpu()),
+                            "reference_file": (
+                                sample["correct_file"]
+                                if condition == "correct_reference"
+                                else sample["wrong_file"]
+                                if condition == "wrong_reference"
+                                else ""
+                            ),
+                        }
+                    )
     return rows
 
 
 def summarize(rows):
     conditions = sorted({row["condition"] for row in rows})
-    means = {
-        condition: float(
-            np.mean(
-                [row["dice"] for row in rows if row["condition"] == condition]
-            )
-        )
-        for condition in conditions
-    }
+    means = {}
+    for condition in conditions:
+        condition_rows = [row for row in rows if row["condition"] == condition]
+        means[condition] = {
+            metric: float(np.mean([row[metric] for row in condition_rows]))
+            for metric in ("dice", "precision", "recall", "f1")
+        }
     return {
         "by_condition": means,
-        "reference_gain": means["correct_reference"] - means["text_only"],
+        "reference_gain": (
+            means["correct_reference"]["dice"] - means["text_only"]["dice"]
+        ),
+        "f1_gain": (
+            means["correct_reference"]["f1"] - means["text_only"]["f1"]
+        ),
         "correct_wrong_gap": (
-            means["correct_reference"] - means["wrong_reference"]
+            means["correct_reference"]["dice"] - means["wrong_reference"]["dice"]
+        ),
+        "correct_wrong_f1_gap": (
+            means["correct_reference"]["f1"] - means["wrong_reference"]["f1"]
         ),
     }
 
@@ -525,13 +800,27 @@ def main():
     parser.add_argument("--output-dir", default="")
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--steps-per-epoch", type=int, default=200)
+    parser.add_argument("--batch-size", type=int, default=2)
+    parser.add_argument("--gradient-accumulation", type=int, default=1)
+    parser.add_argument("--eval-batch-size", type=int, default=4)
     parser.add_argument("--image-size", type=int, default=384)
     parser.add_argument("--retrieval-top-k", type=int, default=5)
     parser.add_argument("--hidden-dim", type=int, default=256)
     parser.add_argument("--attention-heads", type=int, default=8)
     parser.add_argument("--reference-grid", type=int, default=4)
     parser.add_argument("--lr", type=float, default=2e-4)
+    parser.add_argument("--decoder-lr", type=float, default=2e-5)
     parser.add_argument("--weight-decay", type=float, default=1e-4)
+    parser.add_argument("--text-loss-weight", type=float, default=0.0)
+    parser.add_argument("--wrong-consistency-weight", type=float, default=0.0)
+    parser.add_argument("--reference-feature-ratio", type=float, default=-1.0)
+    parser.add_argument("--reference-output-init-std", type=float, default=-1.0)
+    parser.add_argument(
+        "--train-mode",
+        choices=("fusion", "adapters", "head"),
+        default="fusion",
+    )
+    parser.add_argument("--adapter-rank", type=int, default=8)
     parser.add_argument("--amp", choices=("bf16", "fp16", "none"), default="bf16")
     parser.add_argument("--threshold", type=float, default=0.5)
     parser.add_argument("--max-val-cases", type=int, default=64)
@@ -567,10 +856,12 @@ def main():
         train_dir,
         index,
         args.image_size,
-        args.steps_per_epoch,
+        args.steps_per_epoch * args.batch_size,
         args.retrieval_top_k,
         args.seed,
         profile["class_id"],
+        profile["wrong_class_id"],
+        profile.get("foreground_target", False),
     )
     if args.data_smoke_test:
         sample = dataset[0]
@@ -590,6 +881,23 @@ def main():
         args.hidden_dim,
         args.attention_heads,
         args.reference_grid,
+        train_decoder_adapters=args.train_mode == "adapters",
+        adapter_rank=args.adapter_rank,
+        train_full_segmentation_head=args.train_mode == "head",
+        reference_output_init_std=(
+            args.reference_output_init_std
+            if args.reference_output_init_std >= 0
+            else 0.01
+            if args.train_mode == "head"
+            else 0.0
+        ),
+        reference_feature_ratio=(
+            args.reference_feature_ratio
+            if args.reference_feature_ratio >= 0
+            else 0.25
+            if args.train_mode == "head"
+            else 0.0
+        ),
     ).to(device)
     trainable = sum(
         parameter.numel()
@@ -607,9 +915,10 @@ def main():
         profile["val_pattern"],
         profile["class_id"],
         profile["wrong_class_id"],
+        profile.get("foreground_target", False),
     )
     print(json.dumps({"validation_samples": len(samples)}), flush=True)
-    baseline_rows = evaluate(model, samples, device, args.threshold)
+    baseline_rows = evaluate(model, samples, device, args.threshold, args.eval_batch_size)
     baseline_summary = summarize(baseline_rows)
     print(
         json.dumps({"phase": "baseline", **baseline_summary}),
@@ -618,17 +927,36 @@ def main():
 
     loader = DataLoader(
         dataset,
-        batch_size=1,
+        batch_size=args.batch_size,
         shuffle=False,
         num_workers=0,
-        collate_fn=collate_one,
+        collate_fn=collate_batch,
+        pin_memory=device.type == "cuda",
     )
+    named_trainable = [
+        (name, parameter)
+        for name, parameter in model.named_parameters()
+        if parameter.requires_grad
+    ]
+    fusion_params = [
+        p for name, p in named_trainable if name.startswith("reference_dense_fusion.")
+    ]
+    other_params = [
+        p for name, p in named_trainable if not name.startswith("reference_dense_fusion.")
+    ]
+    optimizer_groups = []
+    if fusion_params:
+        optimizer_groups.append({"params": fusion_params, "lr": args.lr})
+    if other_params:
+        optimizer_groups.append({"params": other_params, "lr": args.decoder_lr})
     optimizer = torch.optim.AdamW(
-        model.reference_dense_fusion.parameters(),
-        lr=args.lr,
+        optimizer_groups,
         weight_decay=args.weight_decay,
     )
-    total_steps = max(args.epochs * args.steps_per_epoch, 1)
+    total_steps = max(
+        math.ceil(args.epochs * len(loader) / args.gradient_accumulation),
+        1,
+    )
     scheduler = torch.optim.lr_scheduler.LambdaLR(
         optimizer,
         lambda step: 0.05
@@ -646,14 +974,20 @@ def main():
         dataset.set_epoch(epoch - 1)
         model.eval()
         model.reference_dense_fusion.train()
+        if args.train_mode == "head":
+            model.sem_seg_head.pixel_decoder.train()
+            model.sem_seg_head.predictor.train()
+            model.sem_seg_head.predictor.language_encoder.eval()
         losses = []
         started = time.time()
+        optimizer.zero_grad(set_to_none=True)
         for step, batch in enumerate(loader, start=1):
-            image = batch["image"].to(device)
-            target = batch["target"].to(device)
-            reference_image = batch["reference_image"].to(device)
-            reference_mask = batch["reference_mask"].to(device)
-            optimizer.zero_grad(set_to_none=True)
+            image = batch["image"].to(device, non_blocking=True)
+            target = batch["target"].to(device, non_blocking=True)
+            reference_image = batch["reference_image"].to(device, non_blocking=True)
+            reference_mask = batch["reference_mask"].to(device, non_blocking=True)
+            wrong_reference_image = batch["wrong_reference_image"].to(device, non_blocking=True)
+            wrong_reference_mask = batch["wrong_reference_mask"].to(device, non_blocking=True)
             context = (
                 torch.autocast(device.type, dtype=amp_dtype)
                 if amp_dtype is not None
@@ -663,17 +997,48 @@ def main():
                 logits = forward_slice(
                     model,
                     image,
-                    profile["train_prompt"],
+                    [profile["train_prompt"]] * image.shape[0],
                     reference_image,
                     reference_mask,
                 )
-                loss = segmentation_loss(logits, target)
-            loss.backward()
-            torch.nn.utils.clip_grad_norm_(
-                model.reference_dense_fusion.parameters(), 1.0
-            )
-            optimizer.step()
-            scheduler.step()
+                correct_loss = segmentation_loss(logits, target)
+                loss = correct_loss
+                text_loss = torch.zeros((), device=device)
+                wrong_consistency = torch.zeros((), device=device)
+                text_probability = None
+                if args.text_loss_weight > 0 or args.wrong_consistency_weight > 0:
+                    text_logits = forward_slice(
+                        model,
+                        image,
+                        [profile["train_prompt"]] * image.shape[0],
+                        None,
+                        None,
+                    )
+                    if args.text_loss_weight > 0:
+                        text_loss = segmentation_loss(text_logits, target)
+                        loss = loss + args.text_loss_weight * text_loss
+                    text_probability = text_logits.detach().sigmoid()
+                if args.wrong_consistency_weight > 0:
+                    wrong_logits = forward_slice(
+                        model,
+                        image,
+                        [profile["train_prompt"]] * image.shape[0],
+                        wrong_reference_image,
+                        wrong_reference_mask,
+                    )
+                    wrong_consistency = F.mse_loss(
+                        wrong_logits.sigmoid(),
+                        text_probability,
+                    )
+                    loss = loss + args.wrong_consistency_weight * wrong_consistency
+            (loss / args.gradient_accumulation).backward()
+            if step % args.gradient_accumulation == 0 or step == len(loader):
+                torch.nn.utils.clip_grad_norm_(
+                    [parameter for _, parameter in named_trainable], 1.0
+                )
+                optimizer.step()
+                scheduler.step()
+                optimizer.zero_grad(set_to_none=True)
             losses.append(float(loss.detach().cpu()))
             if step == 1 or step % 20 == 0:
                 row = {
@@ -681,11 +1046,14 @@ def main():
                     "epoch": epoch,
                     "step": step,
                     "loss": losses[-1],
+                    "correct_loss": float(correct_loss.detach().cpu()),
+                    "text_loss": float(text_loss.detach().cpu()),
+                    "wrong_consistency": float(wrong_consistency.detach().cpu()),
                     "mean_loss": float(np.mean(losses[-20:])),
                     "lr": optimizer.param_groups[0]["lr"],
                     "elapsed_sec": round(time.time() - started, 2),
-                    "query_file": batch["query_file"],
-                    "reference_file": batch["reference_file"],
+                    "query_file": batch["query_file"][0],
+                    "reference_file": batch["reference_file"][0],
                 }
                 if device.type == "cuda":
                     row["cuda_peak_mib"] = round(
@@ -695,7 +1063,7 @@ def main():
                 with metrics_path.open("a", encoding="utf-8") as file:
                     file.write(json.dumps(row) + "\n")
 
-        rows = evaluate(model, samples, device, args.threshold)
+        rows = evaluate(model, samples, device, args.threshold, args.eval_batch_size)
         summary = {
             "phase": "epoch",
             "epoch": epoch,

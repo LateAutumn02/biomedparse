@@ -46,16 +46,7 @@ BiomedParse_runtime/local_hf/
 BiomedParse_runtime/biomedparse_v2.ckpt
 BiomedParse_runtime/data/
 BiomedParse_runtime/reference_indices*/
-!BiomedParse_runtime/train_outputs/
-BiomedParse_runtime/train_outputs/**
-!BiomedParse_runtime/train_outputs/**/
-!BiomedParse_runtime/train_outputs/**/config.json
-!BiomedParse_runtime/train_outputs/**/metrics.json
-!BiomedParse_runtime/train_outputs/**/*.jsonl
-BiomedParse_runtime/train_outputs/**/*.pt
-BiomedParse_runtime/train_outputs/**/*.pth
-BiomedParse_runtime/train_outputs/**/*.ckpt
-BiomedParse_runtime/train_outputs/**/*.pid
+BiomedParse_runtime/train_outputs/
 
 # Medical-SAM3 runtime: keep evaluation scripts and lightweight summaries.
 !Medical-SAM3_runtime/

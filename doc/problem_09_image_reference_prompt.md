@@ -760,6 +760,83 @@ text-only Dice before/after
 Parameter-Efficient Visual Reference Prompting for Universal Medical Image Segmentation
 ```
 
+## 2026-06-18 更新：低 Dice 数据集重新实验结论
+
+完整记录见：
+
+```text
+doc/reference_prompt_low_dice_experiment_2026-06-18.md
+```
+
+本轮重新测试了两类 reference prompt 方法：
+
+```text
+1. 输入级融合：把 reference image 当作 2.5D 输入通道的一部分。
+2. Dense reference attention：reference image + mask 编码后与 query dense feature 融合。
+```
+
+测试数据为：
+
+```text
+dataset/3D_val_npz
+dataset/3D_val_gt
+```
+
+这里按 held-out test set 使用，不称为验证集。所有 reference 只从训练集索引检索，
+不从测试 GT 构造。
+
+当前最强结果来自：
+
+```text
+positive-only top-1 dense reference attention
+BiomedParse_runtime/train_outputs/reference_retrain_5profiles_dense_20260617_positive_top1_long
+```
+
+BraTS 低 Dice 5 个任务：
+
+| 任务 | text-only Dice | correct ref Dice | Dice 变化 |
+|---|---:|---:|---:|
+| `brats_t2w_core` | 0.2463 | 0.3811 | +0.1348 |
+| `brats_t1n_core` | 0.3103 | 0.3603 | +0.0500 |
+| `brats_t2f_core` | 0.3305 | 0.4381 | +0.1076 |
+| `brats_t2f_enhancing` | 0.4181 | 0.5184 | +0.1003 |
+| `brats_t1n_enhancing` | 0.3957 | 0.5590 | +0.1633 |
+
+平均：
+
+```text
+Dice: +0.1112
+lesion F1: +0.0789
+correct - wrong Dice: +0.0167
+```
+
+非 BraTS 低 Dice 5 个任务的 positive top-1 结果：
+
+| 任务 | text-only Dice | correct ref Dice | Dice 变化 | F1 变化 |
+|---|---:|---:|---:|---:|
+| `ct_lung_lesion` | 0.5297 | 0.3968 | -0.1329 | -0.0727 |
+| `ct_lymph_node` | 0.4605 | 0.5234 | +0.0629 | +0.1123 |
+| `mr_isles_dwi_stroke` | 0.6833 | 0.6818 | -0.0015 | -0.0015 |
+| `mr_wmh_flair` | 0.4378 | 0.5182 | +0.0805 | +0.0805 |
+| `pet_autopet_lesion` | 0.6492 | 0.7268 | +0.0776 | +0.0776 |
+
+平均：
+
+```text
+Dice: +0.0173
+lesion F1: +0.0392
+correct - wrong Dice: +0.0067
+```
+
+最新判断：
+
+1. 输入级融合不稳定，容易破坏 2.5D 空间假设，只适合作为 baseline。
+2. Dense reference attention 在 BraTS 低 Dice 任务上有明确正收益。
+3. 非 BraTS 上不是稳定全胜：PET、WMH、lymph node 提升，ISLES 基本持平，CT lung lesion 明显下降。
+4. top-1 reference 当前优于 top-3；top-k 在检索质量不足时会引入噪声。
+5. 当前还不能说模型已经可靠理解 reference 语义，因为 correct-wrong 差距仍小。
+6. 下一步重点不是继续堆训练，而是做 target-aware retrieval、reference quality gate 和 correct/wrong 对比训练。
+
 ## 2026-06-16 更新：reference attention 阶段性结论
 
 本轮实验已经完成两组多数据集 full finetune：

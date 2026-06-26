@@ -26,6 +26,21 @@
 | 6 | CT/MRI 融合不是简单拼接，而是文本门控 | [problem_06_text_gated_ct_mri_fusion.md](problem_06_text_gated_ct_mri_fusion.md) |
 | 7 | 验收指标驱动的器官选择和模型组合 | [problem_07_metric_driven_model_routing.md](problem_07_metric_driven_model_routing.md) |
 | 8 | 补充外部数据集如何接入训练 | [problem_08_external_dataset_integration.md](problem_08_external_dataset_integration.md) |
+| 9 | 图像示例提示如何进入 BiomedParse | [problem_09_image_reference_prompt.md](problem_09_image_reference_prompt.md) |
+
+## 实验记录
+
+| 日期 | 主题 | 文档 |
+|---|---|---|
+| 2026-06-13 | Reference Attention 多数据集联合实验 | [reference_attention_multidataset_experiment_2026-06-13.md](reference_attention_multidataset_experiment_2026-06-13.md) |
+| 2026-06-18 | Reference Prompt 低 Dice 数据集实验记录 | [reference_prompt_low_dice_experiment_2026-06-18.md](reference_prompt_low_dice_experiment_2026-06-18.md) |
+| 2026-06-26 | Reference Prompt 两条方法线组会汇报 | [group_meeting_report_2026-06-26_reference_prompt.md](group_meeting_report_2026-06-26_reference_prompt.md) |
+
+## 想法整理
+
+| 主题 | 文档 |
+|---|---|
+| Reference Prompt 后续方法主线 | [reference_prompt_ideas/README.md](reference_prompt_ideas/README.md) |
 
 ## 优先级建议
 
