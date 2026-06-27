@@ -282,6 +282,7 @@ class BiomedParseModel(nn.Module):
             )
         prompt_tokens = prompt_features["grounding_tokens"]
         prompt_class_emb = prompt_features["class_emb"]
+        prompt_padding_mask = prompt_features.get("grounding_nonzero_mask")
 
         n_slices = image.shape[0]
         physical_batch = n_slices if prepacked_25d else slice_batch_size
@@ -332,6 +333,10 @@ class BiomedParseModel(nn.Module):
                     :, start:end
                 ]
                 batch_prompt_features["class_emb"] = prompt_class_emb[start:end]
+                if prompt_padding_mask is not None:
+                    batch_prompt_features["grounding_nonzero_mask"] = (
+                        prompt_padding_mask[start:end]
+                    )
                 batch_prompt_features["num_prompts"] = (
                     prompt_features["num_prompts"][start:end]
                 )
@@ -342,6 +347,10 @@ class BiomedParseModel(nn.Module):
                 batch_prompt_features["class_emb"] = prompt_class_emb.repeat(
                     end - start, 1
                 )
+                if prompt_padding_mask is not None:
+                    batch_prompt_features["grounding_nonzero_mask"] = (
+                        prompt_padding_mask.repeat(end - start, 1)
+                    )
 
             outputs = self.sem_seg_head.forward(
                 image_features=image_embedding, prompt_features=batch_prompt_features
@@ -456,6 +465,10 @@ class BiomedParseModel(nn.Module):
             # repeat prompts features for each image in slice batch
             prompt_features["grounding_tokens"] = prompt_features["grounding_tokens"].repeat(1, slice_batch_size, 1)
             prompt_features["class_emb"] = prompt_features["class_emb"].repeat(slice_batch_size, 1)
+            if prompt_features.get("grounding_nonzero_mask") is not None:
+                prompt_features["grounding_nonzero_mask"] = prompt_features[
+                    "grounding_nonzero_mask"
+                ].repeat(slice_batch_size, 1)
                 
             # iterate over slices in batch
             n_slices = image.shape[0]
@@ -472,6 +485,10 @@ class BiomedParseModel(nn.Module):
                     np = (end-start) * P
                     prompt_features["grounding_tokens"] = prompt_features["grounding_tokens"][:,:np]
                     prompt_features["class_emb"] = prompt_features["class_emb"][:np]
+                    if prompt_features.get("grounding_nonzero_mask") is not None:
+                        prompt_features["grounding_nonzero_mask"] = (
+                            prompt_features["grounding_nonzero_mask"][:np]
+                        )
                 
                 # forward pass
                 outputs = self.sem_seg_head.forward(

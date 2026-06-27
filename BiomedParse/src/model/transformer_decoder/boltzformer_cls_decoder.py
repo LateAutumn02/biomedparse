@@ -242,15 +242,44 @@ class BoltzFormerTextDecoder(nn.Module):
         text_padding_mask = extra.get("grounding_nonzero_mask")
         combined_padding_mask = None
         if text_padding_mask is not None:
-            query_padding_mask = torch.zeros(
-                bs,
-                self.num_queries,
-                dtype=torch.bool,
-                device=text_padding_mask.device,
+            text_seq_len, text_batch = text_output.shape[:2]
+            text_padding_mask = text_padding_mask.to(
+                device=text_output.device, dtype=torch.bool
             )
-            combined_padding_mask = torch.cat(
-                (query_padding_mask, text_padding_mask), dim=1
-            )
+            if text_padding_mask.ndim == 2:
+                if text_padding_mask.shape == (text_batch, text_seq_len):
+                    aligned_text_padding_mask = text_padding_mask
+                elif text_padding_mask.shape == (text_seq_len, text_batch):
+                    aligned_text_padding_mask = text_padding_mask.t()
+                elif (
+                    text_padding_mask.shape[1] == text_seq_len
+                    and text_batch % text_padding_mask.shape[0] == 0
+                ):
+                    aligned_text_padding_mask = text_padding_mask.repeat_interleave(
+                        text_batch // text_padding_mask.shape[0], dim=0
+                    )
+                elif (
+                    text_padding_mask.shape[0] == text_seq_len
+                    and text_batch % text_padding_mask.shape[1] == 0
+                ):
+                    aligned_text_padding_mask = text_padding_mask.t().repeat_interleave(
+                        text_batch // text_padding_mask.shape[1], dim=0
+                    )
+                else:
+                    aligned_text_padding_mask = None
+            else:
+                aligned_text_padding_mask = None
+
+            if aligned_text_padding_mask is not None and text_batch == bs:
+                query_padding_mask = torch.zeros(
+                    bs,
+                    self.num_queries,
+                    dtype=torch.bool,
+                    device=text_output.device,
+                )
+                combined_padding_mask = torch.cat(
+                    (query_padding_mask, aligned_text_padding_mask), dim=1
+                )
 
         # Pre Self Attention between queries and text tokens
         if self.pre_self_attention:
