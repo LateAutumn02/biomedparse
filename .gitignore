@@ -30,6 +30,7 @@ BiomedParse_runtime/eval_outputs/**
 !BiomedParse_runtime/eval_outputs/**/*.csv
 !BiomedParse_runtime/eval_outputs/**/*.txt
 !BiomedParse_runtime/eval_outputs/per_label_survey/per_case_label.jsonl
+!BiomedParse_runtime/eval_outputs/preserved_results/**/*.jsonl
 BiomedParse_runtime/eval_outputs/*/preds/
 BiomedParse_runtime/eval_outputs/**/*.png
 BiomedParse_runtime/eval_outputs/**/*.jpg
